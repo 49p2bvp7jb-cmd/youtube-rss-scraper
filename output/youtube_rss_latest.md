@@ -1,6 +1,6 @@
-# YouTube手游频道 RSS 采集（2026-11-27）
+# YouTube手游频道 RSS 采集（2026-12-04）
 
-窗口：最近 14 天（cutoff 2026-11-13 UTC）｜频道数 10｜脚本 youtube_rss_scraper.py
+窗口：最近 14 天（cutoff 2026-11-20 UTC）｜频道数 10｜脚本 youtube_rss_scraper.py
 
 
 ## Beta Games Revolution Mobile（全球 · CBT测试）
@@ -14,8 +14,59 @@
 > 老牌综合手游频道，CBT首测+全球上线首发实况双覆盖，SLG/开放世界/二游素材量大  
 > 频道: @TheMobileGamerHD | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCBRRJOzY5mtgTWmwoDVFHIg
 
-最新视频：2026-11-26｜窗口内 15 个
+最新视频：2026-12-03｜窗口内 15 个
 
+- 🔥 12-03 **Random Dice 2 — Official Launch Gameplay (Android)**
+  https://www.youtube.com/watch?v=yPAWfmAYaGo
+  信号词: gameplay, launch, strategy, tower defense
+  > In this video I play Random Dice 2 on Android, a strategic real-time tower defense game where dice become your ultimate weapons! Build powerful dice decks, combine abilities, unlock awakenings, and battle enemies using smart strategies and tactical decisions. Team up with friends
+- 🔥 12-03 **Samonios — First Release Gameplay (Android)**
+  https://www.youtube.com/watch?v=A2CfC_OdeTg
+  信号词: gameplay, open world, release, survival
+  > In this video I play Samonios on Android, an open-world survival adventure inspired by ancient Gaulish mythology! Explore mysterious islands, gather resources, craft weapons and armor, build your own home, hunt dangerous creatures, and face powerful ancient gods. Can you survive 
+- 🔥 12-02 **Nostalgia: Open Village • First Release Gameplay (Android)**
+  https://www.youtube.com/watch?v=9IQ6_lNmqc0
+  信号词: gameplay, open world, release, simulation
+  > In this video I play Nostalgia: Open Village on Android, an open-world village simulation where you can explore beautiful countryside landscapes, drive classic cars, complete missions, and interact with interesting characters. Discover peaceful villages, travel through fields and
+- 🔥 12-02 **Cozy Repair — First Release Gameplay (Android)**
+  https://www.youtube.com/watch?v=lxRfTKO1EHA
+  信号词: gameplay, release, simulation
+  > In this video I play Cozy Repair on Android, a relaxing repair shop simulation game where you restore broken electronic devices! Take apart old gadgets, clean dusty components, replace damaged parts, solder connections, and bring everything back to life. Upgrade your workshop and
+- 🔥 12-01 **Hunting Souls: Horror Shooter • Official Launch Gameplay (Android)**
+  https://www.youtube.com/watch?v=Np_IVCVB6dY
+  信号词: gameplay, launch, survival
+  > In this video I play Hunting Souls: Horror Shooter on Android, a first-person survival action game set in a terrifying Lovecraftian world! Explore a mysterious island filled with mutants, cultists, and creatures, fight using firearms, melee weapons and magic, uncover dark secrets
+- 🔥 12-01 **DiceVaders — Official Mobile Launch Gameplay (Android)**
+  https://www.youtube.com/watch?v=HmqC291mShs
+  信号词: gameplay, launch, strategy
+  > In this video I play DiceVaders on Android, a unique dice-based roguelike strategy game where you roll dice, build powerful combinations, and battle invading enemies! Make strategic decisions, upgrade your dice, and use clever tactics to survive challenging encounters.
+
+🎮 Game De
+- 🔥 11-30 **Everything Is Crab — Official Mobile Launch Gameplay (Android)**
+  https://www.youtube.com/watch?v=qaE_lJLoI1A
+  信号词: gameplay, launch, survival, top
+  > In this video I play Everything Is Crab on Android, a chaotic evolution-based action game where you start as a tiny crab and fight your way through a wild world! Battle enemies, evolve with bizarre abilities, stack powerful upgrades, and turn yourself into an unstoppable crustace
+- 🔥 11-29 **Card Of Demon Slayer: Deck RPG — First Release Gameplay (Android)**
+  https://www.youtube.com/watch?v=bs91TiDzpVg
+  信号词: gameplay, release, rpg, strategy
+  > In this video I play Card Of Demon Slayer: Deck RPG on Android, a dark fantasy card RPG where you build your deck, battle dangerous enemies, and develop powerful strategies to overcome challenging encounters. Collect cards, strengthen your abilities, and fight your way through a 
+- 🔥 11-29 **Space Rock Breaker — Official Mobile Launch Gameplay (Android)**
+  https://www.youtube.com/watch?v=6xQmH9hcLKA
+  信号词: gameplay, launch, test
+  > In this video I play Space Rock Breaker on Android, a fun space-themed arcade game where you break rocks, blast through obstacles, and take on exciting challenges! Test your skills, progress through the game, and enjoy an addictive space adventure.
+
+🎮 Game Details
+• Game: Space R
+- 🔥 11-28 **Oxide: Survival Island • First Release Gameplay (Android)**
+  https://www.youtube.com/watch?v=6dcfxfmmUPc
+  信号词: gameplay, open world, release, survival
+  > In this video I play Oxide: Survival Island on Android, a multiplayer survival game where you must survive in a dangerous open world! Gather resources, craft weapons and tools, build shelters, hunt for food, and defend yourself against threats as you struggle to survive on the is
+- 🔥 11-28 **Spider Miami: Gangster Fighter • First Release Gameplay (Android)**
+  https://www.youtube.com/watch?v=EOKDyu8iQWU
+  信号词: gameplay, open world, release
+  > In this video I play Spider Miami: Gangster Fighter on Android, an action-packed open-world superhero game where you swing across the city, fight gangsters, and explore the streets of Miami! Use your rope abilities, take on enemies, and experience exciting city-based action.
+
+🎮 G
 - 🔥 11-26 **Ninja Arashi 3 — Official Global Launch Gameplay (Android)**
   https://www.youtube.com/watch?v=lVnptkq0gvA
   信号词: gameplay, global, launch, test
@@ -42,103 +93,46 @@
   > In this video I play Alto's Odyssey on Android, a beautiful endless sandboarding adventure set across stunning desert landscapes. Glide across dunes, soar over canyons, bounce on hot-air balloons, and explore a breathtaking world filled with secrets and challenges.
 
 🎮 Game Detail
-- 🔥 11-22 **Zombie Roadkill 3D — New Update Gameplay (Android)**
-  https://www.youtube.com/watch?v=zwiLyk-Itp4
-  信号词: gameplay, rpg, survival
-  > In this video I play Zombie Roadkill 3D on Android, an action-packed zombie survival game that combines shooting and racing! Drive through endless hordes of zombies, blast them with powerful weapons mounted on your vehicle, and fight to survive the zombie apocalypse.
-
-🎮 Game Deta
-- 🔥 11-22 **Slots & Diapers — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=phfqIyv08BQ
-  信号词: gameplay, launch
-  > In this video I play Slots & Diapers on Android, a quirky and humorous slot-machine adventure with a baby-themed twist! Spin the reels, discover surprises, and enjoy a unique casual gaming experience packed with unexpected moments.
-
-🎮 Game Details
-• Game: Slots & Diapers
-• Develo
-- 🔥 11-21 **Insider Trading — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=k-j-74CxSaQ
-  信号词: gameplay, launch, strategy
-  > In this video I play Insider Trading on Android, a unique stock-market-themed roguelike deckbuilder where your cards control the market! Build powerful card combinations, manipulate stock prices, take calculated risks, and chase your weekly financial targets. Will you make a fort
-- 🔥 11-21 **Stick A Fork — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=3a5sww-LVj0
-  信号词: gameplay, launch, test
-  > In this video I play Stick A Fork on Android, a fun and challenging casual game that puts your timing and precision to the test. Take on tricky challenges, aim carefully, and see how far you can go as you master the gameplay!
-
-🎮 Game Details
-• Game: Stick A Fork
-• Developer: Flow
-- 🔥 11-20 **Hillthorn — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=AYddLk0b4KE
-  信号词: gameplay, launch
-  > In this video I play Hillthorn on Android, a mysterious adventure that takes you into a world filled with secrets, strange encounters, and challenging discoveries. Explore the environment, uncover hidden clues, and experience the mystery of Hillthorn.
-
-🎮 Game Details
-• Game: Hill
-- 🔥 11-20 **Booster Pack Heroes — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=7CSJ8Jm06Vg
-  信号词: gameplay, launch
-  > In this video I play Booster Pack Heroes on Android, a fun card-collecting adventure where you open booster packs, discover new cards, and build your collection. Explore the world of collectible cards, hunt for rare discoveries, and see what surprises each pack has in store!
-
-🎮 G
-- 🔥 11-19 **Thrifty Business — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=HoUC0ZuyUOU
-  信号词: gameplay, launch, simulation
-  > Welcome to Thrifty Business! 🛍️✨
-
-Today, we're opening our very own vintage thrift shop! Explore boxes filled with hidden treasures, organize clothes and collectibles, decorate the store, help customers find what they need, and build a cozy shopping space in this relaxing managem
-- 🔥 11-19 **Football Manager 27 — New Update Gameplay (Android)**
-  https://www.youtube.com/watch?v=mLXllIaFgmE
-  信号词: gameplay, simulation
-  > ⚽ In this video, I play Football Manager 27 Mobile on Android, where you take control of your own football club, build your dream squad, manage transfers, develop players, and lead your team to glory. Make important tactical decisions and experience the excitement of football man
-- 🔥 11-18 **The Roottrees Are Dead — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=NjSB3Avdv4s
-  信号词: gameplay, launch
-  > 🕵️ In this video, I play The Roottrees Are Dead on Android, a fascinating mystery and detective game where you investigate a mysterious family, uncover hidden connections, and solve a challenging genealogical puzzle. Follow the clues, connect the dots, and discover the truth!
-
-🎮 
-- 🔥 11-18 **The Bunny Graveyard — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=FRow8NxIW4o
-  信号词: gameplay, launch
-  > In this video I play The Bunny Graveyard on Android, a dark horror adventure that begins with a seemingly innocent bunny game but slowly turns into a disturbing nightmare. Explore a mysterious world, uncover hidden secrets, solve puzzles, and discover the terrifying truth behind 
-- 🔥 11-17 **Jump King — Official Mobile Launch Gameplay (Android)**
-  https://www.youtube.com/watch?v=JOJip6uC-RY
-  信号词: gameplay, launch, release, top
-  > In this video I play Jump King on Android, a challenging precision platformer where one wrong jump can send you tumbling back down! Master the art of charging and releasing your jumps, carefully navigate dangerous platforms, and climb higher in search of the legendary Smoking Hot
 
 ## Sameway（韩国 · CBT测试）
 > 韩语主播，国产出海二游/开放世界海外CBT核心频道，韩服首测独家实机多  
 > 频道: @sameway | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC7SIaeUWuuIrWTIOBpayDVQ
 
-最新视频：2026-11-18｜窗口内 4 个
+最新视频：2026-12-03｜窗口内 5 个
 
--    11-18 **샘웨 다시보기 26.11.17 | 니케 50지역 마무리**
-  https://www.youtube.com/watch?v=683vK53yVHI
+-    12-03 **샘웨 다시보기 26.12.02 | 니케 마리안 이벤트 스토리**
+  https://www.youtube.com/watch?v=re7VF7IptEY
+-    12-02 **샘웨 다시보기 26.12.02 | 스타레일 극혐몹 티어표**
+  https://www.youtube.com/watch?v=RcFErHvAISg
   > 00:00 방송시작
-30:41 50지역
--    11-17 **샘웨 다시보기 26.11.16 | 니케 49지역 & 50지역 1일차**
-  https://www.youtube.com/watch?v=yTqx1NJKVDc
+31:15 스타레일 극혐몹 티어표
+-    12-02 **샘웨 다시보기 26.12.01 | 아주르 프로밀리아 2일차**
+  https://www.youtube.com/watch?v=lhz9MHoQZBY
   > 00:00 방송시작
-1:12:51 마리안 퀸 가챠
-1:28:44 49지역
-4:03:53 50지역
--    11-15 **샘웨 다시보기 26.11.14 | 원신 스네즈나야 마신임무 5,6막**
-  https://www.youtube.com/watch?v=pWXvHhyJrj0
+01:51 치지직컵 같이보기
+21:22 카페탐방
+46:33 카제나 달리아 PV
+58:18 에픽세븐 지금 여기에서 종언을 선고한다.
+1:14:50 젠존제 로빈 캐릭터 플레이 PV (저작권 문제로 일부 삭제)
+2:06:27 실버팰리스 세계관 PV - 동화의 서막
+2:18:49 아주르 프로밀리아 2일차
+-    12-01 **샘웨 다시보기 26.11.30 | 아주르 프로밀리아 1일차**
+  https://www.youtube.com/watch?v=N_etb4yDYEM
   > 00:00 방송시작
-31:11 아주르 프로밀리아 정식 출시 트레일러
-1:29:02 명조 유니버스 채널 특별 코너 l 머나먼 여정
-1:37:02 스네즈나야 마신임무 5막
-3:38:08 스네즈나야 마신임무 6막
-7:20:57 스토리 후
--    11-13 **샘웨 다시보기 26.11.12 | 앰어게인**
-  https://www.youtube.com/watch?v=C-jbFQLB6SU
-  > 00:00 앰어게인
-2:01:15 명조 릴리 캐릭터 트레일러
-2:34:47 스타레일 별을 누빈 순간
-2:52:55 실버팰리스 신시아 캐릭터 PV
-2:55:31 실버팰리스 그라티아 캐릭터 PV
-3:42:05 화폐전쟁
-7:52:20 롤
+15:48 니케 PV 결전이 끝나고, 다시 만날 날을 기약하며
+24:02 트릭컬 파티마 스토리 & 상호작용 하이라이트
+33:28 아주프 캐릭터 PV - 도산소옥
+37:05 엔드필드 케르 오퍼레이터 스토리 PV
+1:22:54 아주르 프로밀리아 1일차
+8:01:52 스타레일 화폐전쟁
+-    11-28 **샘웨 다시보기 26.11.27 | 희망 스튜디오 기부방송 & 엔드필드 1.7 특별방송**
+  https://www.youtube.com/watch?v=fWiIxVrIqXU
+  > 00:00 방송시작
+30:38 림컴 B2F 타래둥지 그레고르/ B3F 건조장 이상
+42:53 아주프 프로밀리아 정식출시 PV
+45:03 명조 신 연방, 안나, 루시엘 전투모션 사전공개 영상
+52:11 엔드필드 1.7 특별방송
+2:05:11 희망 스튜디오 기부
 
 ## Only4GamersXyz（全球 · 测试版试玩）
 > 偏安卓手游，大量测试版APK试玩，策略/RPG/足球手游，附官网 only4gamers.xyz  
@@ -151,123 +145,144 @@ Today, we're opening our very own vintage thrift shop! Explore boxes filled with
 > 游戏上线第一时间录实机，覆盖全品类，上线首日素材多，适合看正式版完整玩法  
 > 频道: @Maximumandroid | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UChJWfOP9b-0UclIynsUuNUA
 
-最新视频：2026-11-26｜窗口内 15 个
+最新视频：2026-12-04｜窗口内 15 个
 
-- 🔥 11-26 **Night300: Horror Survival Gameplay**
-  https://www.youtube.com/watch?v=BiIUC8fm5EQ
+- 🔥 12-04 **Sea of Remnants Gameplay (CBT)**
+  https://www.youtube.com/watch?v=cDLhwqJewfA
+  信号词: cbt, gameplay, global, launch, top
+  > Legend says that beyond the moon lies another sea—a place where all questions are answered.
+
+When the sailor opens their eyes once more, will they see a glass bottle floating in magenta currents, or the butterfly that once perched on a rusted mast?
+
+In Sea of Remnants, you play a
+- 🔥 12-03 **Scary Hospital Gameplay (Horror)**
+  https://www.youtube.com/watch?v=8TjhqbYudrA
   信号词: gameplay, survival
-  > The night begins at 3:00 AM.
+  > Scary Hospital is a first person survival horror game in 3D. You wake up inside an abandoned hospital with a lantern, a flashlight and no exit.
 
-Something inside the house is wrong.
+ Search the rooms, solve the puzzles that block your way, pick up a pistol or an axe, and escape before the zombies, monsters and ghost
+- 🔥 12-03 **Dead Shot Gameplay (FPS)**
+  https://www.youtube.com/watch?v=xGGXmckMbYY
+  信号词: gameplay, test
+  > Hold your ground in Dead Shot, a 3D zombie shooter where precise headshots cut through the horde. Take a fixed firing position, aim, fire, reload and survive.
 
-Night300 is a story-driven first-person horror experience where you must survive until 6:00 AM while strange events, unexplained anomalies and terrifying creatures begin to take over the night.
+Every mission puts you on the line as zombies close in. Make every shot count and keep the crowd from reaching your posi
+- 🔥 12-03 **KoolPals vs Comedy Manila Gameplay**
+  https://www.youtube.com/watch?v=GynmNtuYk6I
+  信号词: gameplay
+  > KoolPals vs Comedy Manila is an arcade-style fighting game featuring 36 comedians from The KoolPals and Comedy Manila. Pick your fighter and discover their signature super, complete with character voice lines and effects.
 
-Explore a seeming
-- 🔥 11-26 **Timber Survivor Gameplay**
-  https://www.youtube.com/watch?v=YWZKzQZBXXI
+Play Tag Team 2v2, take on a one-on-one match or the Arca
+- 🔥 12-03 **Boaz Bolt Gameplay**
+  https://www.youtube.com/watch?v=7NVUD1uFgFQ
+  信号词: gameplay
+  > The Grey Captain has locked down the city. His storm hangs over every street and his Grey Bots have shut every pitch. 
+
+But when his grey lightning struck Boaz and his little brother Lío, it turned blue. Now they have the bolt. And blue lightning is the one thing that breaks his 
+- 🔥 12-03 **Libertus: A Gladiator's Tale Gameplay (16+)**
+  https://www.youtube.com/watch?v=yS24YD0VpH0
+  信号词: gameplay
+  > LIBERTUS is a third-person sword fighting game. A nameless gladiator, you must survive ten fights, from the dusty ludus to the great arena, to earn the right to leave the sand alive.
+
+CLOSE COMBAT
+• Strike, block, roll, kick to break a guard
+• Finish your opponents with execution
+- 🔥 12-03 **City Limits Gameplay**
+  https://www.youtube.com/watch?v=smTTCCtTrmU
+  信号词: gameplay, launch
+  > Launch, bounce, and fly beyond the city skyline!
+
+Take control of your gear, aim for the perfect trajectory, and see how far you can go in this addictive distance-launching game.
+
+FEATURES
+• Simple one-tap launch controls — easy to learn, hard to master
+• Upgrade your gear to boo
+- 🔥 12-03 **Last Candle: Dungeon Escape Gameplay (Horror)**
+  https://www.youtube.com/watch?v=0OXE_MabcEI
   信号词: gameplay, survival
-  > In Last Survival, you have until nightfall to prepare for the next attack. Build a gold mine for a steady income, place turrets to defend your base, and decide which buildings to upgrade before dark.
+  > Last Candle: Dungeon Escape is a first-person horror game where you must explore a terrifying underground dungeon filled with secrets, puzzles, hidden items, and a deadly monster.
 
-When the monsters attack, take control of your commander. Intercept enemies bef
-- 🔥 11-26 **Lanternfall: Dark Platformer Gameplay**
-  https://www.youtube.com/watch?v=l6V9s34SdNw
+ Trapped deep beneath the surface, your only hope of escape is to find and light three ancient cand
+- 🔥 12-03 **Darkroom Gameplay (Ghost Horror)**
+  https://www.youtube.com/watch?v=6vfHMfo-O0k
+  信号词: gameplay, top
+  > Darkroom is a scary story horror game about a haunted summer camp, an old camera that sees ghosts, and the man who smiles at the back of every photo.
+
+Camp Moonlake closed in the summer of 1987, after a whole cabin of campers vanished on the last night of camp. Nobody ever found 
+- 🔥 12-03 **BuildTopia Gameplay (Battle Royale)**
+  https://www.youtube.com/watch?v=mHSEiBh9vTc
+  信号词: gameplay, top
+  > Bienvenue dans BuildTopia, un jeu de bataille royale exceptionnel. Atterrissez sur une immense carte avec d'autres joueurs et luttez pour survivre. 
+
+Utilisez votre arme spéciale pour collecter des matériaux et construire des murs et des tours. 
+
+Trouvez des armes originales, éch
+- 🔥 12-03 **Eyelord™ Returns Gameplay**
+  https://www.youtube.com/watch?v=2Be4nxW2wt0
   信号词: gameplay
-  > Your lantern is almost out. The kingdom below is waiting.
+  > Eyelord Returns is the overloading, eye-popping, heavy rocking pop ’em up!
+It’s ear-splitting loud, retina-burning bright, and finger-breaking frantic.
 
-Lanternfall: Dark Platformer is a 2D action-adventure metroidvania about a tiny, silent moth carrying a fading lantern into the Kingdom Beneath the Lamp.
+Not flying solo? Bring your friend along for the CO-OP MODE!
+(Two connected game controllers required.)
 
- The Moonseed is lost, the lamps have gone dim, and the only way f
-- 🔥 11-26 **Rev Day : Open City Gameplay**
-  https://www.youtube.com/watch?v=wK_YG1gfcv0
-  信号词: gameplay, launch, open world, test
-  > Rev Day: Open City is a street racing game set in a huge open world city, built for players who live for speed. Race, drift and drag your way from a $5,000 starter car to the fastest supercars on the streets.
+Or express your diabol
+- 🔥 12-01 **Kickstorm Gameplay**
+  https://www.youtube.com/watch?v=XUX-3DvJCSY
+  信号词: gameplay, launch
+  > Kickstorm: Door Kick Action is a fast first-person action game where your feet are the deadliest weapon in town. 
 
-🏁 AN OPEN CITY TO RACE IN
-Drive freely through downtown, the harbour, 
-- 🔥 11-26 **Plague Zone Outbreak Gameplay**
-  https://www.youtube.com/watch?v=f2qqXfdp1Ck
-  信号词: gameplay, survival
-  > A deadly plague is spreading across the land, and your survival camp is the last safe haven.
+Smash doors off their hinges, launch goons across the room and chain kicks into slow-motion ragdoll chaos.
 
-Take responsibility for protecting the camp. Inspect incoming survivors, check their health, identify signs of infection, and decide who can safely enter and who needs medical attention.
-- 🔥 11-26 **VARNETHRA: Kingdom Conquest Gameplay**
-  https://www.youtube.com/watch?v=0gfUIX_ydFg
+KICK EVERYTHING
+• Doors fly off and flatten whoever stand
+- 🔥 12-01 **Homefall Gameplay**
+  https://www.youtube.com/watch?v=7dIhv1dH814
   信号词: gameplay
-  > VARNETHRA is real-time war for the land between the castles.
+  > Homefall is a colony builder on Veyra, a green planet with two moons.
 
-Your castle stands at one end of the map and your enemy's at the other. Every territory between them feeds an army. Send your troops down the roads, take the ground, and break the enemy castle before your own falls.
+The colony ship Artemis has found a new home. You go down first, in the lander Apollo. Commander Eva Talon guides you over the radio, and ECHO, the lander's AI, flies along. Build a colony in full 3D, by day a
+- 🔥 12-01 **Top Troopers Gameplay (Early access)**
+  https://www.youtube.com/watch?v=RHlzOvSoTGM
+  信号词: early access, gameplay, strategy, top
+  > Intel says there are plenty of bugs to go around. Your job, Commander, is to keep the recruits coming.
 
-C
-- 🔥 11-26 **SUP Cruise: Pirate Games Gameplay**
-  https://www.youtube.com/watch?v=EdlyknAEzUM
+Top Troopers is a sci-fi military strategy game where you train recruits for war against the bugs. Your infantry holds the line on its own. You decide how to equip your trooper
+- 🔥 12-01 **Patima Gameplay (Horror)**
+  https://www.youtube.com/watch?v=7d3-RHBe3Pw
   信号词: gameplay
-  > Pirate games for the whole family! Surf from island to island on your paddle board, outrun rival pirate captains, dodge cheeky monkeys and hunt for One-Eyed Pete's lost treasure. Free to play, works offline, no account needed.
+  > ★ A haunted Tamil village house. 5 hours. One ghost who crawls on the walls. ★
 
-TEN PIRATE POWERS
-Grab a winged keg and anything can
-- 🔥 11-26 **Hunting Souls Gameplay (Horror Shooter)**
-  https://www.youtube.com/watch?v=2UVlMph_gxM
-  信号词: beta, gameplay, open beta, survival
-  > The hunt is on! We’re in open beta, with more content on the way. Thanks for your patience, hunters. Let us know what you think!
+Everyone in the village called her Patima.
 
-Hunting Souls is a first-person survival action game steeped in Lovecraftian horror.
-
-An unknown force drags a cruise ship into the depths. When Hank,
-- 🔥 11-25 **Drift Duels Gameplay**
-  https://www.youtube.com/watch?v=E0nRp202iIU
-  信号词: gameplay, launch, top
-  > START YOUR ENGINE. FACE YOUR RIVAL. DRIFT FOR THE WIN.
-
-Drift Duels is head-to-head drift racing built for your phone. Two cars, one track, and a whole lot of tyre smoke. Fly down the straight, yank the handbrake, throw the car sideways and hold the slide all the way through the 
-- 🔥 11-25 **100 Doors Stories: Room Escape Gameplay**
-  https://www.youtube.com/watch?v=WvCSM9-69mU
-  信号词: early access, gameplay, top
-  > Locked doors, hidden mechanisms and an ancient secret. From the creators of 100 Doors Challenge comes 100 Doors Stories: a story-driven escape room game where every room is a new chapter and every puzzle moves the plot forward.
-
-HEART OF TIME — A MYSTERY FROM CAIRO TO THE PHARAOH
-- 🔥 11-25 **Chess Souls Gameplay**
-  https://www.youtube.com/watch?v=90lVxeDvRO0
-  信号词: gameplay, rpg, strategy, test, top
-  > Chess Souls: Chess Action RPG  where every chess battle is fought in real time. 
-
-Lead a lone pawn with a sword and shield against an army of chess pieces, and survive fast, soulslike sword combat on the chessboard.
-
-♟ CHESS STRATEGY MEETS SWORD FIGHTING
-This is not ordinary ches
-- 🔥 11-25 **SCP Containment Escape Gameplay (Horror)**
-  https://www.youtube.com/watch?v=hAV5Auljjbg
-  信号词: gameplay, survival, test
-  > The door is open. Your name is still inside.
-
-Four days ago Ethan Reed was an ordinary maintenance technician. Now his wristband says G-37, the power has failed five levels underground, and his cell door has been left open a few inches. The Kestrel Deep Laboratory has lost contro
-- 🔥 11-25 **Clown Ronnie: Night Carnival Gameplay (Horror Multiplayer)**
-  https://www.youtube.com/watch?v=b3kWEs8Wsik
-  信号词: gameplay
-  > Clown Ronnie: Night Carnival is a first-person horror escape game you can play online with your friends. You can play alone too, but being alone in the dark is never a good idea.
-
-Midnight at a closed carnival. Four friends sneak in, and the gates lock behind them. Someone is wai
-- 🔥 11-25 **Gearbox Burger Gameplay**
-  https://www.youtube.com/watch?v=L62ivV-Leas
-  信号词: gameplay, survival, top
-  > You took a night guard job at the family burger joint Gearbox Burger. By day, animatronic robots sing on stage; after closing, they roam the halls looking for you. Survive from midnight until 6 AM.
-
-Gearbox Burger is a first-person survival horror about a night shift, security ca
-- 🔥 11-24 **HellJack Gameplay**
-  https://www.youtube.com/watch?v=ZrsBsYhaC7E
-  信号词: gameplay, rpg
-  > HellJack is a single-player dark fantasy card RPG where every hand becomes a weapon. 
-
-Draw toward 21 to build attack power, or strike early before your next card pushes you too far. Read enemy intentions, weigh the risk, and make your move.
-
-DESCEND THROUGH NINE CIRCLES
-Follow J
+She was the old woman of the big house at the end of the lane: the one who drew the kolam every dawn and lit the lamp in the pooja room every dusk. One nigh
 
 ## NewMobileGames（全球 · 全球首发）
 > 专门展示新上线手游，首发开荒实机，偏轻量化新游，海外独立手游/轻度策略上线素材  
 > 频道: @NewMobileGames9 | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCBcfEifmET-HYuu8audsPuQ
 
-最新视频：2026-11-25｜窗口内 5 个
+最新视频：2026-12-04｜窗口内 7 个
 
+- 🔥 12-04 **Plant VS Zombies Replanted - Gameplay Walkthrough Part 1 (iOS, Android)**
+  https://www.youtube.com/watch?v=yd9LlVjj12k
+  信号词: gameplay
+  > Plant VS Zombies Replanted - Gameplay Walkthrough Part 1 (iOS, Android)
+
+Game Description: Plants vs. Zombies™: Replanted, listed on Apple Arcade with no ads or in-app purchases.
+
+iOS - https://apps.apple.com/us/app/plants-vs-zombies-replanted/id6755840709
+- 🔥 11-30 **Paw Patrol Mighty Pups Save Adventure Bay Walkthrough - Before They Had Their Mighty Powers Part 1**
+  https://www.youtube.com/watch?v=jGxbfgvO2Ho
+  信号词: gameplay
+  > Paw Patrol Mighty Pups Save Adventure Bay Walkthrough - Before They Had Their Mighty Powers Part 1
+
+paw patrol mighty pups save adventure bay gameplay walkthrough video.
+- 🔥 11-27 **PAW Patrol: The Game NETFLIX Full Gameplay Walkthrough!**
+  https://www.youtube.com/watch?v=LPju5GSeRY0
+  信号词: gameplay
+  > PAW Patrol: The Game NETFLIX Full Gameplay Walkthrough!
+
+Game Description: gameplay walkthrough video for Paw Patrol The Game
 - 🔥 11-25 **TINY WAR: Kingdom Defense - Gameplay Walkthrough Part 1 (iOS, Android)**
   https://www.youtube.com/watch?v=n4YmON8jo6s
   信号词: gameplay
@@ -297,21 +312,64 @@ Game Description: Enter the world of Pure Crime, an open-world gangster action a
 Paw Patrol The Movie: Adventure City Calls Gameplay Walkthrough Video.
 
 #pawpatrol
-- 🔥 11-14 **Hello, Yoshi! - Gameplay Walkthrough Part 1 (iOS, Android)**
-  https://www.youtube.com/watch?v=L5wYb6NWFAI
-  信号词: gameplay
-  > Hello, Yoshi! - Gameplay Walkthrough Part 1 (iOS, Android)
-
-Game Description: Hello Yoshi is a free to play app.
-
-iOS - https://apps.apple.com/eg/app/hello-luigi/id6752688253
 
 ## MobileGamesDaily（全球 · 全球首发）
 > 厂商提前寄送测试包/上线版本，第一时间First Look，剪辑干净，官方合作向实机演示  
 > 频道: @MobileGamesDaily | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UC7tDN9kJtfQjOxekZwWyFVw
 
-最新视频：2026-11-26｜窗口内 14 个
+最新视频：2026-12-03｜窗口内 15 个
 
+- 🔥 12-03 **LEGO DUPLO PLAYTIME - Gameplay Walkthrough Part 1 (Apple Arcade)**
+  https://www.youtube.com/watch?v=EsWXbixJyZ0
+  信号词: gameplay
+  > LEGO DUPLO PLAYTIME - Gameplay Walkthrough Part 1 (Apple Arcade)
+
+LEGO® DUPLO® Playtime is an open-ended digital sandbox game for preschoolers (ages 3–6) created by StoryToys and the LEGO Group
+
+iTunes Link - https://apps.apple.com/us/app/lego-duplo-playtime/id6747764028
+
+how to 
+- 🔥 12-03 **PIXEL GUN 2 - Gameplay Walkthrough Part 7 - New Season 2 (iOS Android)**
+  https://www.youtube.com/watch?v=446t3B_y7YU
+  信号词: gameplay
+  > PIXEL GUN 2 - Gameplay Walkthrough Part 7 - New Season 2 (iOS Android)
+
+Pixel Gun 2 is a multiplayer shooter built on disruption — of old rules, map architecture, traditional loadouts and more!
+
+iTunes Link - https://apps.apple.com/us/app/pixel-gun-2/id6758299956
+Google Play Link
+- 🔥 12-01 **LEGO Bluey Gameplay Walkthrough Part 52 - Pizza Girls Update!**
+  https://www.youtube.com/watch?v=rvrOFBdB1mE
+  信号词: gameplay
+  > LEGO Bluey Gameplay Walkthrough Part 52 - Pizza Girls Update!
+
+It’s bedtime in the Heeler’s house, but the fun isn’t over yet. There’s hide and seek to play, the Bath Burger Shop is open for business, and then it’s lights out… if you can keep everyone in bed.
+
+iTunes Link - https
+- 🔥 11-30 **Blood Horde: Zombie Outbreak - Gameplay Walkthrough Part 2 - Missions 11-30 (iOS Android)**
+  https://www.youtube.com/watch?v=9NYfG8LVmkY
+  信号词: gameplay
+  > Blood Horde: Zombie Outbreak - Gameplay Walkthrough Part 2 - Missions 11-30 (iOS Android)
+
+Looking for offline games with zombie shooting and gun action? A deadly zombie outbreak has begun. Grab your gun, face the blood horde, and fight to survive in an offline zombie FPS shooter
+- 🔥 11-28 **BLUEYS QUEST FOR THE GOLD PEN English Voice Over Walkthrough Part 6! Bingo Rescues A Frozen Bluey!**
+  https://www.youtube.com/watch?v=mhSrPWMGCpU
+  信号词: gameplay
+  > BLUEYS QUEST FOR THE GOLD PEN English Voice Over Walkthrough Part 6! Bingo Rescues A Frozen Bluey!
+
+BLUEYS QUEST FOR THE GOLD PEN gameplay walkthrough video.
+
+how to reach me - mgdailyofficial@gmail.com
+- 🔥 11-27 **Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Everest Snowboards Down Jake's Mountain Scene**
+  https://www.youtube.com/watch?v=irz0n3f_BrU
+  信号词: gameplay
+  > Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Everest Snowboards Down Jake's Mountain Scene
+
+Paw Patrol Mighty Pups Save Adventure Bay gameplay video.
+
+#pawpatrol #pawpatrolmightypupssaveadventurebay 
+
+how to reach me - mgdailyofficial@gmail.com
 - 🔥 11-26 **PAW PATROL DINO WORLD Walkthrough! Mayor Humdinger Is Trapped On A Volcano!**
   https://www.youtube.com/watch?v=dFYDygtpRrE
   信号词: gameplay
@@ -383,46 +441,6 @@ iTunes Link -
 Autobots and Decepticons stand united against the Chaos Legion! Experience an all-new Transformers Strategy Idle RPG featuring an original story by Simon Furman!
 
 iTunes Link - https://apps.apple.co
-- 🔥 11-20 **Blood Horde: Zombie Outbreak - Gameplay Walkthrough Part 1 - Missions 1-10 (iOS Android)**
-  https://www.youtube.com/watch?v=Sghj6luW8U0
-  信号词: gameplay
-  > Blood Horde: Zombie Outbreak - Gameplay Walkthrough Part 1 - Missions 1-10 (iOS Android)
-
-Looking for offline games with zombie shooting and gun action? A deadly zombie outbreak has begun. Grab your gun, face the blood horde, and fight to survive in an offline zombie FPS shooter.
-- 🔥 11-19 **PUBG MOBILE FLASH - Gameplay Walkthrough Part 1 (iOS Android)**
-  https://www.youtube.com/watch?v=Nz-rpNeh_OY
-  信号词: gameplay
-  > PUBG MOBILE FLASH - Gameplay Walkthrough Part 1 (iOS Android)
-
-PUBG MOBILE FLASH is the official lightweight app in the PUBG MOBILE ecosystem. Enjoy the authentic PUBG MOBILE experience with a smaller download and optimized performance.
-
-iTunes Link - https://apps.apple.com/kh/ap
-- 🔥 11-18 **Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Marshall Rubble Zuma Rocky Mighty Powers**
-  https://www.youtube.com/watch?v=IK2uIdetSJQ
-  信号词: gameplay
-  > Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Marshall Rubble Zuma Rocky Mighty Powers
-
-Paw Patrol Mighty Pups Save Adventure Bay gameplay video.
-
-#pawpatrol #pawpatrolmightypupssaveadventurebay 
-
-how to reach me - mgdailyofficial@gmail.com
-- 🔥 11-13 **Hello, Luigi! - Mobile Gameplay (iOS Android)**
-  https://www.youtube.com/watch?v=apT2RAHGu7Y
-  信号词: gameplay
-  > Hello, Luigi! - Mobile Gameplay (iOS Android)
-
-Hello, Luigi! is a free, kid-friendly interactive software application developed by Nintendo EPD and published by Nintendo as part of the My Mario line
-
-how to reach me - mgdailyofficial@gmail.com
-- 🔥 11-13 **Hello, Mario - Mobile Gameplay (iOS Android)**
-  https://www.youtube.com/watch?v=kx_UhMO0ZYg
-  信号词: gameplay
-  > Hello, Mario - Mobile Gameplay (iOS Android)
-
-Hello, Mario! is a free, kid-friendly interactive software application developed by Nintendo EPD and published by Nintendo as part of the My Mario line
-
-how to reach me - mgdailyofficial@gmail.com
 
 ## Pocket Gamer（英国 · 专业媒体）
 > 手游专业媒体，新游评测+行业资讯，最像国内"金角游戏"定位  
@@ -435,126 +453,376 @@ how to reach me - mgdailyofficial@gmail.com
 > 手游新游评测/推荐，覆盖面广，更新频率高  
 > 频道: @Techzamazing | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCyo4ROy9-8ymQTBWcPA5Fjg
 
-最新视频：2026-11-26｜窗口内 15 个
+最新视频：2026-12-03｜窗口内 15 个
 
-- 🔥 11-26 **MY HERO ULTRA RUMBLE Mobile - Gameplay Walkthrough (Android / iOS)**
-  https://www.youtube.com/watch?v=7GD_rYP6hh8
-  信号词: gameplay, launch, release, soft launch
-  > Get ready for an explosive anime Battle Royale in **MY HERO ULTRA RUMBLE Mobile!** 💥
-
-Enter the battlefield with your favourite My Hero Academia characters and fight alongside your teammates in an intense 24-player online Battle Royale!
-
-Choose your favourite hero, unleash unique
-- 🔥 11-26 **Boat Game ▲ Shoot Loot Run - NEW Gameplay Update! 🔥( Android/ iOS )**
-  https://www.youtube.com/watch?v=ZERbXBpYsdQ
-  信号词: gameplay, new game, test
-  > Boat Game is BACK with a completely different gameplay experience! 🔥🚤
-
-Supercell's latest update brings a major change to Boat Game! The new version introduces a fast-paced extraction shooter experience, changing the way you explore, fight, collect loot, and survive.
-
-Welcome to 
-- 🔥 11-25 **Monster Hunter Rise NETFLIX - Gameplay Walkthrough (Android / iOS) | Global Launch**
-  https://www.youtube.com/watch?v=645knzHFBlk
-  信号词: gameplay, global, launch, now available, rpg
-  > Get ready for an epic hunting adventure in **MONSTER HUNTER RISE NETFLIX!** 🐉⚔️
-
-Experience the thrilling monster-hunting action RPG from Capcom, now available on mobile through Netflix Games!
-
-Set out from Kamura Village on dangerous hunting quests. Track down massive monsters, 
-- 🔥 11-25 **Why Jason Left the Military in GTA 6 😮**
-  https://www.youtube.com/watch?v=OypJKvLtXWs
-  信号词: gameplay, open world
-  > Why did Jason leave the military? 🎖️
-
-During a casual drive through the open world of Grand Theft Auto VI, Jason opens up to Lucia and explains why he left the military.
-
-Watch this interesting conversation as Jason shares more about his past and his military experience. A closer
-- 🔥 11-24 **HOW TO GET CLONE KEYS IN GTA 6 🔑 | Unlock the Key Cloner Guide**
-  https://www.youtube.com/watch?v=CrtqkZ3geqM
+- 🔥 12-03 **Lost Lands 12 - Chapter 2 Walkthrough**
+  https://www.youtube.com/watch?v=cPwkRrxbSbg
   信号词: gameplay
-  > Want to steal luxury cars in Grand Theft Auto VI? 🔑🚗 Here's how to unlock and use the KEY CLONER in GTA 6!
+  > Welcome back to **LOST LANDS 12: OBLIVION!** 🔥
 
-The Key Cloner allows you to steal high-end vehicles with keyless ignition without triggering their car alarms.
+Kiana's adventure continues in **Chapter 2** of Lost Lands 12!
 
-🔑 HOW TO UNLOCK THE KEY CLONER:
+Continue exploring the mysterious fairy-tale world as Kiana searches for a way to restore her friends' lost memories. Discover new locations, uncover hidden clues, solv
+- 🔥 12-03 **GTA 6 - OPERATION SAVAGE GLORY 🔥 | BEST MISSION IN GTA 6? Jason & Lucia's Biggest Heist!**
+  https://www.youtube.com/watch?v=1SHBTEOIftk
+  信号词: gameplay, top
+  > Is OPERATION SAVAGE GLORY the BEST MISSION in Grand Theft Auto VI? 🔥💥
 
-1. Progress through the ma
-- 🔥 11-24 **My Car Flipped by Itself in GTA 6! 😂 (Strange Physics Glitch)**
-  https://www.youtube.com/shorts/RzM0eq4pngY
+Get ready for one of the biggest and most action-packed story missions in GTA 6! Jason and Lucia team up with Giorgio's crew for a dangerous operation involving bridge demolitions, an explosive cargo ship, a C
+- 🔥 12-02 **Lost Lands 12 - Chapter 1 Walkthrough**
+  https://www.youtube.com/watch?v=Cx4U4Cr_QUU
   信号词: gameplay
-  > 😂 Another Strange Moment in GTA 6!
+  > Welcome to **LOST LANDS 12: OBLIVION!** 🔥
 
-I was driving around in Grand Theft Auto VI when my car suddenly flipped by itself! 🚗💥
+Begin a brand-new adventure with Kiana, the granddaughter and successor of the legendary Susan the Warmaiden!
 
-I didn't even expect this to happen. Is this a strange physics glitch or just another unpredictable GTA 6 moment? Watch until the end!
+In Chapter 1, step into the mysterious world of the Lost Lands as Kiana begins her journey to uncover the reason behind her fr
+- 🔥 12-02 **GTA 6 - Brooks Boatworks ALL 4 Key Valuables 🔥 | STEALTH Walkthrough & Safe Code 6823 Location**
+  https://www.youtube.com/watch?v=g8JCPMk2S7Q
+  信号词: 4x, gameplay
+  > Infiltrate Brooks Boatworks and collect ALL 4 KEY VALUABLES without triggering a full-blown shootout! 🔥
 
-🎮 GAME INFORMATION
+Brooks Boatworks is a heavily guarded illegal operation run by Kolt & Associates in Port Gellhorn. Sneak into the compound, silently take down enemies, discover the hidden saf
+- 🔥 12-02 **MY HERO ULTRA RUMBLE Mobile GLOBAL LAUNCH 🔥 | Battle Royale Gameplay (Android / iOS)**
+  https://www.youtube.com/watch?v=5YxNeIXiUNs
+  信号词: gameplay, global, launch, now available
+  > The wait is over! **MY HERO ULTRA RUMBLE Mobile is NOW AVAILABLE GLOBALLY!** 🔥💥
 
+Jump into the ultimate My Hero Academia Battle Royale experience on Android and iOS!
 
-- 🔥 11-24 **GTA 6 Gameplay Walkthrough Part 5 🔥 | Grand Theft Auto VI (PS5) - No Commentary**
-  https://www.youtube.com/watch?v=qjkpbAcE454
-  信号词: gameplay, open world
-  > Welcome back to **Grand Theft Auto VI (GTA 6)!** 🔥
+Choose your favourite heroes and villains, unleash powerful Quirk abilities, team up with other players, and batt
+- 🔥 12-02 **Dawnbringer Mobile - Gameplay Walkthrough 🔥 | Open-World Fantasy RPG**
+  https://www.youtube.com/watch?v=2EgQRQRN3zI
+  信号词: gameplay, release, rpg
+  > Enter the demon-infested world of **DAWNBRINGER!** ⚔️🔥
 
-Our journey through the incredible open world of Leonida continues in **Part 5** of the GTA VI Gameplay Walkthrough!
+Dawnbringer is BACK! Return to the dark fantasy world of Mourngard and fight your way through hordes of demons, beasts, and powerful warlords!
 
-Continue the adventure with Jason and Lucia as we explore Vice City, progress through the story, take on excit
-- 🔥 11-24 **GTA 6 Gameplay Walkthrough Part 4 🔥 | Grand Theft Auto VI (PS5) - No Commentary**
-  https://www.youtube.com/watch?v=j4pNlK4Hp8o
-  信号词: gameplay, open world
-  > Welcome back to **Grand Theft Auto VI (GTA 6)!** 🔥
+Play as a young Celestial awakened in the ruined Sanctum Tower. Follow Aros, Kee
+- 🔥 12-01 **Cozy Repair Mobile - Gameplay Walkthrough (Android / iOS)  | Electronics Repair Simulator**
+  https://www.youtube.com/watch?v=WtaZZVbUMQs
+  信号词: gameplay, simulation
+  > Welcome to **COZY REPAIR!** 🔧✨
 
-The adventure through the incredible open world of Leonida continues in **Part 4** of our GTA VI Gameplay Walkthrough!
+Turn a small repair workshop into a place where broken gadgets get a second life!
 
-Continue the journey with Jason and Lucia as we explore Vice City, experience more story missions, discover 
-- 🔥 11-22 **GTA 6 Gameplay Walkthrough Part 3 🔥 | Grand Theft Auto VI (PS5) - No Commentary**
-  https://www.youtube.com/watch?v=vEQKygJvPE0
-  信号词: gameplay, open world
-  > Welcome back to Grand Theft Auto VI (GTA 6)! In Part 3 of this gameplay walkthrough, we continue Jason and Lucia's story across Vice City and the state of Leonida, taking on new main story missions, high-stakes jobs, and intense action.
+Take customer orders, open up damaged electronics, remove screws, clean dust and grime, identify faulty components, and repair everything from old phones to retro TV
+- 🔥 12-01 **Tokyo Revengers UNLIMITED Mobile - Gameplay Walkthrough Part 1 (Android / iOS)**
+  https://www.youtube.com/watch?v=XGrojcaRnTc
+  信号词: gameplay, rpg, top
+  > Enter the world of Tokyo Manji Gang in **TOKYO REVENGERS UNLIMITED!** 🔥
 
-Explore more of the massive open world, me
-- 🔥 11-22 **Ninja Arashi 3 - Android Gameplay Walkthrough Part 1**
-  https://www.youtube.com/watch?v=rrFLv-S1PQE
-  信号词: gameplay, survival, test
-  > Welcome to Ninja Arashi 3! In this gameplay walkthrough, we step back into the shadows as the legendary ninja Arashi on a dark journey of revenge, mystery, and survival to rescue his son and uncover the truth behind his family's tragedy.
+Experience the official Tokyo Revengers mobile game, featuring the original anime storyline, intense gang battles, iconic characters, and brand-new fully voiced stories!
 
-Master deadly ninja combat by combining s
-- 🔥 11-22 **GTA 6 - Free Unlimited Money Glitch! (Infinite Cash & Fast Money Method)**
-  https://www.youtube.com/watch?v=ppkXDzacsnE
+Relive Takemichi Hanagaki's journey 
+- 🔥 11-30 **THIS CAR WILL SCAM YOU in GTA 6! 😂🚗 | Don't Fall for This!**
+  https://www.youtube.com/watch?v=EZ1AkOk5Sr0
   信号词: gameplay
-  > Welcome to Grand Theft Auto VI (GTA 6)! In this gameplay guide, we show you how to get free unlimited money fast in GTA 6 using the infinite loot respawn glitch.
+  > 🚗 Think you found a great deal in Grand Theft Auto VI? Think again! 😂
 
-Head to the abandoned red warehouse east of Hamlet in South Vice-Dale County to collect high-value stash bags, cash, 
-- 🔥 11-21 **GTA 6 - Secret Alien & UFO Mission Walkthrough (Abduction & Underground Facility)**
-  https://www.youtube.com/watch?v=zndq9883JDw
-  信号词: gameplay, is out
-  > Welcome to Grand Theft Auto VI (GTA 6)! In this gameplay walkthrough, we complete the secret Alien and UFO Easter Egg questline, covering both the nighttime UFO Abduction event and the hidden Underground Facility mission.
+This car looks like a tempting offer, but there's a catch! GTA 6 has plenty of unexpected situations, and this hilarious car-related moment is one you don't want to miss.
 
-Head out to Kelly County near the Starlet Motel after 2:0
-- 🔥 11-21 **GTA 6 - Relaxing Night Ride Through Vice City (Free Roam Night Driving Gameplay)**
-  https://www.youtube.com/watch?v=BE-pNIoct4Y
+Would you fall for this car scam? Wat
+- 🔥 11-30 **GTA 6 - Hidden Easter Egg Location 🔎 | How to Find Secret Easter Eggs in Leonida**
+  https://www.youtube.com/watch?v=eJ_7LkvxBj8
   信号词: gameplay, open world
-  > Welcome to Grand Theft Auto VI (GTA 6)! In this free roam gameplay video, we take a relaxing night ride through the neon-lit streets of Vice City and Leonida. Experience the incredible nighttime lighting, realistic reflections, dense city traffic, and vibrant atmosphere of GTA 6 
-- 🔥 11-20 **GTA 6 - Plane Crash Random Event Gameplay (Secret Crash Site & Stash)**
-  https://www.youtube.com/watch?v=XwZkH9sSIEg
-  信号词: gameplay
-  > Welcome to Grand Theft Auto VI (GTA 6)! In this gameplay video, we encounter the crazy Plane Crash Random Event while driving across the bridge in Leonida. Watch as a smoking plane goes down right overhead, kicking off an intense race to the crash site.
+  > Discover a hidden secret in Grand Theft Auto VI! 🔎🔥
 
-Track down the wreckage b
-- 🔥 11-20 **GTA 6 - Skunk Ape (Bigfoot) Easter Egg Mission & All Endings (Skunk Apeology 101)**
-  https://www.youtube.com/watch?v=4SOON1kBdL8
-  信号词: gameplay
-  > Welcome to Grand Theft Auto VI (GTA 6)! In this gameplay walkthrough, we complete the secret Skunk Ape (Bigfoot) Easter Egg mission—Skunk Apeology 101—and showcase all endings and choices in the Strangers and Freaks questline.
+The world of GTA 6 is filled with mysterious locations, hidden references, strange encounters, and unexpected discoveries.
 
-Track down the legendary creature known as Mr. Mangr
+In this video, we'll explore a hidden Easter egg location in Leonida and show you how to find this secr
+- 🔥 11-29 **GTA 6 - Random Delivery Event Goes COMPLETELY WRONG! 😂**
+  https://www.youtube.com/watch?v=kG7Aq0scUtY
+  信号词: gameplay, open world
+  > A simple delivery job turns into complete chaos in Grand Theft Auto VI! 😂🚗💥
+
+What starts as a normal random delivery event quickly goes completely wrong! Things take an unexpected turn in Vice City, leading to a chaotic and entertaining GTA 6 moment.
+
+You never know what can happ
+- 🔥 11-29 **Hunting Souls: Horror Shooter Android - Gameplay Walkthrough Part 1**
+  https://www.youtube.com/watch?v=8l1M1O6cAHg
+  信号词: beta, gameplay, open beta, survival
+  > Enter a terrifying world of ancient horrors in **HUNTING SOULS: HORROR SHOOTER!** 👁️🔥
+
+An unknown force has dragged a cruise ship into the depths. When Hank, a virologist, wakes up on a mysterious island, his assistant Saoirse is missing. The villagers have gone mad, strange crea
+- 🔥 11-29 **GTA 6 FINAL MISSION & ENDING 🔥 | The End of the Road - Grand Theft Auto VI (PS5)**
+  https://www.youtube.com/watch?v=9JmQnGqfONk
+  信号词: gameplay, launch, top
+  > The journey comes to an end! 🔥 Experience the FINAL MISSION and ENDING of Grand Theft Auto VI!
+
+Join Jason and Lucia for their final mission as they launch an assault on Giorgio's penthouse to retrieve the hard drive. Fight through the building, escape the chaos, and make one fin
+- 🔥 11-28 **GTA 6 - Randy's FULL Side Mission Storyline 🚗 | All 22 Cars, Missions & Final Reward**
+  https://www.youtube.com/watch?v=VxaRCrGNe5E
+  信号词: gameplay
+  > Complete Randy's FULL Side Mission Storyline in Grand Theft Auto VI! 🚗🔥
+
+Help Randy collect all 22 cars, complete his special vehicle missions, steal some of the rarest cars in Leonida, and finish the entire questline to claim the final reward!
+
+This complete walkthrough covers a
+- 🔥 11-27 **BGMI AIR -Android Gameplay 🔥 | Lightweight BGMI Battle Royale**
+  https://www.youtube.com/watch?v=-xkAqzlbbGo
+  信号词: gameplay, survival
+  > Experience **BGMI AIR - The Lighter Way to Play Battlegrounds Mobile India!** 🔥
+
+KRAFTON brings a new, lightweight version of BGMI, designed to deliver the familiar Battle Royale experience while using less storage and offering smoother gameplay on a wider range of devices.
+
+Jump
 
 ## Yomi_Vtuber（日本 · 日系二游测试）
 > 日本Vtuber，国产开放世界手游海外首测试玩，日系视角评测  
 > 频道: @Yomi_Vtuber | feed: https://www.youtube.com/feeds/videos.xml?channel_id=UCW7htl9_IlxgjrXkn4Vu33w
 
-最新视频：2026-11-26｜窗口内 15 个
+最新视频：2026-12-04｜窗口内 15 个
 
--    11-26 **【#鳴潮】  ピザハット最新情報はいかに🍕 2026年よみみん大賞ラハイロイ編も！ / 2K1440p #876 【#Vtuber Yomi】**
+-    12-04 **【#鳴潮】  夢見の巡り、今汐・カルロッタ詰めるぞ🔥 最新情報も！何かPVくるか…！？ / 2K1440p #883 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=DF7YCvEVmJI
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    12-03 **【#NTE】 満店御礼イベ初見プレイ！！✨ Exe遭遇タイムや占いワゴンも🔮 #PR 【Neverness to Everness】**
+  https://www.youtube.com/watch?v=v4IcCVNRX8k
+  > ▼Neverness to Everness のDLはこちらから！
+https://pwgam.es/4y3JvXr
+
+✦────────────✦
+           📢INFO
+✦────────────✦
+
+＞ Youtubeメンバーシップ ＜
+
+→   https://www.youtube.com/@Yomi_Vtuber/join
+
+【iPhoneからのメンバー加入方法】
+①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
+②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
+③ページにとんだら
+-    12-03 **【#鳴潮】  新イベ夢見の巡りイベ今日から！✨ 最強相里先生で遊べる…！？ / 2K1440p #882 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=dSw5FbV-N18
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    12-02 **【#NTE】 待ってました！！遂にExe実装！！💻💜 神引きしたいぞ…！ #PR 【Neverness to Everness】**
+  https://www.youtube.com/watch?v=HvsXQMrCo0I
+  > ▼Neverness to Everness のDLはこちらから！
+https://pwgam.es/4y3JvXr
+
+✦────────────✦
+           📢INFO
+✦────────────✦
+
+＞ Youtubeメンバーシップ ＜
+
+→   https://www.youtube.com/@Yomi_Vtuber/join
+
+【iPhoneからのメンバー加入方法】
+①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
+②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
+③ページにとんだら
+-    12-02 **【#鳴潮】  穂穂姉さん💛💜初アーカイブおめでとう✨ 最新情報や第二2周目！！ / 2K1440p #881 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=riKFZ8TDdxA
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    12-01 **【#鳴潮】  セーラちゃんと鳴潮ピザ食べながら1年振り返るコラボ💭 / 2K1440p #880 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=BR6wD78xM3Q
+  > どうもお清楚ーズです！！
+
+▼羅々華セーラちゃんのYoutubeチャンネルはこちら！
+https://www.youtube.com/@seraalara
+
+✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲー
+-    11-30 **【#鳴潮】  実績全部確認できてなかっただと…！？みんなで再確認＆FAコンテスト見よう👀！ / 2K1440p #879 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=kaDrQnt9uKg
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    11-29 **【#パニグレ】 ER07 雲郷に潜む影完走へ…！天航都市の明日はどっちだ…！？  Part118 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=IxHuLNU5mvc
+  > 必ず概要欄をお読みくださいね。
+
+①過度な指示コメントはやめてね。（あれやってこれやって等）
+②匂わせ(ここは泣ける～とか)・ネタバレ等(誰誰が犯人だよ、最後はこうなるよ)はやめてね。
+③一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。
+④よくないコメントだと判断した場合はタイムアウトやBANをする可能性があります。
+⑤初見ストーリーは人生で一度だけ！みんなで楽しもう！
+
+✦────────────✦
+           📢INFO
+✦────────────✦
+
+＞ Youtubeメンバーシップ ＜
+
+→   https://www
+-    11-29 **【#鳴潮】  第二ソラリス2周目いくかぁ！ED回収もするのでネタバレ注意⚠ 最新情報も👀！ / 2K1440p #878 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=aOds0Syo3Wk
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    11-28 **【#NTE】 Exe隊長の情報きてる～～～～💻！！編成考えたりExe準備、週末の消化チェック✅ #PR 【Neverness to Everness】**
+  https://www.youtube.com/watch?v=Bi3g307xSgo
+  > ▼Neverness to Everness のDLはこちらから！
+https://pwgam.es/4y3JvXr
+
+✦────────────✦
+           📢INFO
+✦────────────✦
+
+＞ Youtubeメンバーシップ ＜
+
+→   https://www.youtube.com/@Yomi_Vtuber/join
+
+【iPhoneからのメンバー加入方法】
+①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
+②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
+③ページにとんだら
+-    11-28 **【#鳴潮】  第四回🌼鳴潮ラジオ有音区を同時視聴👀！！ / 2K1440p 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=ak82Fu969RM
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    11-28 **【#鳴潮】  今日こそリリーガチ厳選(回光)に、Ver3.8実績チェックしよう✨ / 2K1440p #877 【#Vtuber Yomi】**
+  https://www.youtube.com/watch?v=DrK63gZi0sQ
+  > ✦────────────✦
+          🌊 WUWA
+✦────────────✦
+
+＞ ⭐夜魅のキャラ凸状況⭐　＜
+
+忌炎⇒3凸(S3 R1) 
+インリン⇒完凸＋餅武器1凸(S6 R2)
+リンネー⇒両完凸(S6 R5)
+景燃⇒完凸＋餅武器1凸(S6 R2)
+上記以外の限定/恒常キャラ⇒完凸（S6 R1）
+
+＞　鳴潮をご覧いただくときのルール　＜
+
+①過度な指示コメントはやめてね。
+②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
+③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
+④一緒に楽しんでくれる
+-    11-28 **【#雑談】 お酒だお酒だああああ！のむぞのむぞおおお！！！かんぱーい！！🍻 / BAR夜魅🍷初見さん大歓迎  #230 【#Vtuber】Part2**
+  https://www.youtube.com/watch?v=GtM7t70cYkE
+  > ぐるぐるがやばかった場合、Twitchになるかもです
+
+✦────────────✦
+           📢INFO
+✦────────────✦
+
+＞ Youtubeメンバーシップ ＜
+
+→   https://www.youtube.com/@Yomi_Vtuber/join
+
+【iPhoneからのメンバー加入方法】
+①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
+②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
+③ページにとんだら「デスクトップ用webサイト」を押す！
+　（左上or下にあるUR
+-    11-27 **【#鳴潮】  ピザハット最新情報はいかに🍕 2026年よみみん大賞ラハイロイ編も！ / 2K1440p #876 【#Vtuber Yomi】**
   https://www.youtube.com/watch?v=lTmOShMno64
   > ✦────────────✦
           🌊 WUWA
@@ -596,242 +864,3 @@ Track down the legendary creature known as Mr. Mangr
 
 ①過度な指示コメントはやめてね。
 ②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ
--    11-26 **【#鳴潮】  第二ソラリス11月編を今日こそ…！ 最新情報・ﾗﾊｲﾛｲﾌﾞﾛｯｸも！ / 2K1440p #875 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=9MD5XhRN64Y
-  > ✦────────────✦
-          🌊 WUWA
-✦────────────✦
-
-＞ ⭐夜魅のキャラ凸状況⭐　＜
-
-忌炎⇒3凸(S3 R1) 
-インリン⇒完凸＋餅武器1凸(S6 R2)
-リンネー⇒両完凸(S6 R5)
-景燃⇒完凸＋餅武器1凸(S6 R2)
-上記以外の限定/恒常キャラ⇒完凸（S6 R1）
-
-＞　鳴潮をご覧いただくときのルール　＜
-
-①過度な指示コメントはやめてね。
-②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
-③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
-④一緒に楽しんでくれる
--    11-25 **【#NTE】 タンクバトル、一緒にポイント回収しよう💣お気軽にご参加ください！！ 日課やバンケットも👀 #PR 【Neverness to Everness】**
-  https://www.youtube.com/watch?v=PfO0OBfVY7M
-  > ▼Neverness to Everness のDLはこちらから！
-https://pwgam.es/4y3JvXr
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www.youtube.com/@Yomi_Vtuber/join
-
-【iPhoneからのメンバー加入方法】
-①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
-②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
-③ページにとんだら
--    11-25 **【#鳴潮】  2026年よみみんが選ぶボス曲大賞決定じゃ！！！🏆🔥 / 2K1440p #874 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=7tWOkQvYLOU
-  > ✦────────────✦
-          🌊 WUWA
-✦────────────✦
-
-＞ ⭐夜魅のキャラ凸状況⭐　＜
-
-忌炎⇒3凸(S3 R1) 
-インリン⇒完凸＋餅武器1凸(S6 R2)
-リンネー⇒両完凸(S6 R5)
-景燃⇒完凸＋餅武器1凸(S6 R2)
-上記以外の限定/恒常キャラ⇒完凸（S6 R1）
-
-＞　鳴潮をご覧いただくときのルール　＜
-
-①過度な指示コメントはやめてね。
-②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
-③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
-④一緒に楽しんでくれる
--    11-24 **【#鳴潮】  第二ソラリス10月編から！リリー厳選もがっつりする🌼最新情報も🍕 / 2K1440p #873 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=OENmBcOswcY
-  > ✦────────────✦
-          🌊 WUWA
-✦────────────✦
-
-＞ ⭐夜魅のキャラ凸状況⭐　＜
-
-忌炎⇒3凸(S3 R1) 
-インリン⇒完凸＋餅武器1凸(S6 R2)
-リンネー⇒両完凸(S6 R5)
-景燃⇒完凸＋餅武器1凸(S6 R2)
-上記以外の限定/恒常キャラ⇒完凸（S6 R1）
-
-＞　鳴潮をご覧いただくときのルール　＜
-
-①過度な指示コメントはやめてね。
-②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
-③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
-④一緒に楽しんでくれる
--    11-23 **【#NTE】 全鑑定士の味方！爆釣おかえり🎣✨ 今期軌道外領域にも挑戦🔥#PR 【Neverness to Everness】**
-  https://www.youtube.com/watch?v=7LBG0uJmG68
-  > ▼Neverness to Everness のDLはこちらから！
-https://pwgam.es/4y3JvXr
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www.youtube.com/@Yomi_Vtuber/join
-
-【iPhoneからのメンバー加入方法】
-①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
-②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
-③ページにとんだら
--    11-23 **【#鳴潮】  今日は廃墟更新じゃ！第二ソラリス9月編もいくぞ🏫 / 2K1440p #872 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=a3JgqXy9yqw
-  > ✦────────────✦
-          🌊 WUWA
-✦────────────✦
-
-＞ ⭐夜魅のキャラ凸状況⭐　＜
-
-忌炎⇒3凸(S3 R1) 
-インリン⇒完凸＋餅武器1凸(S6 R2)
-リンネー⇒両完凸(S6 R5)
-景燃⇒完凸＋餅武器1凸(S6 R2)
-上記以外の限定/恒常キャラ⇒完凸（S6 R1）
-
-＞　鳴潮をご覧いただくときのルール　＜
-
-①過度な指示コメントはやめてね。
-②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
-③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
-④一緒に楽しんでくれる
--    11-22 **【#パニグレ】 カイウス先行動画見たい！！👀 ER07雲郷に潜む影3話から✨  Part117 ② 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=27pPBulC_2w
-  > 必ず概要欄をお読みくださいね。
-
-①過度な指示コメントはやめてね。（あれやってこれやって等）
-②匂わせ(ここは泣ける～とか)・ネタバレ等(誰誰が犯人だよ、最後はこうなるよ)はやめてね。
-③一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。
-④よくないコメントだと判断した場合はタイムアウトやBANをする可能性があります。
-⑤初見ストーリーは人生で一度だけ！みんなで楽しもう！
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www
--    11-22 **【#パニグレ】 カイウス先行動画見たい！！👀 ER07雲郷に潜む影3話から✨  Part117 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=0UvYpzcywh0
-  > 必ず概要欄をお読みくださいね。
-
-①過度な指示コメントはやめてね。（あれやってこれやって等）
-②匂わせ(ここは泣ける～とか)・ネタバレ等(誰誰が犯人だよ、最後はこうなるよ)はやめてね。
-③一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。
-④よくないコメントだと判断した場合はタイムアウトやBANをする可能性があります。
-⑤初見ストーリーは人生で一度だけ！みんなで楽しもう！
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www
--    11-22 **【#鳴潮】  マトリクス・第二ソラリスガチるぞ～✨ 何チーム作っていけるかな…！？ / 2K1440p #871 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=p8BUgUJ44_Q
-  > ✦────────────✦
-          🌊 WUWA
-✦────────────✦
-
-＞ ⭐夜魅のキャラ凸状況⭐　＜
-
-忌炎⇒3凸(S3 R1) 
-インリン⇒完凸＋餅武器1凸(S6 R2)
-リンネー⇒両完凸(S6 R5)
-景燃⇒完凸＋餅武器1凸(S6 R2)
-上記以外の限定/恒常キャラ⇒完凸（S6 R1）
-
-＞　鳴潮をご覧いただくときのルール　＜
-
-①過度な指示コメントはやめてね。
-②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
-③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
-④一緒に楽しんでくれる
--    11-21 **【#NTE】 にくきゅう大強盗 THE MONEY 夜魅視点👀！奪って奪って奪いつくすぞ！💰💸 【Neverness to Everness】**
-  https://www.youtube.com/watch?v=L30X1JsqYYQ
-  > ▼本部配信はこちら
-https://www.youtube.com/live/iHSyOfrAvjg?si=An84Nn4W9NoZrvIr
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www.youtube.com/@Yomi_Vtuber/join
-
-【iPhoneからのメンバー加入方法】
-①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
-②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ
--    11-21 **【#鳴潮】  アンナ・ルシェルの武器属性は…！？今日は第二ソラリス9月編✨マトリクスも！？  / 2K1440p #870 【#Vtuber Yomi】**
-  https://www.youtube.com/watch?v=JY9Mn8HeEoA
-  > ✦────────────✦
-          🌊 WUWA
-✦────────────✦
-
-＞ ⭐夜魅のキャラ凸状況⭐　＜
-
-忌炎⇒3凸(S3 R1) 
-インリン⇒完凸＋餅武器1凸(S6 R2)
-リンネー⇒両完凸(S6 R5)
-景燃⇒完凸＋餅武器1凸(S6 R2)
-上記以外の限定/恒常キャラ⇒完凸（S6 R1）
-
-＞　鳴潮をご覧いただくときのルール　＜
-
-①過度な指示コメントはやめてね。
-②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。
-③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）
-④一緒に楽しんでくれる
--    11-20 **【#NTE】 夕方のゆるっとNTE！バンケット10万へ・にくきゅう久々にちょっと下見👀 #PR 【Neverness to Everness】**
-  https://www.youtube.com/watch?v=vUiPlu1M-Pc
-  > ▼Neverness to Everness のDLはこちらから！
-https://pwgam.es/4y3JvXr
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www.youtube.com/@Yomi_Vtuber/join
-
-【iPhoneからのメンバー加入方法】
-①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
-②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
-③ページにとんだら
--    11-20 **【#雑談】 寒かったり暑かったり…寒暖差を一週間乗り切ったみんなで乾杯🍻 / 居酒屋夜魅🍷初見さん大歓迎  #229 【#Vtuber】Part2**
-  https://www.youtube.com/watch?v=zudCm4dZJsc
-  > ぐるぐるを許さない
-
-✦────────────✦
-           📢INFO
-✦────────────✦
-
-＞ Youtubeメンバーシップ ＜
-
-→   https://www.youtube.com/@Yomi_Vtuber/join
-
-【iPhoneからのメンバー加入方法】
-①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）
-②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ
-③ページにとんだら「デスクトップ用webサイト」を押す！
-　（左上or下にあるURLの【ぁあ】【AA】をタップ）
-④
