@@ -2,13 +2,13 @@
   "meta": {
     "script": "youtube_rss_scraper.py",
     "version": "v1.0",
-    "generated_at": "2026-12-04T09:33:31.872624+00:00",
+    "generated_at": "2026-12-11T09:01:46.760996+00:00",
     "days_window": 14,
     "channels_total": 10,
     "channels_ok": 9,
     "channels_fail": 1,
     "channels_stale": 2,
-    "total_kept_videos": 87
+    "total_kept_videos": 93
   },
   "channels": [
     {
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfKqMs1pvtASaunLYeAvtbQ",
       "channel_url": "https://www.youtube.com/channel/UCfKqMs1pvtASaunLYeAvtbQ",
       "focus": "手游Beta封闭测试录播，生存/开放世界/SLG/ARPG，NDA解禁后首测一手画面",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
@@ -38,14 +38,99 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBRRJOzY5mtgTWmwoDVFHIg",
       "channel_url": "https://www.youtube.com/channel/UCBRRJOzY5mtgTWmwoDVFHIg",
       "focus": "老牌综合手游频道，CBT首测+全球上线首发实况双覆盖，SLG/开放世界/二游素材量大",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
       "kept": 15,
-      "latest_pub": "2026-12-03T15:45:22+00:00",
+      "latest_pub": "2026-12-08T11:30:14+00:00",
       "stale": false,
       "items": [
+        {
+          "title": "INSIDE — Official Mobile Launch Gameplay (Android)",
+          "link": "https://www.youtube.com/watch?v=Su-Zy_2BF58",
+          "video_id": "Su-Zy_2BF58",
+          "thumbnail": "https://i4.ytimg.com/vi/Su-Zy_2BF58/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T11:30:14+00:00",
+          "pub_iso": "2026-12-08T11:30:14+00:00",
+          "pub_ts": 1796729414.0,
+          "categories": [],
+          "author": "TheMobileGamer",
+          "summary": "In this video I play INSIDE on Android, an award-winning atmospheric puzzle-platformer that takes you into a dark and mysterious world. Play as a young boy trapped in a disturbing environment, solve challenging puzzles, avoid deadly dangers, and uncover the secrets of a strange dystopian world.\n\n🎮 Game Details\n• Game: INSIDE\n• Developer: Playdead\n• Platform: Android\n• Genre: Puzzle / Platformer / Adventure\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.playdead.inside.full\n\n🔥 Game Highlights\n• Explore a dark and mysterious world\n• Solve challengin",
+          "signal_hits": [
+            "launch",
+            "gameplay",
+            "top"
+          ]
+        },
+        {
+          "title": "Miami Outlaw: Open World Crime — First Release Gameplay (Android)",
+          "link": "https://www.youtube.com/watch?v=CjE1w3kiRs0",
+          "video_id": "CjE1w3kiRs0",
+          "thumbnail": "https://i4.ytimg.com/vi/CjE1w3kiRs0/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T08:30:40+00:00",
+          "pub_iso": "2026-12-08T08:30:40+00:00",
+          "pub_ts": 1796718640.0,
+          "categories": [],
+          "author": "TheMobileGamer",
+          "summary": "In this video I play Miami Outlaw: Open World Crime on Android, an exciting open-world gangster game where you can explore the streets of Miami, steal cars, fight rival gangs, and escape intense police chases! Complete story missions, build your criminal empire, collect powerful vehicles, and rise from a nobody to the Kingpin of Miami.\n\n🎮 Game Details\n• Game: Miami Outlaw: Open World Crime\n• Developer: Badpixels Games\n• Platform: Android\n• Genre: Open World / Action / Crime\n• Mode: Single Player (Offline)\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.immersivebyte.mia",
+          "signal_hits": [
+            "release",
+            "gameplay",
+            "open world"
+          ]
+        },
+        {
+          "title": "Cut The Rope Remastered — Official Launch Gameplay (Android)",
+          "link": "https://www.youtube.com/watch?v=VKgs2lBTmnE",
+          "video_id": "VKgs2lBTmnE",
+          "thumbnail": "https://i3.ytimg.com/vi/VKgs2lBTmnE/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T16:45:13+00:00",
+          "pub_iso": "2026-12-06T16:45:13+00:00",
+          "pub_ts": 1796575513.0,
+          "categories": [],
+          "author": "TheMobileGamer",
+          "summary": "In this video I play Cut the Rope Remastered on Android, the classic physics-based puzzle adventure featuring the adorable candy-loving monster Om Nom! Solve tricky puzzles, cut ropes, activate clever mechanisms, collect stars, and guide delicious candy straight into Om Nom's mouth.\n\n🎮 Game Details\n• Game: Cut the Rope Remastered\n• Developer: ZeptoLab\n• Platform: Android\n• Genre: Puzzle / Physics / Casual\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered\n\n🔥 Game Highlights\n• Enjoy classic Cut the Rope puzzle gameplay\n• Feed ca",
+          "signal_hits": [
+            "launch",
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Door Kickers 2 — Official Mobile Launch Gameplay (Android)",
+          "link": "https://www.youtube.com/watch?v=clBqDLESNXM",
+          "video_id": "clBqDLESNXM",
+          "thumbnail": "https://i4.ytimg.com/vi/clBqDLESNXM/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T13:45:07+00:00",
+          "pub_iso": "2026-12-06T13:45:07+00:00",
+          "pub_ts": 1796564707.0,
+          "categories": [],
+          "author": "TheMobileGamer",
+          "summary": "In this video I play Door Kickers 2 on Android, a tactical action strategy game where you command an elite special operations team through dangerous missions! Plan your operations, coordinate your squad, breach enemy positions, and use smart tactics to complete challenging objectives. Every decision matters when lives are on the line!\n\n🎮 Game Details\n• Game: Door Kickers 2\n• Developer: KillHouse Games\n• Platform: Android\n• Genre: Tactical Strategy / Action\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.khg.doorkickers2\n\n🔥 Game Highlights\n• Command",
+          "signal_hits": [
+            "launch",
+            "gameplay",
+            "strategy"
+          ]
+        },
+        {
+          "title": "Overtake: Traffic Streamer — First Release Gameplay (Android)",
+          "link": "https://www.youtube.com/watch?v=yIuoiYII-90",
+          "video_id": "yIuoiYII-90",
+          "thumbnail": "https://i2.ytimg.com/vi/yIuoiYII-90/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T12:45:16+00:00",
+          "pub_iso": "2026-12-05T12:45:16+00:00",
+          "pub_ts": 1796474716.0,
+          "categories": [],
+          "author": "TheMobileGamer",
+          "summary": "In this video I play Overtake - Traffic Streamer on Android, an exciting highway racing game where every near miss, risky overtake, and police chase can turn you into a streaming sensation! Start with one car and no audience, dodge traffic, build your followers, defeat rival streamers, and become a legend of the racing scene.\n\n🎮 Game Details\n• Game: Overtake - Traffic Streamer\n• Developer: Tiramisu\n• Platform: Android\n• Genre: Racing / Arcade / Simulation\n• Mode: Single Player\n\n🔥 Game Highlights\n• Race through heavy traffic and perform near misses\n• Overtake vehicles and escape police chases\n•",
+          "signal_hits": [
+            "early access",
+            "release",
+            "gameplay",
+            "simulation"
+          ]
+        },
         {
           "title": "Random Dice 2 — Official Launch Gameplay (Android)",
           "link": "https://www.youtube.com/watch?v=yPAWfmAYaGo",
@@ -221,88 +306,6 @@
             "survival",
             "open world"
           ]
-        },
-        {
-          "title": "Spider Miami: Gangster Fighter • First Release Gameplay (Android)",
-          "link": "https://www.youtube.com/watch?v=EOKDyu8iQWU",
-          "video_id": "EOKDyu8iQWU",
-          "thumbnail": "https://i2.ytimg.com/vi/EOKDyu8iQWU/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T08:30:05+00:00",
-          "pub_iso": "2026-11-28T08:30:05+00:00",
-          "pub_ts": 1795854605.0,
-          "categories": [],
-          "author": "TheMobileGamer",
-          "summary": "In this video I play Spider Miami: Gangster Fighter on Android, an action-packed open-world superhero game where you swing across the city, fight gangsters, and explore the streets of Miami! Use your rope abilities, take on enemies, and experience exciting city-based action.\n\n🎮 Game Details\n• Game: Spider Miami: Gangster Fighter\n• Platform: Android\n• Genre: Action / Open World / Fighting\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.spider.miami.gangster.fighter.rope.hero.city\n\n🔥 Game Highlights\n• Explore an open-world city\n• Swing through the st",
-          "signal_hits": [
-            "release",
-            "gameplay",
-            "open world"
-          ]
-        },
-        {
-          "title": "Ninja Arashi 3 — Official Global Launch Gameplay (Android)",
-          "link": "https://www.youtube.com/watch?v=lVnptkq0gvA",
-          "video_id": "lVnptkq0gvA",
-          "thumbnail": "https://i1.ytimg.com/vi/lVnptkq0gvA/hqdefault.jpg",
-          "pub_date_raw": "2026-11-26T12:15:32+00:00",
-          "pub_iso": "2026-11-26T12:15:32+00:00",
-          "pub_ts": 1795695332.0,
-          "categories": [],
-          "author": "TheMobileGamer",
-          "summary": "In this video I play Ninja Arashi 3 on Android, the latest chapter in the legendary ninja action platformer series! Step into the shadows, master deadly combat skills, overcome dangerous traps, and embark on an intense journey filled with enemies, challenges, and adventure.\n\n🎮 Game Details\n• Game: Ninja Arashi 3\n• Developer: BPG (Black Panther Games)\n• Platform: Android\n• Genre: Action / Platformer / Adventure\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.bpg.ninjaarashi3\n\n🔥 Game Highlights\n• Experience intense ninja combat\n• Explore challenging ",
-          "signal_hits": [
-            "test",
-            "launch",
-            "global",
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Bandits: Live Laugh Loot • First Release Gameplay (Android)",
-          "link": "https://www.youtube.com/watch?v=iKY7dQqFbV4",
-          "video_id": "iKY7dQqFbV4",
-          "thumbnail": "https://i2.ytimg.com/vi/iKY7dQqFbV4/hqdefault.jpg",
-          "pub_date_raw": "2026-11-26T09:15:03+00:00",
-          "pub_iso": "2026-11-26T09:15:03+00:00",
-          "pub_ts": 1795684503.0,
-          "categories": [],
-          "author": "TheMobileGamer",
-          "summary": "In this video I play Bandits: Live Laugh Loot on Android, a chaotic action-packed adventure where you raid, loot, and fight your way through exciting challenges! Gather loot, take on enemies, and enjoy a wild adventure full of action and fun.\n\n🎮 Game Details\n• Game: Bandits: Live Laugh Loot\n• Developer: Frogmind\n• Platform: Android\n• Genre: Action / Adventure\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.frogmindgames.usg\n\n🔥 Game Highlights\n• Embark on a chaotic loot-filled adventure\n• Fight enemies and overcome challenges\n• Collect valuable loot",
-          "signal_hits": [
-            "release",
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Warnet Life — New Update Gameplay (Android)",
-          "link": "https://www.youtube.com/watch?v=npulKvHoKdQ",
-          "video_id": "npulKvHoKdQ",
-          "thumbnail": "https://i3.ytimg.com/vi/npulKvHoKdQ/hqdefault.jpg",
-          "pub_date_raw": "2026-11-24T14:45:16+00:00",
-          "pub_iso": "2026-11-24T14:45:16+00:00",
-          "pub_ts": 1795531516.0,
-          "categories": [],
-          "author": "TheMobileGamer",
-          "summary": "In this video I play Warnet Life on Android, a fun internet café simulation game where you build and manage your own warnet business! Set up computers, serve customers, upgrade your café, and grow your small internet shop into a successful business.\n\n🎮 Game Details\n• Game: Warnet Life\n• Developer: Akhir Pekan Studio\n• Platform: Android\n• Genre: Simulation / Business Management\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.AkhirPekan.WarnetSimulator\n\n🔥 Game Highlights\n• Build and manage your own internet café\n• Set up computers and serve customers",
-          "signal_hits": [
-            "gameplay",
-            "simulation"
-          ]
-        },
-        {
-          "title": "Alto's Odyssey — New Update Gameplay (Android)",
-          "link": "https://www.youtube.com/watch?v=WmbsJAKhyjk",
-          "video_id": "WmbsJAKhyjk",
-          "thumbnail": "https://i4.ytimg.com/vi/WmbsJAKhyjk/hqdefault.jpg",
-          "pub_date_raw": "2026-11-24T11:45:05+00:00",
-          "pub_iso": "2026-11-24T11:45:05+00:00",
-          "pub_ts": 1795520705.0,
-          "categories": [],
-          "author": "TheMobileGamer",
-          "summary": "In this video I play Alto's Odyssey on Android, a beautiful endless sandboarding adventure set across stunning desert landscapes. Glide across dunes, soar over canyons, bounce on hot-air balloons, and explore a breathtaking world filled with secrets and challenges.\n\n🎮 Game Details\n• Game: Alto's Odyssey\n• Developer: Team Alto\n• Publisher: Noodlecake\n• Platform: Android\n• Genre: Endless Runner / Adventure\n• Mode: Single Player\n\n📥 Download the game:\nhttps://play.google.com/store/apps/details?id=com.noodlecake.altosodyssey\n\n🔥 Game Highlights\n• Explore beautiful desert environments\n• Perform trick",
-          "signal_hits": [
-            "gameplay"
-          ]
         }
       ]
     },
@@ -315,14 +318,53 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7SIaeUWuuIrWTIOBpayDVQ",
       "channel_url": "https://www.youtube.com/channel/UC7SIaeUWuuIrWTIOBpayDVQ",
       "focus": "韩语主播，国产出海二游/开放世界海外CBT核心频道，韩服首测独家实机多",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
-      "kept": 5,
-      "latest_pub": "2026-12-03T08:55:24+00:00",
+      "kept": 8,
+      "latest_pub": "2026-12-11T07:46:22+00:00",
       "stale": false,
       "items": [
+        {
+          "title": "샘웨 다시보기 26.12.08 | 8일 & 9일 폴드 8 자랑 & 카페탐방",
+          "link": "https://www.youtube.com/watch?v=IjATCq1XM0w",
+          "video_id": "IjATCq1XM0w",
+          "thumbnail": "https://i2.ytimg.com/vi/IjATCq1XM0w/hqdefault.jpg",
+          "pub_date_raw": "2026-12-11T07:46:22+00:00",
+          "pub_iso": "2026-12-11T07:46:22+00:00",
+          "pub_ts": 1796975182.0,
+          "categories": [],
+          "author": "롱웨",
+          "summary": "12월 8일\n00:00 방송시작\n29:23 카페탐방\n41:30 이환 니샤 게임플레이 트레일러\n1:09:45 무한대 게임 소개 트레일러 (저작권 문제로 일부 삭제)\n\n12월 9일\n1:20:36 방송시작\n2:16:18 카페탐방\n2:50:46 림버스 가챠",
+          "signal_hits": []
+        },
+        {
+          "title": "샘웨 다시보기 26.12.03 | 아주르 프로밀리아 1막 마무리",
+          "link": "https://www.youtube.com/watch?v=cT5HFyar1fk",
+          "video_id": "cT5HFyar1fk",
+          "thumbnail": "https://i4.ytimg.com/vi/cT5HFyar1fk/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T06:35:10+00:00",
+          "pub_iso": "2026-12-06T06:35:10+00:00",
+          "pub_ts": 1796538910.0,
+          "categories": [],
+          "author": "롱웨",
+          "summary": "00:00 방송시작\n24:01 번 노어 블레이즈 콘셉트 트레일러\n1:13:02 아주르 프로밀리아\n7:21:19 후기",
+          "signal_hits": []
+        },
+        {
+          "title": "샘웨 다시보기 26.12.04 | 원신 7.3 공식방송",
+          "link": "https://www.youtube.com/watch?v=ZNdWT1I_SDo",
+          "video_id": "ZNdWT1I_SDo",
+          "thumbnail": "https://i3.ytimg.com/vi/ZNdWT1I_SDo/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T03:38:30+00:00",
+          "pub_iso": "2026-12-05T03:38:30+00:00",
+          "pub_ts": 1796441910.0,
+          "categories": [],
+          "author": "롱웨",
+          "summary": "00:00 방송시작\n16:02 명조 특별영상 연방의 옛이야기\n41:30 원신 7.3 공식방송\n2:32:31 화폐전쟁",
+          "signal_hits": []
+        },
         {
           "title": "샘웨 다시보기 26.12.02 | 니케 마리안 이벤트 스토리",
           "link": "https://www.youtube.com/watch?v=re7VF7IptEY",
@@ -399,7 +441,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfTBJHPAhpsHyvilX8MWzgQ",
       "channel_url": "https://www.youtube.com/channel/UCfTBJHPAhpsHyvilX8MWzgQ",
       "focus": "偏安卓手游，大量测试版APK试玩，策略/RPG/足球手游，附官网 only4gamers.xyz",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
@@ -417,249 +459,252 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChJWfOP9b-0UclIynsUuNUA",
       "channel_url": "https://www.youtube.com/channel/UChJWfOP9b-0UclIynsUuNUA",
       "focus": "游戏上线第一时间录实机，覆盖全品类，上线首日素材多，适合看正式版完整玩法",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
       "kept": 15,
-      "latest_pub": "2026-12-04T08:37:28+00:00",
+      "latest_pub": "2026-12-10T14:48:22+00:00",
       "stale": false,
       "items": [
         {
-          "title": "Sea of Remnants Gameplay (CBT)",
-          "link": "https://www.youtube.com/watch?v=cDLhwqJewfA",
-          "video_id": "cDLhwqJewfA",
-          "thumbnail": "https://i4.ytimg.com/vi/cDLhwqJewfA/hqdefault.jpg",
-          "pub_date_raw": "2026-12-04T08:37:28+00:00",
-          "pub_iso": "2026-12-04T08:37:28+00:00",
-          "pub_ts": 1796373448.0,
+          "title": "Slime Mimic: Eat & Hide Gameplay",
+          "link": "https://www.youtube.com/watch?v=a80sk8VySLg",
+          "video_id": "a80sk8VySLg",
+          "thumbnail": "https://i2.ytimg.com/vi/a80sk8VySLg/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T14:48:22+00:00",
+          "pub_iso": "2026-12-10T14:48:22+00:00",
+          "pub_ts": 1796914102.0,
           "categories": [],
           "author": "Maximumandroid - Just Good Games",
-          "summary": "Legend says that beyond the moon lies another sea—a place where all questions are answered.\n\nWhen the sailor opens their eyes once more, will they see a glass bottle floating in magenta currents, or the butterfly that once perched on a rusted mast?\n\nIn Sea of Remnants, you play as an amnesiac sailor who sets out on a strange and wondrous ocean voyage alongside R.S, a girl whose identity is shrouded in mystery, in search of your lost memories.\n\nA Ship of Stubborn Souls\nNo sailor sets out without hoping to reach the Sea of Remnants.\n\nAs Captain, recruit a diverse crew of puppetfolk and assemble ",
+          "summary": "Slime Mimic: Eat & Hide is a casual slime arena game that is easy to pick up and hard to put down. Steer your glossy green slime across the arena, munch every jelly pellet you can find and watch yourself get bigger with every bite. Spot a smaller slime? Swallow it whole. See a bigger one coming? Slip away, hide and come back stronger!\n\n🟢 EAT AND GROW\nGobble up glowing jelly pellets scattered across the arena floor. Every bite makes your slime a little bigger and a little hungrier.\n\n😋 SWALLOW SMALLER SLIMES\nPink, blue, yellow, purple: if a rival is smaller than you, it is on the menu. Chase it ",
           "signal_hits": [
-            "cbt",
-            "launch",
-            "global",
             "gameplay",
             "top"
           ]
         },
         {
-          "title": "Scary Hospital Gameplay (Horror)",
-          "link": "https://www.youtube.com/watch?v=8TjhqbYudrA",
-          "video_id": "8TjhqbYudrA",
-          "thumbnail": "https://i1.ytimg.com/vi/8TjhqbYudrA/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T21:45:32+00:00",
-          "pub_iso": "2026-12-03T21:45:32+00:00",
-          "pub_ts": 1796334332.0,
+          "title": "My Animal Town Gameplay (Official Release)",
+          "link": "https://www.youtube.com/watch?v=RJNN35-VnKQ",
+          "video_id": "RJNN35-VnKQ",
+          "thumbnail": "https://i3.ytimg.com/vi/RJNN35-VnKQ/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T08:28:45+00:00",
+          "pub_iso": "2026-12-10T08:28:45+00:00",
+          "pub_ts": 1796891325.0,
           "categories": [],
           "author": "Maximumandroid - Just Good Games",
-          "summary": "Scary Hospital is a first person survival horror game in 3D. You wake up inside an abandoned hospital with a lantern, a flashlight and no exit.\n\n Search the rooms, solve the puzzles that block your way, pick up a pistol or an axe, and escape before the zombies, monsters and ghosts find you. It plays offline, so the fear goes wherever you go.\n\nTired of horror games where all you can do is hide? In this scary hospital you can fight back. Looking for escape games with real danger? Here every locked door has something waiting behind it.\n\nEXPLORE A HAUNTED HOSPITAL\n• An abandoned hospital in full 3",
+          "summary": "Welcome to My Animal Town: Cozy Life Sim, a cozy village life sim where quirky animal villagers, charming neighborhoods and total creative freedom rule the day 🦊🐻. \n\nDesign your own town, befriend a colorful cast of characters, and enjoy a relaxing, laid-back life full of cute moments and satisfying progress.\nAll completely offline, with no Wi-Fi needed 💛.\n\n🏘️ DESIGN & DECORATE YOUR COZY TOWN\nEvery street is yours to shape. Place playful houses, cute shops and community buildings, then decorate with walkways, fences, benches, lanterns, flower beds and vibrant foliage. Whether you are planning ",
+          "signal_hits": [
+            "release",
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Base Run Gameplay",
+          "link": "https://www.youtube.com/watch?v=5kR-NZ2vVtI",
+          "video_id": "5kR-NZ2vVtI",
+          "thumbnail": "https://i2.ytimg.com/vi/5kR-NZ2vVtI/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T07:41:40+00:00",
+          "pub_iso": "2026-12-10T07:41:40+00:00",
+          "pub_ts": 1796888500.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Base Run is here! Place and merge abilities, then activate them as your hero runs the bases. \n\nBuild your defense, fight off waves of zombies, and make every lap count!\n\nIn Base Run, your hero keeps running, but your setup makes the difference. \n\nTHE ZOMBIE APOCALYPSE JUST CRASHED YOUR BASEBALL GAME.\n\nYou were playing baseball in the backyard when the undead showed up. Now the bases are your battleground, your abilities are your defense, and every lap is a fight for survival.\n\nPlace abilities on the bases, activate them as you step on them, and merge them to unleash more power against the inco",
           "signal_hits": [
             "gameplay",
             "survival"
           ]
         },
         {
-          "title": "Dead Shot Gameplay (FPS)",
-          "link": "https://www.youtube.com/watch?v=xGGXmckMbYY",
-          "video_id": "xGGXmckMbYY",
-          "thumbnail": "https://i1.ytimg.com/vi/xGGXmckMbYY/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T19:30:57+00:00",
-          "pub_iso": "2026-12-03T19:30:57+00:00",
-          "pub_ts": 1796326257.0,
+          "title": "Dispatch Gameplay (Mobile)",
+          "link": "https://www.youtube.com/watch?v=ubpFqGStnS4",
+          "video_id": "ubpFqGStnS4",
+          "thumbnail": "https://i2.ytimg.com/vi/ubpFqGStnS4/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T18:29:56+00:00",
+          "pub_iso": "2026-12-09T18:29:56+00:00",
+          "pub_ts": 1796840996.0,
           "categories": [],
           "author": "Maximumandroid - Just Good Games",
-          "summary": "Hold your ground in Dead Shot, a 3D zombie shooter where precise headshots cut through the horde. Take a fixed firing position, aim, fire, reload and survive.\n\nEvery mission puts you on the line as zombies close in. Make every shot count and keep the crowd from reaching your position.\n\nWHY YOU'LL KEEP PLAYING\n✔ Stand-and-shoot FPS action: hold your position while the zombies come to you\n✔ Headshot streaks: trigger HEAD HUNTER from 5 consecutive headshot kills and DEADSHOT from 10\n✔ Fight through 105 story missions across Dry Mile, Fallen Square and Midtown\n✔ SPEC OPS and BOUNTY MISSION unlock ",
+          "summary": "PLAY THE FIRST FOUR EPISODES FOR FREE.\n\nFrom the writers and directors of Tales from the Borderlands and The Wolf Among Us, Dispatch is a superhero workplace comedy set in modern-day Los Angeles, now on mobile.\n\nYou play as Robert Robertson, AKA Mecha Man, whose mech suit is destroyed in a fight with his nemesis. Now he's working at a superhero dispatch center, not as a hero but as the dispatcher, and his job is to turn a roster of ex-supervillains into a team. Keep them in line, keep the city safe, and quietly rebuild your suit for a shot at revenge.\n\n======\n\nSHAPE YOUR STORY\n\nEvery choice ma",
           "signal_hits": [
             "test",
-            "gameplay"
-          ]
-        },
-        {
-          "title": "KoolPals vs Comedy Manila Gameplay",
-          "link": "https://www.youtube.com/watch?v=GynmNtuYk6I",
-          "video_id": "GynmNtuYk6I",
-          "thumbnail": "https://i4.ytimg.com/vi/GynmNtuYk6I/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T17:26:13+00:00",
-          "pub_iso": "2026-12-03T17:26:13+00:00",
-          "pub_ts": 1796318773.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "KoolPals vs Comedy Manila is an arcade-style fighting game featuring 36 comedians from The KoolPals and Comedy Manila. Pick your fighter and discover their signature super, complete with character voice lines and effects.\n\nPlay Tag Team 2v2, take on a one-on-one match or the Arcade Ladder, and work on your combos in Practice. In Wi-Fi Versus, two phones on the same local network can host and join a match, each using its own touch controls.\n\nFight in venues including the KoolPals Podcast Studio, with arcade-style music, an announcer, and sound effects.\n\nGoogle Play download URL:\nhttps://play.go",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Boaz Bolt Gameplay",
-          "link": "https://www.youtube.com/watch?v=7NVUD1uFgFQ",
-          "video_id": "7NVUD1uFgFQ",
-          "thumbnail": "https://i4.ytimg.com/vi/7NVUD1uFgFQ/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T16:59:04+00:00",
-          "pub_iso": "2026-12-03T16:59:04+00:00",
-          "pub_ts": 1796317144.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "The Grey Captain has locked down the city. His storm hangs over every street and his Grey Bots have shut every pitch. \n\nBut when his grey lightning struck Boaz and his little brother Lío, it turned blue. Now they have the bolt. And blue lightning is the one thing that breaks his storm.\n\nWHAT YOU DO\n• Run and dribble through the streets with the ball at your feet.\n• Shoot the Grey Bots. Hold the button for a power shot.\n• Lightning full? Time for the Lightning Kick: the world slows to a crawl and you steer the ball from robot to robot.\n• When Lío's meter is full, he jumps on your shoulders and ",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Libertus: A Gladiator's Tale Gameplay (16+)",
-          "link": "https://www.youtube.com/watch?v=yS24YD0VpH0",
-          "video_id": "yS24YD0VpH0",
-          "thumbnail": "https://i2.ytimg.com/vi/yS24YD0VpH0/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T16:16:03+00:00",
-          "pub_iso": "2026-12-03T16:16:03+00:00",
-          "pub_ts": 1796314563.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "LIBERTUS is a third-person sword fighting game. A nameless gladiator, you must survive ten fights, from the dusty ludus to the great arena, to earn the right to leave the sand alive.\n\nCLOSE COMBAT\n• Strike, block, roll, kick to break a guard\n• Finish your opponents with executions\n• Face several enemies at once: they circle you and attack in turn\n• Brutes, duelists, shield guards, a champion: each foe calls for his own way of fighting\n\nONE DAY, SIX ARENAS\n• Ten fights, including duels over several rounds\n• Earn your gear fight after fight, up to the helmet\n• An ending to discover\n\nPROGRESSION\n",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "City Limits Gameplay",
-          "link": "https://www.youtube.com/watch?v=smTTCCtTrmU",
-          "video_id": "smTTCCtTrmU",
-          "thumbnail": "https://i4.ytimg.com/vi/smTTCCtTrmU/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T14:44:24+00:00",
-          "pub_iso": "2026-12-03T14:44:24+00:00",
-          "pub_ts": 1796309064.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Launch, bounce, and fly beyond the city skyline!\n\nTake control of your gear, aim for the perfect trajectory, and see how far you can go in this addictive distance-launching game.\n\nFEATURES\n• Simple one-tap launch controls — easy to learn, hard to master\n• Upgrade your gear to boost speed, height, and distance\n• Bounce off obstacles and ride the momentum to fly even farther\n• Unlock new equipment and cosmetics as you progress\n• Compete against your own best distance and beat your records\n• Bright, fast-paced levels that get more challenging the farther you go\n\nEvery launch is a new chance to br",
-          "signal_hits": [
-            "launch",
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Last Candle: Dungeon Escape Gameplay (Horror)",
-          "link": "https://www.youtube.com/watch?v=0OXE_MabcEI",
-          "video_id": "0OXE_MabcEI",
-          "thumbnail": "https://i1.ytimg.com/vi/0OXE_MabcEI/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T11:59:46+00:00",
-          "pub_iso": "2026-12-03T11:59:46+00:00",
-          "pub_ts": 1796299186.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Last Candle: Dungeon Escape is a first-person horror game where you must explore a terrifying underground dungeon filled with secrets, puzzles, hidden items, and a deadly monster.\n\n Trapped deep beneath the surface, your only hope of escape is to find and light three ancient candles scattered throughout the dungeon.\n\nBut escaping won't be easy.\n\nA horrifying creature roams the halls, searching for anyone who dares enter its domain. Every corridor hides danger, every room contains mysteries, and every sound could reveal your location. Stay alert, explore carefully, and do everything possible to",
-          "signal_hits": [
-            "gameplay",
-            "survival"
-          ]
-        },
-        {
-          "title": "Darkroom Gameplay (Ghost Horror)",
-          "link": "https://www.youtube.com/watch?v=6vfHMfo-O0k",
-          "video_id": "6vfHMfo-O0k",
-          "thumbnail": "https://i3.ytimg.com/vi/6vfHMfo-O0k/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T10:50:42+00:00",
-          "pub_iso": "2026-12-03T10:50:42+00:00",
-          "pub_ts": 1796295042.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Darkroom is a scary story horror game about a haunted summer camp, an old camera that sees ghosts, and the man who smiles at the back of every photo.\n\nCamp Moonlake closed in the summer of 1987, after a whole cabin of campers vanished on the last night of camp. Nobody ever found them.\n\nMae Ortiz finds her grandpa's old camera in the attic, with one roll of film left. When she looks through it, she sees children who aren't there. And at the back of every old camp photo stands a tall man with a wide smile that nobody remembers.\n\nMae and her best friend Luis ride their bikes through the dark wood",
-          "signal_hits": [
-            "gameplay",
-            "top"
-          ]
-        },
-        {
-          "title": "BuildTopia Gameplay (Battle Royale)",
-          "link": "https://www.youtube.com/watch?v=mHSEiBh9vTc",
-          "video_id": "mHSEiBh9vTc",
-          "thumbnail": "https://i2.ytimg.com/vi/mHSEiBh9vTc/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T10:20:06+00:00",
-          "pub_iso": "2026-12-03T10:20:06+00:00",
-          "pub_ts": 1796293206.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Bienvenue dans BuildTopia, un jeu de bataille royale exceptionnel. Atterrissez sur une immense carte avec d'autres joueurs et luttez pour survivre. \n\nUtilisez votre arme spéciale pour collecter des matériaux et construire des murs et des tours. \n\nTrouvez des armes originales, échappez à la tempête et adaptez-vous aux conditions météorologiques changeantes. \n\nDétruisez, construisez et combattez pour être le dernier survivant !\n\nGoogle Play download URL:\nhttps://play.google.com/store/apps/details?id=com.pineoak.cd\n\nThanks for watching BuildTopia gameplay and if you love BuildTopia review , pleas",
-          "signal_hits": [
-            "gameplay",
-            "top"
-          ]
-        },
-        {
-          "title": "Eyelord™ Returns Gameplay",
-          "link": "https://www.youtube.com/watch?v=2Be4nxW2wt0",
-          "video_id": "2Be4nxW2wt0",
-          "thumbnail": "https://i3.ytimg.com/vi/2Be4nxW2wt0/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T09:15:34+00:00",
-          "pub_iso": "2026-12-03T09:15:34+00:00",
-          "pub_ts": 1796289334.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Eyelord Returns is the overloading, eye-popping, heavy rocking pop ’em up!\nIt’s ear-splitting loud, retina-burning bright, and finger-breaking frantic.\n\nNot flying solo? Bring your friend along for the CO-OP MODE!\n(Two connected game controllers required.)\n\nOr express your diabolical designs using the built-in level editor!\n\nThe soundtrack is original heavy rock opera recorded just for this game, and the power-ups are some of the most megalithic ever! Our lightning strikes THREE TIMES!\n\nSlay your Nemesis on the leaderboards so you can show others how well you wield ultimate power, upgrade your",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Kickstorm Gameplay",
-          "link": "https://www.youtube.com/watch?v=XUX-3DvJCSY",
-          "video_id": "XUX-3DvJCSY",
-          "thumbnail": "https://i1.ytimg.com/vi/XUX-3DvJCSY/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T19:11:53+00:00",
-          "pub_iso": "2026-12-01T19:11:53+00:00",
-          "pub_ts": 1796152313.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Kickstorm: Door Kick Action is a fast first-person action game where your feet are the deadliest weapon in town. \n\nSmash doors off their hinges, launch goons across the room and chain kicks into slow-motion ragdoll chaos.\n\nKICK EVERYTHING\n• Doors fly off and flatten whoever stands behind them\n• Goons, barrels, guns and furniture all react with real physics\n• Grab a dropped pistol or shotgun, fire it, then throw it at the next guy\n\n21 LEVELS, 7 DISTRICTS\n• From rundown slum apartments to toxic sewers and a neon skyscraper\n• Pistol goons, shotgun brutes, shield guards, bombers and slimy toad cre",
-          "signal_hits": [
-            "launch",
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Homefall Gameplay",
-          "link": "https://www.youtube.com/watch?v=7dIhv1dH814",
-          "video_id": "7dIhv1dH814",
-          "thumbnail": "https://i4.ytimg.com/vi/7dIhv1dH814/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T18:10:05+00:00",
-          "pub_iso": "2026-12-01T18:10:05+00:00",
-          "pub_ts": 1796148605.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Homefall is a colony builder on Veyra, a green planet with two moons.\n\nThe colony ship Artemis has found a new home. You go down first, in the lander Apollo. Commander Eva Talon guides you over the radio, and ECHO, the lander's AI, flies along. Build a colony in full 3D, by day and by night, in rain, snow and thunderstorms.\n\nBUILD\n• Place homes, factories, farms and decorations; roads connect to the door by themselves.\n• Terraform the mysterious land around your colony and turn it green, strip by strip.\n\nDEFEND\n• Lead heroes through the Frontier and the hives of the Swarm. Every hero has an el",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Top Troopers Gameplay (Early access)",
-          "link": "https://www.youtube.com/watch?v=RHlzOvSoTGM",
-          "video_id": "RHlzOvSoTGM",
-          "thumbnail": "https://i3.ytimg.com/vi/RHlzOvSoTGM/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T12:31:49+00:00",
-          "pub_iso": "2026-12-01T12:31:49+00:00",
-          "pub_ts": 1796128309.0,
-          "categories": [],
-          "author": "Maximumandroid - Just Good Games",
-          "summary": "Intel says there are plenty of bugs to go around. Your job, Commander, is to keep the recruits coming.\n\nTop Troopers is a sci-fi military strategy game where you train recruits for war against the bugs. Your infantry holds the line on its own. You decide how to equip your troopers for the next wave. Give them enough firepower and they can take another outpost from the bugs.\n\nGoogle Play download URL:\nhttps://play.google.com/store/apps/details?s&id=com.broodwar.gulfgames\n\nThanks for watching Top Troopers gameplay and if you love Top Troopers review , please leave a comment for more content like",
-          "signal_hits": [
-            "early access",
             "gameplay",
             "top",
             "strategy"
           ]
         },
         {
-          "title": "Patima Gameplay (Horror)",
-          "link": "https://www.youtube.com/watch?v=7d3-RHBe3Pw",
-          "video_id": "7d3-RHBe3Pw",
-          "thumbnail": "https://i4.ytimg.com/vi/7d3-RHBe3Pw/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T11:57:13+00:00",
-          "pub_iso": "2026-12-01T11:57:13+00:00",
-          "pub_ts": 1796126233.0,
+          "title": "Ruby Says: Wrong Move Gameplay (Horror)",
+          "link": "https://www.youtube.com/watch?v=Do5wuSBSULk",
+          "video_id": "Do5wuSBSULk",
+          "thumbnail": "https://i1.ytimg.com/vi/Do5wuSBSULk/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T16:09:06+00:00",
+          "pub_iso": "2026-12-09T16:09:06+00:00",
+          "pub_ts": 1796832546.0,
           "categories": [],
           "author": "Maximumandroid - Just Good Games",
-          "summary": "★ A haunted Tamil village house. 5 hours. One ghost who crawls on the walls. ★\n\nEveryone in the village called her Patima.\n\nShe was the old woman of the big house at the end of the lane: the one who drew the kolam every dawn and lit the lamp in the pooja room every dusk. One night, forty years ago, the lamp went out in the middle of her prayer. Patima never left the house again.\n\nNow you're back for the first time since you were a child. You wake up at 10 PM. The windows are barred. The main door is boarded, padlocked and wired shut. And something is crawling across the ceiling.\n\nYou have unti",
+          "summary": "Welcome to Ruby Says: Wrong Move, a scary horror game where following the rules is your only chance to survive!\n\nRuby is watching you. Listen carefully to her commands, stay focused, and make the right moves. One wrong decision could change everything.\n\nInspired by classic Simon Says challenges, this survival horror game combines scary moments, psychological suspense, and challenging tasks in a mysterious environment.\n\nExplore a creepy house, complete unexpected challenges, and pay close attention to every instruction. Stay alert as the atmosphere becomes increasingly unsettling.\n\nGame Feature",
+          "signal_hits": [
+            "test",
+            "gameplay",
+            "survival"
+          ]
+        },
+        {
+          "title": "Octo Arms Gameplay",
+          "link": "https://www.youtube.com/watch?v=ZHg8VAhffTQ",
+          "video_id": "ZHg8VAhffTQ",
+          "thumbnail": "https://i3.ytimg.com/vi/ZHg8VAhffTQ/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T15:31:40+00:00",
+          "pub_iso": "2026-12-09T15:31:40+00:00",
+          "pub_ts": 1796830300.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Meet Kora, a little octopus with a big plan. She lives in a cosy underwater shipyard, and one day she sets off along the old road across the sea floor. Every chapter of the road is a new world to climb.\n\nCLIMB WITH TENTACLES\nGrab a wall and pull yourself up arm over arm. Your grip is limited, so watch the grip ring, rest on ledges and plan the route before you jump. This is a climbing and parkour adventure where every handhold counts and one careless fall can send you back down.\n\nGROW NEW ARMS\nYou start with just two tentacles. Train on the treadmills at home, gain XP, level up and grow a new ",
+          "signal_hits": [
+            "gameplay",
+            "top"
+          ]
+        },
+        {
+          "title": "Echo of the Pond: Nine Nights Gameplay (Horror)",
+          "link": "https://www.youtube.com/watch?v=w3_PXbXazUE",
+          "video_id": "w3_PXbXazUE",
+          "thumbnail": "https://i4.ytimg.com/vi/w3_PXbXazUE/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T14:28:35+00:00",
+          "pub_iso": "2026-12-09T14:28:35+00:00",
+          "pub_ts": 1796826515.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Echo of the Pond is a single-player 3D story horror game set on sixteen night islands of a black swamp. The whole story plays offline.\n\nA girl wakes up in cold water. No name, no face, no memory. Everything alive runs from her or hunts her. Across the swamp stand nine dead lanterns. Light them, gather the things that still remember her, and piece together who she was — and who is waiting for her at home.\n\nThen her little brother finds her. Take Idan by the hand and lead him across the swamp. He helps a little: a stone, a kick, a shout. Hurt him three times and he hides and cries. The truth wai",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Nick & Tani: Silly School Days Gameplay",
+          "link": "https://www.youtube.com/watch?v=1UgxDjPVb0s",
+          "video_id": "1UgxDjPVb0s",
+          "thumbnail": "https://i2.ytimg.com/vi/1UgxDjPVb0s/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T13:41:04+00:00",
+          "pub_iso": "2026-12-09T13:41:04+00:00",
+          "pub_ts": 1796823664.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Welcome to Nick & Tani: Silly School Days, where ordinary school life turns into an adventure filled with funny pranks, silly choices, and unexpected surprises!\n\nJoin Nick and Tani as they navigate hilarious school situations with Miss T, the Scary Teacher. From forgotten homework and classroom mischief to playful challenges and embarrassing moments, there's never a dull day at school.\n\nIf you enjoy school games, funny games, and interactive storytelling, get ready to experience school life with a mischievous twist!\n\nMAKE YOUR OWN CHOICES\n\nBecome part of an interactive story where your choices",
+          "signal_hits": [
+            "launch",
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Gang Wars Gameplay (PVP)",
+          "link": "https://www.youtube.com/watch?v=vXVSxdy1vmw",
+          "video_id": "vXVSxdy1vmw",
+          "thumbnail": "https://i3.ytimg.com/vi/vXVSxdy1vmw/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T11:05:04+00:00",
+          "pub_iso": "2026-12-09T11:05:04+00:00",
+          "pub_ts": 1796814304.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Gang Fights is a fast-paced PvP battle game where every fight is a test of strategy, timing, and team building.\n\nChoose three heroes and take on real opponents in exciting arena battles. Build a squad from a wild cast of fighters: a rocket launcher, a mad scientist, a pizza girl, a police officer, a slime, and many more. Every hero has a unique ability that can change the course of battle.\n\nUse energy wisely to activate your heroes’ abilities at the perfect moment. Blast enemies with rockets, surprise rivals with clever science, and combine your team’s strengths to defeat every opponent. The p",
+          "signal_hits": [
+            "test",
+            "launch",
+            "gameplay",
+            "strategy"
+          ]
+        },
+        {
+          "title": "Lightkeeper: Winter Survival Gameplay (Fear)",
+          "link": "https://www.youtube.com/watch?v=4HJZ7u3t9k0",
+          "video_id": "4HJZ7u3t9k0",
+          "thumbnail": "https://i1.ytimg.com/vi/4HJZ7u3t9k0/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T16:07:55+00:00",
+          "pub_iso": "2026-12-08T16:07:55+00:00",
+          "pub_ts": 1796746075.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Welcome to Lightkeeper: Winter Survival ,You are the keeper of a lighthouse on a frozen northern island.\n\nThe light must burn\nYou are the keeper of a lighthouse on a small island in a frozen bay. The radio is your only line to the mainland. The weather turns before your eyes, from sun to storm. The storm blows the lamp out, and climbing the gallery to light it again means walking into the dark.\n\nWarmth means coal\nThe stove burns coal, and without it the house goes cold. Fuel the old SUV, drive to the abandoned mine, dig coal with a pickaxe and haul it home before the fire dies.\n\nSomething walk",
+          "signal_hits": [
+            "gameplay",
+            "survival"
+          ]
+        },
+        {
+          "title": "MISFITZ Gameplay (PVP)",
+          "link": "https://www.youtube.com/watch?v=vD5U3LvQTrc",
+          "video_id": "vD5U3LvQTrc",
+          "thumbnail": "https://i3.ytimg.com/vi/vD5U3LvQTrc/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T13:17:53+00:00",
+          "pub_iso": "2026-12-08T13:17:53+00:00",
+          "pub_ts": 1796735873.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Team up with anyone you meet in MISFITZ PvP Extraction Shooter\n, a 16-player extraction shooter. Leave the team whenever you want… but remember, your allies can too. Will you escape together, or will they turn on you for your loot?\n\nCustomize your MISFITZ with skill trees and craft gear to suit your play style. Then dive into thrilling runs, solo or with friends, to fight players and Trashbots for loot. In trouble? Talk your way out with optional proximity voice chat.\n\nStay for more loot, or get out with what you've found? Extract alive and it's yours to keep. Get taken out and your loot drops",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Under Fire Gameplay (Early access)",
+          "link": "https://www.youtube.com/watch?v=-ovXcKcapTQ",
+          "video_id": "-ovXcKcapTQ",
+          "thumbnail": "https://i2.ytimg.com/vi/-ovXcKcapTQ/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T12:51:57+00:00",
+          "pub_iso": "2026-12-08T12:51:57+00:00",
+          "pub_ts": 1796734317.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Play Under Fire: Dragon RTS and Conquer the world as the Ember Matriarch, or save it as the hero who stops her.\n\nConquer the world as the Ember Matriarch, a dragon raising her brood against every town in reach. Or save it as a hero of the free peoples, leading a warband to stop her.\n\nFree in this app today: the opening film, the dragon campaign's tutorial and two of its missions, and the hero campaign's first region of five battles. No ads. No time limit. The full game comes later as one in-app purchase.\n\nTHE DRAGON CAMPAIGN: CONQUER\n• Build nests and hatch eggs. Feed your whelps until they gr",
+          "signal_hits": [
+            "early access",
+            "gameplay",
+            "top"
+          ]
+        },
+        {
+          "title": "Wake Wars Gameplay",
+          "link": "https://www.youtube.com/watch?v=1noTRkZBt9w",
+          "video_id": "1noTRkZBt9w",
+          "thumbnail": "https://i2.ytimg.com/vi/1noTRkZBt9w/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T12:09:13+00:00",
+          "pub_iso": "2026-12-08T12:09:13+00:00",
+          "pub_ts": 1796731753.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Wake Wars is a boat racing game where the water is the track. Every speed boat, jet ski and offshore racer cuts its own wake into live water, and the boats ahead leave theirs for you to ride through. Overtaking means crossing someone's wash.\n\n13 REAL PLACES\nEach course started from photographs of a real stretch of water, matched to it in colour, clarity and the way it moves:\n• A lagoon in the Maldives\n• Ine Bay in Japan\n• The flooded backwaters of Goa\n• The Dalmatian islands of Croatia\n• The Colorado through the Grand Canyon\n• The khlongs and floating market of Bangkok\n• The black water of the",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "EMBER : Memory of Light Gameplay",
+          "link": "https://www.youtube.com/watch?v=8bvGtnQf0Zo",
+          "video_id": "8bvGtnQf0Zo",
+          "thumbnail": "https://i1.ytimg.com/vi/8bvGtnQf0Zo/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T11:10:08+00:00",
+          "pub_iso": "2026-12-08T11:10:08+00:00",
+          "pub_ts": 1796728208.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "Walk rings of light around the shadows. 108 dark chambers. One ember.\n\nYou are the last ember of a fire that went out long ago. The dark has forgotten what light was. Remind it.\n\nEvery step you take leaves a footprint of light on the floor — and every footprint slowly fades. Walk a closed ring around a shadow before your light runs out, and the ring turns blue and burns it away.\n\nTHE LIGHT IS YOUR ONLY TOOL\n• Close the ring — circle shadows with your own footsteps to destroy them.\n• Scatter the embers — throw a handful of violet stones when there is no room to circle.\n• Light the fuse — lay fi",
+          "signal_hits": [
+            "global",
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Stickman Kombat 2D Gameplay",
+          "link": "https://www.youtube.com/watch?v=rPofGeOBJAo",
+          "video_id": "rPofGeOBJAo",
+          "thumbnail": "https://i3.ytimg.com/vi/rPofGeOBJAo/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T10:32:11+00:00",
+          "pub_iso": "2026-12-08T10:32:11+00:00",
+          "pub_ts": 1796725931.0,
+          "categories": [],
+          "author": "Maximumandroid - Just Good Games",
+          "summary": "⚔️ FIGHTERS: Unique characters, each with their own moves, style, and special attacks.\n\n🗼 TOWERS: Fight through battles, defeating all enemies. Every tower is a challenge and a chance to unlock a new fighter.\n\n💣 EFFECTS: Camera shake, flashes, zoom, animations, and special effects make every attack thrilling.\n\n🧠 DEPTH: Manage stamina, chain combos, hit airborne foes, use blocks and breakers. Control the fight—or lose it.\n\nGoogle Play download URL:\nhttps://play.google.com/store/apps/details?&id=com.gamepush.stickman_kombat\n\nThanks for watching Stickman Kombat 2D gameplay and if you love Stickma",
           "signal_hits": [
             "gameplay"
           ]
@@ -675,14 +720,120 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBcfEifmET-HYuu8audsPuQ",
       "channel_url": "https://www.youtube.com/channel/UCBcfEifmET-HYuu8audsPuQ",
       "focus": "专门展示新上线手游，首发开荒实机，偏轻量化新游，海外独立手游/轻度策略上线素材",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
-      "kept": 7,
-      "latest_pub": "2026-12-04T00:56:31+00:00",
+      "kept": 10,
+      "latest_pub": "2026-12-10T21:32:32+00:00",
       "stale": false,
       "items": [
+        {
+          "title": "ABC Mouse NETFLIX - Gameplay Walkthrough Part 1 (iOS, Android)",
+          "link": "https://www.youtube.com/watch?v=78qzugZABfI",
+          "video_id": "78qzugZABfI",
+          "thumbnail": "https://i4.ytimg.com/vi/78qzugZABfI/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T21:32:32+00:00",
+          "pub_iso": "2026-12-10T21:32:32+00:00",
+          "pub_ts": 1796938352.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "ABC Mouse NETFLIX - Gameplay Walkthrough Part 1 (iOS, Android)\n\nGame Description: Explore early learning games and interactive activities for kids. Little ones can find the fun in reading, math and more as they learn through play.",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "PAW Patrol: The Game NETFLIX Full Gameplay Walkthrough! Cleaning Mud Of Chase's Truck",
+          "link": "https://www.youtube.com/watch?v=J_3-LabnnB8",
+          "video_id": "J_3-LabnnB8",
+          "thumbnail": "https://i3.ytimg.com/vi/J_3-LabnnB8/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T06:36:55+00:00",
+          "pub_iso": "2026-12-10T06:36:55+00:00",
+          "pub_ts": 1796884615.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "PAW Patrol: The Game NETFLIX Full Gameplay Walkthrough! Cleaning Mud Of Chase's Truck\n\nGame Description: gameplay walkthrough video for Paw Patrol The Game",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Gabby's Dollhouse NETFLIX - Gameplay Walkthrough Part 1 (iOS, Android)",
+          "link": "https://www.youtube.com/watch?v=VmBFdn76WAo",
+          "video_id": "VmBFdn76WAo",
+          "thumbnail": "https://i3.ytimg.com/vi/VmBFdn76WAo/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T03:24:10+00:00",
+          "pub_iso": "2026-12-08T03:24:10+00:00",
+          "pub_ts": 1796700250.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "Gabby's Dollhouse NETFLIX Walkthrough Part 1! Discover The Magic of Gabby's Dollhouse!\n\nGame Description: Join Gabby and her tiny cat pals for interactive fun in this kids' game full of sprinkles and sparkles. Explore, play and create in every room!\n\niOS - https://apps.apple.com/us/app/gabbys-dollhouse-netflix/id6776787502\nAndroid - https://play.google.com/store/apps/details?id=com.netflix.NGP.GabbysDollhouseNetflix&hl=en",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "PAW PATROL The Movie Adventure City Calls Gameplay Walkthrough Part 26 - Rocky Builds A Dam!",
+          "link": "https://www.youtube.com/watch?v=_t3Uvm8qWaM",
+          "video_id": "_t3Uvm8qWaM",
+          "thumbnail": "https://i4.ytimg.com/vi/_t3Uvm8qWaM/hqdefault.jpg",
+          "pub_date_raw": "2026-12-07T04:41:11+00:00",
+          "pub_iso": "2026-12-07T04:41:11+00:00",
+          "pub_ts": 1796618471.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "PAW PATROL The Movie Adventure City Calls Gameplay Walkthrough Part 26 - Rocky Builds A Dam!\n\nPaw Patrol The Movie: Adventure City Calls Gameplay Walkthrough Video.\n\n#pawpatrol",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Z Squad: Pixel Zombie Roguelike - Gameplay Walkthrough Part 1 (iOS, Android)",
+          "link": "https://www.youtube.com/watch?v=JR4nThhkpfY",
+          "video_id": "JR4nThhkpfY",
+          "thumbnail": "https://i3.ytimg.com/vi/JR4nThhkpfY/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T19:50:04+00:00",
+          "pub_iso": "2026-12-06T19:50:04+00:00",
+          "pub_ts": 1796586604.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "Z Squad: Pixel Zombie Roguelike - Gameplay Walkthrough Part 1 (iOS, Android)\n\niOS - https://apps.apple.com/us/app/z-squad/id6763394067\nAndroid - TBA",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Pizza Girls New Game Update! Lego Bluey Gameplay Walkthrough",
+          "link": "https://www.youtube.com/watch?v=Wh_yJCqTAQA",
+          "video_id": "Wh_yJCqTAQA",
+          "thumbnail": "https://i4.ytimg.com/vi/Wh_yJCqTAQA/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T10:37:48+00:00",
+          "pub_iso": "2026-12-06T10:37:48+00:00",
+          "pub_ts": 1796553468.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "Pizza Girls New Game Update! Lego Bluey Gameplay Walkthrough\n\nGame Description: lego bluey new update gameplay\n\n#bluey",
+          "signal_hits": [
+            "gameplay",
+            "new game"
+          ]
+        },
+        {
+          "title": "Prince Of Persia: The Lost Corwn - Gameplay Walkthrough Part 1 (Apple Arcade)",
+          "link": "https://www.youtube.com/watch?v=r3_-DfrhKr0",
+          "video_id": "r3_-DfrhKr0",
+          "thumbnail": "https://i3.ytimg.com/vi/r3_-DfrhKr0/hqdefault.jpg",
+          "pub_date_raw": "2026-12-04T21:37:36+00:00",
+          "pub_iso": "2026-12-04T21:37:36+00:00",
+          "pub_ts": 1796420256.0,
+          "categories": [],
+          "author": "NewMobileGames",
+          "summary": "Prince Of Persia: The Lost Corwn - Gameplay Walkthrough Part 1 (Apple Arcade)\n\nGame Description: Prince of Persia gameplay walkthrough Part 1 video.\n\niOS - https://apps.apple.com/us/app/prince-of-persia-lost-crown/id6762112587",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
         {
           "title": "Plant VS Zombies Replanted - Gameplay Walkthrough Part 1 (iOS, Android)",
           "link": "https://www.youtube.com/watch?v=yd9LlVjj12k",
@@ -727,68 +878,6 @@
           "signal_hits": [
             "gameplay"
           ]
-        },
-        {
-          "title": "TINY WAR: Kingdom Defense - Gameplay Walkthrough Part 1 (iOS, Android)",
-          "link": "https://www.youtube.com/watch?v=n4YmON8jo6s",
-          "video_id": "n4YmON8jo6s",
-          "thumbnail": "https://i3.ytimg.com/vi/n4YmON8jo6s/hqdefault.jpg",
-          "pub_date_raw": "2026-11-25T20:09:22+00:00",
-          "pub_iso": "2026-11-25T20:09:22+00:00",
-          "pub_ts": 1795637362.0,
-          "categories": [],
-          "author": "NewMobileGames",
-          "summary": "TINY WAR: Kingdom Defense - Gameplay Walkthrough Part 1 (iOS, Android)\n\nGame Description: Pick cards, deploy units, and crush wave after wave in fast roguelike defense battles.\nTiny War: Kingdom Defense — a tactical roguelike defense game where you lead the charge.\n\niOS - https://apps.apple.com/us/app/tiny-war-kingdom-defense/id6788287421\nAndroid - https://play.google.com/store/apps/details?id=com.neptune.tkdefense&hl=en",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Butcher Hero: Monster Idle RPG - Area 9 Ember Isles - Gameplay Walkthrough Part 9 (iOS, Android)",
-          "link": "https://www.youtube.com/watch?v=JNq6eVaqiWI",
-          "video_id": "JNq6eVaqiWI",
-          "thumbnail": "https://i3.ytimg.com/vi/JNq6eVaqiWI/hqdefault.jpg",
-          "pub_date_raw": "2026-11-25T01:30:10+00:00",
-          "pub_iso": "2026-11-25T01:30:10+00:00",
-          "pub_ts": 1795570210.0,
-          "categories": [],
-          "author": "NewMobileGames",
-          "summary": "Butcher Hero: Monster Idle RPG - Area 9 Ember Isles - Gameplay Walkthrough Part 9 (iOS, Android)\n\nGame Description: Enter Butcher Hero, an idle action RPG where every enemy becomes fuel for your next upgrade. Explore hostile sand zones, throw your chain hook, pull monsters and aliens into range, earn XP, and devour their power to build a stronger hero.\n\niOS - https://apps.apple.com/us/app/butcher-hero-hooknchew-rpg/id6757722046\nAndroid - https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en",
-          "signal_hits": [
-            "gameplay",
-            "idle",
-            "rpg"
-          ]
-        },
-        {
-          "title": "PURE CRIME: Gangstar City RP - Gameplay Walkthrough Part 1 (iOS, Android)",
-          "link": "https://www.youtube.com/watch?v=KRdthOELNMo",
-          "video_id": "KRdthOELNMo",
-          "thumbnail": "https://i4.ytimg.com/vi/KRdthOELNMo/hqdefault.jpg",
-          "pub_date_raw": "2026-11-24T15:14:41+00:00",
-          "pub_iso": "2026-11-24T15:14:41+00:00",
-          "pub_ts": 1795533281.0,
-          "categories": [],
-          "author": "NewMobileGames",
-          "summary": "PURE CRIME: Gangstar City RP - Gameplay Walkthrough Part 1 (iOS, Android)\n\nGame Description: Enter the world of Pure Crime, an open-world gangster action adventure where crime, cars and chaos are all part of everyday life. Explore a huge city, build your Reputation and rise from small-time crook to the most feared name on the streets!\n\niOS - https://apps.apple.com/us/app/pure-crime-gangster-city-rp/id6642710674\nAndroid - https://play.google.com/store/apps/details?id=com.miniclip.crime1&hl=en",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "PAW PATROL The Movie Adventure City Calls Gameplay Walkthrough Part 25 - Chase's Pursuit Car",
-          "link": "https://www.youtube.com/watch?v=64IDOqaW-2s",
-          "video_id": "64IDOqaW-2s",
-          "thumbnail": "https://i3.ytimg.com/vi/64IDOqaW-2s/hqdefault.jpg",
-          "pub_date_raw": "2026-11-22T17:11:24+00:00",
-          "pub_iso": "2026-11-22T17:11:24+00:00",
-          "pub_ts": 1795367484.0,
-          "categories": [],
-          "author": "NewMobileGames",
-          "summary": "PAW PATROL The Movie Adventure City Calls Gameplay Walkthrough Part 25 - Chase's Pursuit Car\n\nPaw Patrol The Movie: Adventure City Calls Gameplay Walkthrough Video.\n\n#pawpatrol",
-          "signal_hits": [
-            "gameplay"
-          ]
         }
       ]
     },
@@ -801,14 +890,177 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7tDN9kJtfQjOxekZwWyFVw",
       "channel_url": "https://www.youtube.com/channel/UC7tDN9kJtfQjOxekZwWyFVw",
       "focus": "厂商提前寄送测试包/上线版本，第一时间First Look，剪辑干净，官方合作向实机演示",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
       "kept": 15,
-      "latest_pub": "2026-12-03T21:52:15+00:00",
+      "latest_pub": "2026-12-11T07:00:22+00:00",
       "stale": false,
       "items": [
+        {
+          "title": "Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Everest All Puzzle Levels",
+          "link": "https://www.youtube.com/watch?v=TuC5kxhXrkk",
+          "video_id": "TuC5kxhXrkk",
+          "thumbnail": "https://i1.ytimg.com/vi/TuC5kxhXrkk/hqdefault.jpg",
+          "pub_date_raw": "2026-12-11T07:00:22+00:00",
+          "pub_iso": "2026-12-11T07:00:22+00:00",
+          "pub_ts": 1796972422.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Everest All Puzzle Levels\n\nPaw Patrol Mighty Pups Save Adventure Bay gameplay video.\n\n#pawpatrol #pawpatrolmightypupssaveadventurebay \n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "The Baby in Yellow Christmas Chapter Full Gameplay Walkthrough (iOS Android)",
+          "link": "https://www.youtube.com/watch?v=L-o2t83324E",
+          "video_id": "L-o2t83324E",
+          "thumbnail": "https://i1.ytimg.com/vi/L-o2t83324E/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T13:00:16+00:00",
+          "pub_iso": "2026-12-10T13:00:16+00:00",
+          "pub_ts": 1796907616.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "The Baby in Yellow Christmas Chapter Full Gameplay Walkthrough (iOS Android)\n\nchristmas chapter full walkthrough.\n\nhow to reach me - mgdailyofficial@gmail.com\n\n#thebabyinyellowgameplay #thebabyinyellow",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "HOT WHEELS UNLIMITED Walkthrough! Cool New Car Customizer!",
+          "link": "https://www.youtube.com/watch?v=2HIDL6EnPpA",
+          "video_id": "2HIDL6EnPpA",
+          "thumbnail": "https://i3.ytimg.com/vi/2HIDL6EnPpA/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T03:42:02+00:00",
+          "pub_iso": "2026-12-10T03:42:02+00:00",
+          "pub_ts": 1796874122.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "HOT WHEELS UNLIMITED Walkthrough! Cool New Car Customizer!\n\nNew Wrecking Raceway! Create ultimate chaos in this new Builder Mode! Build with new track pieces and decorations, including the epic Crushzilla! Smash breakable pieces in race mode!\n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": []
+        },
+        {
+          "title": "Gabby's Dollhouse NETFLIX - Gameplay Walkthrough Part 1 (iOS Android)",
+          "link": "https://www.youtube.com/watch?v=_PO4kXMz2ps",
+          "video_id": "_PO4kXMz2ps",
+          "thumbnail": "https://i4.ytimg.com/vi/_PO4kXMz2ps/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T14:00:34+00:00",
+          "pub_iso": "2026-12-09T14:00:34+00:00",
+          "pub_ts": 1796824834.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "Gabby's Dollhouse NETFLIX - Gameplay Walkthrough Part 1 (iOS Android)\n\nDiscover the magic of \"Gabby's Dollhouse.\" With eight cat-tastic, colorful rooms full of fun and surprises, there's so much to do in this a-meow-zing app. Check the Meow Meow Mailbox for daily deliveries, snap some pics with the Kitty Cam and play with Gabby, Pandy Paws and the Gabby Cats from the hit DreamWorks show. It's time to get tiny!\n\niTunes Link - https://apps.apple.com/us/app/gabbys-dollhouse-cat-games/id1488385103\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.netflix.NGP.GabbysDollhouseNetfl",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "OVERPEAK - Gameplay Walkthrough Part 3 - Chapter 3 (iOS Android)",
+          "link": "https://www.youtube.com/watch?v=gq--41wgQRg",
+          "video_id": "gq--41wgQRg",
+          "thumbnail": "https://i4.ytimg.com/vi/gq--41wgQRg/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T09:00:20+00:00",
+          "pub_iso": "2026-12-09T09:00:20+00:00",
+          "pub_ts": 1796806820.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "OVERPEAK - Gameplay Walkthrough Part 3 - Chapter 3 (iOS Android)\n\nOverPeak is a chaotic open-world action game set in Prism City. Play as Jason Fieldway, also known as Subject OP. A Starbridge experiment who died during a mysterious procedure.\n\niTunes Link - https://apps.apple.com/us/app/overpeak/id6756866602\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.rusergames.overpeak&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "BLUEYS QUEST FOR THE GOLD PEN English Voice Over Walkthrough Part 7! Final Mission!",
+          "link": "https://www.youtube.com/watch?v=WIplmNDQZW8",
+          "video_id": "WIplmNDQZW8",
+          "thumbnail": "https://i4.ytimg.com/vi/WIplmNDQZW8/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T13:00:32+00:00",
+          "pub_iso": "2026-12-08T13:00:32+00:00",
+          "pub_ts": 1796734832.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "BLUEYS QUEST FOR THE GOLD PEN English Voice Over Walkthrough Part 7! Final Mission!\n\nBLUEYS QUEST FOR THE GOLD PEN gameplay walkthrough video.\n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Blood Horde: Zombie Outbreak - Gameplay Walkthrough Part 3 - Missions 31-50 (iOS Android)",
+          "link": "https://www.youtube.com/watch?v=NaYpaCZoJTw",
+          "video_id": "NaYpaCZoJTw",
+          "thumbnail": "https://i3.ytimg.com/vi/NaYpaCZoJTw/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T10:00:17+00:00",
+          "pub_iso": "2026-12-08T10:00:17+00:00",
+          "pub_ts": 1796724017.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "Blood Horde: Zombie Outbreak - Gameplay Walkthrough Part 3 - Missions 31-50 (iOS Android)\n\nLooking for offline games with zombie shooting and gun action? A deadly zombie outbreak has begun. Grab your gun, face the blood horde, and fight to survive in an offline zombie FPS shooter.\n\niTunes Link - https://apps.apple.com/us/app/blood-horde-zombie-outbreak/id6812999145\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.dead.strike.blood.zombie&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "PAW Patrol: The Game NETFLIX - Gameplay Walkthrough Part 2 (iOS Android)",
+          "link": "https://www.youtube.com/watch?v=81AxG88YHKc",
+          "video_id": "81AxG88YHKc",
+          "thumbnail": "https://i1.ytimg.com/vi/81AxG88YHKc/hqdefault.jpg",
+          "pub_date_raw": "2026-12-07T18:38:37+00:00",
+          "pub_iso": "2026-12-07T18:38:37+00:00",
+          "pub_ts": 1796668717.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "PAW Patrol: The Game NETFLIX - Gameplay Walkthrough Part 2 (iOS Android)\n\nJoin the PAW Patrol for playful adventures! Kids can dive into open-ended play, coloring and more with their favorite PAW Patrol pups in this interactive mobile experience designed for preschoolers. With engaging playsets and exciting Helping Paws missions, children can explore and lend a friendly paw all around Adventure Bay.\n\niTunes Link - https://apps.apple.com/us/app/paw-patrol-the-game-netflix/id6818349835\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.netflix.NGP.PawPatrolTheGame&hl=en\n\nhow to",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "LEGO Bluey Gameplay Walkthrough Part 53 - Make Your Own Delicious Mud Pizzas!",
+          "link": "https://www.youtube.com/watch?v=lpZcPifPhjM",
+          "video_id": "lpZcPifPhjM",
+          "thumbnail": "https://i1.ytimg.com/vi/lpZcPifPhjM/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T19:24:14+00:00",
+          "pub_iso": "2026-12-06T19:24:14+00:00",
+          "pub_ts": 1796585054.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "LEGO Bluey Gameplay Walkthrough Part 53 - Make Your Own Delicious Mud Pizzas!\n\nIt’s bedtime in the Heeler’s house, but the fun isn’t over yet. There’s hide and seek to play, the Bath Burger Shop is open for business, and then it’s lights out… if you can keep everyone in bed.\n\niTunes Link - https://apps.apple.com/us/app/lego-bluey/id6740210196\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.storytoys.lego.bluey.googleplay&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Tracker's New Satellite Tracker!",
+          "link": "https://www.youtube.com/watch?v=CtqcIwA2qFk",
+          "video_id": "CtqcIwA2qFk",
+          "thumbnail": "https://i4.ytimg.com/vi/CtqcIwA2qFk/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T01:23:57+00:00",
+          "pub_iso": "2026-12-06T01:23:57+00:00",
+          "pub_ts": 1796520237.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Tracker's New Satellite Tracker!\n\nPaw Patrol Mighty Pups Save Adventure Bay gameplay video.\n\n#pawpatrol #pawpatrolmightypupssaveadventurebay \n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "OVERPEAK - Gameplay Walkthrough Part 2 - Chapter 2 (iOS Android)",
+          "link": "https://www.youtube.com/watch?v=J2G6GoDjt7U",
+          "video_id": "J2G6GoDjt7U",
+          "thumbnail": "https://i3.ytimg.com/vi/J2G6GoDjt7U/hqdefault.jpg",
+          "pub_date_raw": "2026-12-04T10:59:50+00:00",
+          "pub_iso": "2026-12-04T10:59:50+00:00",
+          "pub_ts": 1796381990.0,
+          "categories": [],
+          "author": "MobileGamesDaily",
+          "summary": "OVERPEAK - Gameplay Walkthrough Part 2 - Chapter 2 (iOS Android)\n\nOverPeak is a chaotic open-world action game set in Prism City. Play as Jason Fieldway, also known as Subject OP. A Starbridge experiment who died during a mysterious procedure.\n\niTunes Link - https://apps.apple.com/us/app/overpeak/id6756866602\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.rusergames.overpeak&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
         {
           "title": "LEGO DUPLO PLAYTIME - Gameplay Walkthrough Part 1 (Apple Arcade)",
           "link": "https://www.youtube.com/watch?v=EsWXbixJyZ0",
@@ -868,172 +1120,6 @@
           "signal_hits": [
             "gameplay"
           ]
-        },
-        {
-          "title": "BLUEYS QUEST FOR THE GOLD PEN English Voice Over Walkthrough Part 6! Bingo Rescues A Frozen Bluey!",
-          "link": "https://www.youtube.com/watch?v=mhSrPWMGCpU",
-          "video_id": "mhSrPWMGCpU",
-          "thumbnail": "https://i2.ytimg.com/vi/mhSrPWMGCpU/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T12:55:47+00:00",
-          "pub_iso": "2026-11-28T12:55:47+00:00",
-          "pub_ts": 1795870547.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "BLUEYS QUEST FOR THE GOLD PEN English Voice Over Walkthrough Part 6! Bingo Rescues A Frozen Bluey!\n\nBLUEYS QUEST FOR THE GOLD PEN gameplay walkthrough video.\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Everest Snowboards Down Jake's Mountain Scene",
-          "link": "https://www.youtube.com/watch?v=irz0n3f_BrU",
-          "video_id": "irz0n3f_BrU",
-          "thumbnail": "https://i2.ytimg.com/vi/irz0n3f_BrU/hqdefault.jpg",
-          "pub_date_raw": "2026-11-27T22:54:52+00:00",
-          "pub_iso": "2026-11-27T22:54:52+00:00",
-          "pub_ts": 1795820092.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "Paw Patrol Mighty Pups Save Adventure Bay Walkthrough! Everest Snowboards Down Jake's Mountain Scene\n\nPaw Patrol Mighty Pups Save Adventure Bay gameplay video.\n\n#pawpatrol #pawpatrolmightypupssaveadventurebay \n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "PAW PATROL DINO WORLD Walkthrough! Mayor Humdinger Is Trapped On A Volcano!",
-          "link": "https://www.youtube.com/watch?v=dFYDygtpRrE",
-          "video_id": "dFYDygtpRrE",
-          "thumbnail": "https://i1.ytimg.com/vi/dFYDygtpRrE/hqdefault.jpg",
-          "pub_date_raw": "2026-11-26T15:18:15+00:00",
-          "pub_iso": "2026-11-26T15:18:15+00:00",
-          "pub_ts": 1795706295.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "PAW PATROL DINO WORLD Walkthrough! Mayor Humdinger Is Trapped On A Volcano!\n\nPaw Patrol Dino World Gameplay Walkthrough Video. \n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "MONSTER HUNTER RISE NETFLIX Gameplay Walkthrough Part 1 (iOS Android)",
-          "link": "https://www.youtube.com/watch?v=lHbri1Qx9Qk",
-          "video_id": "lHbri1Qx9Qk",
-          "thumbnail": "https://i1.ytimg.com/vi/lHbri1Qx9Qk/hqdefault.jpg",
-          "pub_date_raw": "2026-11-26T09:31:37+00:00",
-          "pub_iso": "2026-11-26T09:31:37+00:00",
-          "pub_ts": 1795685497.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "MONSTER HUNTER RISE NETFLIX Gameplay Walkthrough Part 1 (iOS Android)\n\nHunt the ferocious beasts that threaten your village in this multiplayer action game. Make good use of the spoils as you brace for the next battle.\n\niTunes Link - https://apps.apple.com/ph/app/monster-hunter-rise-netflix/id6740350229\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.netflix.NGP.MonsterHunterRise&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "PAW Patrol: The Game NETFLIX - Gameplay Walkthrough Part 1 (iOS Android)",
-          "link": "https://www.youtube.com/watch?v=zuWOqNL61nw",
-          "video_id": "zuWOqNL61nw",
-          "thumbnail": "https://i3.ytimg.com/vi/zuWOqNL61nw/hqdefault.jpg",
-          "pub_date_raw": "2026-11-25T18:16:04+00:00",
-          "pub_iso": "2026-11-25T18:16:04+00:00",
-          "pub_ts": 1795630564.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "PAW Patrol: The Game NETFLIX - Gameplay Walkthrough Part 1 (iOS Android)\n\nJoin the PAW Patrol for playful adventures! Kids can dive into open-ended play, coloring and more with their favorite PAW Patrol pups in this interactive mobile experience designed for preschoolers. With engaging playsets and exciting Helping Paws missions, children can explore and lend a friendly paw all around Adventure Bay.\n\niTunes Link - https://apps.apple.com/us/app/paw-patrol-the-game-netflix/id6818349835\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.netflix.NGP.PawPatrolTheGame&hl=en\n\nhow to",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "LEGO Bluey Gameplay Walkthrough Part 51 - Bluey's Firework New Year Display!",
-          "link": "https://www.youtube.com/watch?v=8WgLBfTplz8",
-          "video_id": "8WgLBfTplz8",
-          "thumbnail": "https://i1.ytimg.com/vi/8WgLBfTplz8/hqdefault.jpg",
-          "pub_date_raw": "2026-11-25T12:15:19+00:00",
-          "pub_iso": "2026-11-25T12:15:19+00:00",
-          "pub_ts": 1795608919.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "LEGO Bluey Gameplay Walkthrough Part 51 - Bluey's Firework New Year Display!\n\nIt’s bedtime in the Heeler’s house, but the fun isn’t over yet. There’s hide and seek to play, the Bath Burger Shop is open for business, and then it’s lights out… if you can keep everyone in bed.\n\niTunes Link - https://apps.apple.com/us/app/lego-bluey/id6740210196\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.storytoys.lego.bluey.googleplay&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "OVERPEAK - Gameplay Walkthrough Part 1 - Chapter 0 (iOS Android)",
-          "link": "https://www.youtube.com/watch?v=nM_C8TIFpaI",
-          "video_id": "nM_C8TIFpaI",
-          "thumbnail": "https://i3.ytimg.com/vi/nM_C8TIFpaI/hqdefault.jpg",
-          "pub_date_raw": "2026-11-24T16:00:03+00:00",
-          "pub_iso": "2026-11-24T16:00:03+00:00",
-          "pub_ts": 1795536003.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "OVERPEAK - Gameplay Walkthrough Part 1 - Chapter 0 (iOS Android)\n\nOverPeak is a chaotic open-world action game set in Prism City. Play as Jason Fieldway, also known as Subject OP. A Starbridge experiment who died during a mysterious procedure.\n\niTunes Link - https://apps.apple.com/us/app/overpeak/id6756866602\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.rusergames.overpeak&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Paw Patrol On A Roll Full Game Walkthrough! Marshall Uses His Super Scent To Find The Lost Pups",
-          "link": "https://www.youtube.com/watch?v=WVkDXvi8rec",
-          "video_id": "WVkDXvi8rec",
-          "thumbnail": "https://i4.ytimg.com/vi/WVkDXvi8rec/hqdefault.jpg",
-          "pub_date_raw": "2026-11-24T12:40:40+00:00",
-          "pub_iso": "2026-11-24T12:40:40+00:00",
-          "pub_ts": 1795524040.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "Paw Patrol On A Roll Full Game Walkthrough! Marshall Uses His Super Scent To Find The Lost Pups\n\nwalkthrough for Paw Patrol On A Roll\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": []
-        },
-        {
-          "title": "PAW PATROL The Movie: Adventure City Calls Walkthrough - Rocky's Garbage Truck!",
-          "link": "https://www.youtube.com/watch?v=hF85yEhEeYo",
-          "video_id": "hF85yEhEeYo",
-          "thumbnail": "https://i1.ytimg.com/vi/hF85yEhEeYo/hqdefault.jpg",
-          "pub_date_raw": "2026-11-23T19:56:14+00:00",
-          "pub_iso": "2026-11-23T19:56:14+00:00",
-          "pub_ts": 1795463774.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "PAW PATROL The Movie: Adventure City Calls Walkthrough - Rocky's Garbage Truck!\n\ngameplay walkthrough video for Paw patrol the Movie: Adventure City Calls\n\n#pawpatrol \n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "LEGO Bluey Gameplay Walkthrough Part 50 - Bluey's New School Area!",
-          "link": "https://www.youtube.com/watch?v=RPAncQc20wg",
-          "video_id": "RPAncQc20wg",
-          "thumbnail": "https://i3.ytimg.com/vi/RPAncQc20wg/hqdefault.jpg",
-          "pub_date_raw": "2026-11-23T07:08:27+00:00",
-          "pub_iso": "2026-11-23T07:08:27+00:00",
-          "pub_ts": 1795417707.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "LEGO Bluey Gameplay Walkthrough Part 50 - Bluey's New School Area!\n\nIt’s bedtime in the Heeler’s house, but the fun isn’t over yet. There’s hide and seek to play, the Bath Burger Shop is open for business, and then it’s lights out… if you can keep everyone in bed.\n\niTunes Link - https://apps.apple.com/us/app/lego-bluey/id6740210196\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.storytoys.lego.bluey.googleplay&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "Transformers: Eternal War - Gameplay Walkthrough Part 1 - Tutorial (iOS Android)",
-          "link": "https://www.youtube.com/watch?v=XVMm7Jz-WH8",
-          "video_id": "XVMm7Jz-WH8",
-          "thumbnail": "https://i1.ytimg.com/vi/XVMm7Jz-WH8/hqdefault.jpg",
-          "pub_date_raw": "2026-11-20T17:47:28+00:00",
-          "pub_iso": "2026-11-20T17:47:28+00:00",
-          "pub_ts": 1795196848.0,
-          "categories": [],
-          "author": "MobileGamesDaily",
-          "summary": "Transformers: Eternal War - Gameplay Walkthrough Part 1 - Tutorial (iOS Android)\n\nAutobots and Decepticons stand united against the Chaos Legion! Experience an all-new Transformers Strategy Idle RPG featuring an original story by Simon Furman!\n\niTunes Link - https://apps.apple.com/us/app/transformers-eternal-war/id6772922295\nGoogle Play Link - https://play.google.com/store/apps/details?id=com.wanda.transformers.gg.am&hl=en\n\nhow to reach me - mgdailyofficial@gmail.com",
-          "signal_hits": [
-            "gameplay",
-            "strategy",
-            "idle",
-            "rpg"
-          ]
         }
       ]
     },
@@ -1046,7 +1132,7 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTjH1fZ1-vM8-0t3H8YqYtQ",
       "channel_url": "https://www.youtube.com/channel/UCTjH1fZ1-vM8-0t3H8YqYtQ",
       "focus": "手游专业媒体，新游评测+行业资讯，最像国内\"金角游戏\"定位",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "fail",
       "error": "HTTPError: HTTP Error 404: Not Found",
       "total_in_feed": 0,
@@ -1064,255 +1150,247 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyo4ROy9-8ymQTBWcPA5Fjg",
       "channel_url": "https://www.youtube.com/channel/UCyo4ROy9-8ymQTBWcPA5Fjg",
       "focus": "手游新游评测/推荐，覆盖面广，更新频率高",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
       "kept": 15,
-      "latest_pub": "2026-12-03T22:30:00+00:00",
+      "latest_pub": "2026-12-10T16:04:27+00:00",
       "stale": false,
       "items": [
         {
-          "title": "Lost Lands 12 - Chapter 2 Walkthrough",
-          "link": "https://www.youtube.com/watch?v=cPwkRrxbSbg",
-          "video_id": "cPwkRrxbSbg",
-          "thumbnail": "https://i4.ytimg.com/vi/cPwkRrxbSbg/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T22:30:00+00:00",
-          "pub_iso": "2026-12-03T22:30:00+00:00",
-          "pub_ts": 1796337000.0,
+          "title": "GTA 6 - Swamp Witch Full Story | Mysterious Swamp Encounter & Hidden Secrets",
+          "link": "https://www.youtube.com/watch?v=3BvSn8F5lPI",
+          "video_id": "3BvSn8F5lPI",
+          "thumbnail": "https://i4.ytimg.com/vi/3BvSn8F5lPI/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T16:04:27+00:00",
+          "pub_iso": "2026-12-10T16:04:27+00:00",
+          "pub_ts": 1796918667.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Welcome back to **LOST LANDS 12: OBLIVION!** 🔥\n\nKiana's adventure continues in **Chapter 2** of Lost Lands 12!\n\nContinue exploring the mysterious fairy-tale world as Kiana searches for a way to restore her friends' lost memories. Discover new locations, uncover hidden clues, solve challenging puzzles, complete quests, and face unexpected dangers along the journey.\n\nExperience another chapter of this beautiful hidden-object adventure filled with mysteries, unforgettable characters, and exciting discoveries!\n\n🗺️ CHAPTER 2 WALKTHROUGH:\n\n🔹 Continue Kiana's Adventure\n🔹 Explore New Locations in the ",
+          "summary": "Discover the mysterious Swamp Witch in GTA 6 (Grand Theft Auto VI) in this complete story walkthrough! Explore the swamp, encounter the mysterious witch, uncover strange discoveries, and experience the full Swamp Witch storyline.\n\nThis GTA 6 Swamp Witch gameplay explores one of the mysterious encounters in the game. Follow the characters through the swamp, discover unusual locations, and uncover the secrets surrounding the Swamp Witch.\n\nIf you're searching for the GTA 6 Swamp Witch location, full story, mysterious swamp encounters, or hidden secrets, this walkthrough covers the complete gamepl",
           "signal_hits": [
             "gameplay"
           ]
         },
         {
-          "title": "GTA 6 - OPERATION SAVAGE GLORY 🔥 | BEST MISSION IN GTA 6? Jason & Lucia's Biggest Heist!",
-          "link": "https://www.youtube.com/watch?v=1SHBTEOIftk",
-          "video_id": "1SHBTEOIftk",
-          "thumbnail": "https://i2.ytimg.com/vi/1SHBTEOIftk/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T05:32:24+00:00",
-          "pub_iso": "2026-12-03T05:32:24+00:00",
-          "pub_ts": 1796275944.0,
+          "title": "GTA 6 - Kolt & Associates Hidden Garage Location | Stealth Mode & Secret Code",
+          "link": "https://www.youtube.com/watch?v=F8YL7eq0FVs",
+          "video_id": "F8YL7eq0FVs",
+          "thumbnail": "https://i3.ytimg.com/vi/F8YL7eq0FVs/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T10:01:40+00:00",
+          "pub_iso": "2026-12-10T10:01:40+00:00",
+          "pub_ts": 1796896900.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Is OPERATION SAVAGE GLORY the BEST MISSION in Grand Theft Auto VI? 🔥💥\n\nGet ready for one of the biggest and most action-packed story missions in GTA 6! Jason and Lucia team up with Giorgio's crew for a dangerous operation involving bridge demolitions, an explosive cargo ship, a Coast Guard raid, and an insane helicopter extraction!\n\nThe mission switches between Jason and Lucia as they work together to destroy a rival shipment and recover Giorgio's seized cargo from the National Coast Guard base.\n\nFrom underwater infiltration to intense helicopter combat, this mission delivers some incredible a",
+          "summary": "Discover the Kolt & Associates hidden garage in GTA 6 (Grand Theft Auto VI)! In this gameplay walkthrough, explore the secret Kolt & Associates location, infiltrate the hidden garage using a stealth approach, and uncover the secrets behind this mysterious location.\n\nWatch the complete GTA 6 hidden garage exploration, including the stealth infiltration, clipboard clues, secret access code, and vehicles discovered at Kolt & Associates.\n\nIf you're searching for the Kolt & Associates location, hidden garages, secret vehicle locations, or stealth gameplay in GTA 6, this guide helps you explore this",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Dispatch Mobile Gameplay Walkthrough Part 1 (iOS / Android)",
+          "link": "https://www.youtube.com/watch?v=OxgYCu4C-4o",
+          "video_id": "OxgYCu4C-4o",
+          "thumbnail": "https://i4.ytimg.com/vi/OxgYCu4C-4o/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T21:30:28+00:00",
+          "pub_iso": "2026-12-09T21:30:28+00:00",
+          "pub_ts": 1796851828.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Experience Dispatch Mobile in this Part 1 gameplay walkthrough for Android and iOS! Step into the world of superheroes, make important story decisions, manage a team of former supervillains, and handle emergency situations in this interactive superhero adventure.\n\nDispatch is a story-driven superhero workplace comedy developed by AdHoc Studio. Play as Robert Robertson, also known as Mecha Man, whose mech suit is destroyed by his nemesis. Now working at a superhero dispatch center, Robert must build a team of former supervillains, send them on emergency missions, and make decisions that shape t",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "GTA 6 - Secret Satan Boss Fight & Hidden Quest | Hell Gun Shotgun & Hell Van",
+          "link": "https://www.youtube.com/watch?v=FM4jxnxWSdY",
+          "video_id": "FM4jxnxWSdY",
+          "thumbnail": "https://i3.ytimg.com/vi/FM4jxnxWSdY/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T10:27:42+00:00",
+          "pub_iso": "2026-12-09T10:27:42+00:00",
+          "pub_ts": 1796812062.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Discover the secret Satan Boss Fight in GTA 6! Explore a mysterious hidden quest featuring a terrifying demon boss, the Secret Hell Gun Shotgun, and the supernatural Hell Van in Grand Theft Auto VI.\n\nThis GTA 6 hidden quest gameplay showcases an incredible supernatural encounter with a powerful Satan boss. Discover the secret Hell Gun, explore the mysterious Hell Van, and experience an intense boss fight in this unusual GTA 6 adventure.\n\nIf you're searching for GTA 6 secret missions, hidden quests, demon encounters, secret weapons, or supernatural discoveries, check out this gameplay walkthrou",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "REPLACED Mobile Gameplay Walkthrough Part 1 (iOS / Android)",
+          "link": "https://www.youtube.com/watch?v=AlpD4UT-hfc",
+          "video_id": "AlpD4UT-hfc",
+          "thumbnail": "https://i2.ytimg.com/vi/AlpD4UT-hfc/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T18:55:36+00:00",
+          "pub_iso": "2026-12-08T18:55:36+00:00",
+          "pub_ts": 1796756136.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Experience REPLACED, a cinematic 2.5D cyberpunk action-adventure game set in an alternate 1980s America. Explore a dystopian world filled with corruption, dark conspiracies, dangerous enemies and secrets surrounding the Phoenix Corporation.\n\nPlay as R.E.A.C.H., an artificial intelligence trapped inside a human body, and uncover the truth behind your creation. Explore the neon-lit streets of Phoenix-City, fight enemies with fluid melee combat and gunplay, and experience a gripping sci-fi narrative in this atmospheric retro-futuristic adventure.\n\nREPLACED combines detailed pixel art, modern visu",
           "signal_hits": [
             "gameplay",
             "top"
           ]
         },
         {
-          "title": "Lost Lands 12 - Chapter 1 Walkthrough",
-          "link": "https://www.youtube.com/watch?v=Cx4U4Cr_QUU",
-          "video_id": "Cx4U4Cr_QUU",
-          "thumbnail": "https://i4.ytimg.com/vi/Cx4U4Cr_QUU/hqdefault.jpg",
-          "pub_date_raw": "2026-12-02T21:56:18+00:00",
-          "pub_iso": "2026-12-02T21:56:18+00:00",
-          "pub_ts": 1796248578.0,
+          "title": "GTA 6 - Serial Killer Investigation (4 Endings + Secret Ghost & 4th Hidden Body)",
+          "link": "https://www.youtube.com/watch?v=WkoZEHIdVdU",
+          "video_id": "WkoZEHIdVdU",
+          "thumbnail": "https://i4.ytimg.com/vi/WkoZEHIdVdU/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T15:59:07+00:00",
+          "pub_iso": "2026-12-08T15:59:07+00:00",
+          "pub_ts": 1796745547.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Welcome to **LOST LANDS 12: OBLIVION!** 🔥\n\nBegin a brand-new adventure with Kiana, the granddaughter and successor of the legendary Susan the Warmaiden!\n\nIn Chapter 1, step into the mysterious world of the Lost Lands as Kiana begins her journey to uncover the reason behind her friends' mysterious memory loss.\n\nExplore beautiful locations, solve challenging puzzles, discover hidden objects, complete quests, and uncover the secrets behind this mysterious adventure!\n\n🗺️ CHAPTER 1 WALKTHROUGH:\n\n🔹 Begin Kiana's New Adventure\n🔹 Explore the Mysterious World of the Lost Lands\n🔹 Investigate the Strange",
+          "summary": "Discover the complete GTA 6 Serial Killer Investigation with all 4 endings, hidden body locations, and the secret ghost encounter in this Grand Theft Auto VI full story walkthrough.\n\nExplore the mysterious serial killer storyline, investigate the crime scenes, uncover hidden discoveries, and experience all four possible endings. This walkthrough also reveals the easily missed 4th hidden body, a secret discovery that many players might overlook, along with the mysterious ghost encounter.\n\nIf you're looking for the GTA 6 serial killer locations, all hidden bodies, secret ghost, or complete inves",
           "signal_hits": [
             "gameplay"
           ]
         },
         {
-          "title": "GTA 6 - Brooks Boatworks ALL 4 Key Valuables 🔥 | STEALTH Walkthrough & Safe Code 6823 Location",
-          "link": "https://www.youtube.com/watch?v=g8JCPMk2S7Q",
-          "video_id": "g8JCPMk2S7Q",
-          "thumbnail": "https://i4.ytimg.com/vi/g8JCPMk2S7Q/hqdefault.jpg",
-          "pub_date_raw": "2026-12-02T13:19:47+00:00",
-          "pub_iso": "2026-12-02T13:19:47+00:00",
-          "pub_ts": 1796217587.0,
+          "title": "GTA 6 - All Kenton Sets Locations (100% Completion Guide) | Underwater Discoveries",
+          "link": "https://www.youtube.com/watch?v=oWsQecLRgn0",
+          "video_id": "oWsQecLRgn0",
+          "thumbnail": "https://i4.ytimg.com/vi/oWsQecLRgn0/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T10:14:20+00:00",
+          "pub_iso": "2026-12-08T10:14:20+00:00",
+          "pub_ts": 1796724860.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Infiltrate Brooks Boatworks and collect ALL 4 KEY VALUABLES without triggering a full-blown shootout! 🔥\n\nBrooks Boatworks is a heavily guarded illegal operation run by Kolt & Associates in Port Gellhorn. Sneak into the compound, silently take down enemies, discover the hidden safe codes, collect valuable loot, and escape with the rare Vapid Smuggler Caracara!\n\nThis complete stealth walkthrough shows you how to find all four Key Valuables and clear Brooks Boatworks.\n\n🔑 ALL 4 KEY VALUABLES:\n\n1. CLUNKER 556 ASSAULT RIFLE\nFind the unique Clunker 556 Assault Rifle inside the small office on the eas",
+          "summary": "Find all Kenton Sets locations in GTA 6 with this complete location guide for Grand Theft Auto VI. This walkthrough shows where to find the Kenton Sets and discover underwater collectibles to help you progress towards 100% completion.\n\nIf you're trying to complete all underwater discoveries in GTA 6, this guide will help you locate the required items and explore the underwater areas across the map.\n\n🌊 In This Video:\n\nAll Kenton Sets locations in GTA 6\n\nUnderwater discoveries and collectible locations\n\nWhere to find each underwater collectible\n\nExploration progress towards 100% completion\n\nGTA ",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "GTA 6 - Saving Rocco Mission | Silent Stealth Gameplay",
+          "link": "https://www.youtube.com/watch?v=M40YowZ7nFE",
+          "video_id": "M40YowZ7nFE",
+          "thumbnail": "https://i2.ytimg.com/vi/M40YowZ7nFE/hqdefault.jpg",
+          "pub_date_raw": "2026-12-07T05:41:27+00:00",
+          "pub_iso": "2026-12-07T05:41:27+00:00",
+          "pub_ts": 1796622087.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Experience the **Saving Rocco** story mission in Grand Theft Auto VI (GTA 6), featuring a stealth-focused approach!\n\nJason and Lucia work together to save Rocco in this action-packed mission. Watch the complete mission gameplay using a stealth approach, avoiding unnecessary attention and taking a careful route through the encounter.\n\nEnjoy the immersive GTA 6 gameplay with original in-game visuals and audio, presented without commentary.\n\n🎮 **Game:** Grand Theft Auto VI (GTA 6)\n🎮 **Mission:** Saving Rocco\n🎮 **Approach:** Stealth Mode\n🎮 **Characters:** Jason & Lucia\n🎮 **Platform:** PC Gameplay ",
+          "signal_hits": [
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Westland 2 - Cowboy RPG Android Gameplay Walkthrough Part 1",
+          "link": "https://www.youtube.com/watch?v=b7MMa2QthaI",
+          "video_id": "b7MMa2QthaI",
+          "thumbnail": "https://i3.ytimg.com/vi/b7MMa2QthaI/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T14:16:43+00:00",
+          "pub_iso": "2026-12-06T14:16:43+00:00",
+          "pub_ts": 1796566603.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Welcome to Westland 2 - Cowboy RPG! In this gameplay walkthrough, we saddle up for an exciting Wild West survival adventure where you build your own frontier ranch, craft powerful weapons, and fight to become a true cowboy legend.\n\nExplore the dangerous open world beyond your shelter, gather essential resources, hunt wild animals, and take on outlaws at bandit outposts. Find rare blueprints to craft stronger weapons and armor, build a stable to ride your loyal horse, and raise fierce pets like dogs, wolves, bears, and even alligators to fight alongside you.\n\nTake on daily bounty hunting quests",
+          "signal_hits": [
+            "test",
+            "gameplay",
+            "survival",
+            "open world",
+            "rpg"
+          ]
+        },
+        {
+          "title": "Project VI: Gold to Ashes Android Gameplay | Open World Crime Adventure",
+          "link": "https://www.youtube.com/watch?v=D5B483GNT4g",
+          "video_id": "D5B483GNT4g",
+          "thumbnail": "https://i1.ytimg.com/vi/D5B483GNT4g/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T12:00:20+00:00",
+          "pub_iso": "2026-12-06T12:00:20+00:00",
+          "pub_ts": 1796558420.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Welcome to **PROJECT VI: GOLD TO ASHES!** 🔥🚗\n\nExplore a massive tropical open world in this action-packed mobile crime adventure!\n\nStep into the shoes of James and Emilia, two playable characters navigating a dangerous world of crime, money, betrayal, and survival. Explore a huge island archipelago featuring four unique cities, take on story missions, participate in heists, escape police chases, and build your criminal empire!\n\nDrive sports cars, ride motorcycles, pilot helicopters, sail boats, and explore every corner of this beautiful tropical world!\n\n🌴 GAME FEATURES:\n\n🔹 Massive 6 × 6 KM Ope",
           "signal_hits": [
             "gameplay",
-            "4x"
+            "survival",
+            "open world"
           ]
         },
         {
-          "title": "MY HERO ULTRA RUMBLE Mobile GLOBAL LAUNCH 🔥 | Battle Royale Gameplay (Android / iOS)",
-          "link": "https://www.youtube.com/watch?v=5YxNeIXiUNs",
-          "video_id": "5YxNeIXiUNs",
-          "thumbnail": "https://i2.ytimg.com/vi/5YxNeIXiUNs/hqdefault.jpg",
-          "pub_date_raw": "2026-12-02T10:19:36+00:00",
-          "pub_iso": "2026-12-02T10:19:36+00:00",
-          "pub_ts": 1796206776.0,
+          "title": "GTA 6 - HIDDEN SATELLITE Easter Egg! 🛰️ | Mysterious Satellite Crash & Explosion",
+          "link": "https://www.youtube.com/watch?v=ClSszn36rQI",
+          "video_id": "ClSszn36rQI",
+          "thumbnail": "https://i4.ytimg.com/vi/ClSszn36rQI/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T13:33:04+00:00",
+          "pub_iso": "2026-12-05T13:33:04+00:00",
+          "pub_ts": 1796477584.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "The wait is over! **MY HERO ULTRA RUMBLE Mobile is NOW AVAILABLE GLOBALLY!** 🔥💥\n\nJump into the ultimate My Hero Academia Battle Royale experience on Android and iOS!\n\nChoose your favourite heroes and villains, unleash powerful Quirk abilities, team up with other players, and battle against seven rival teams. Fight through an intense 24-player battlefield and become the last team standing!\n\nExperience the global launch of MY HERO ULTRA RUMBLE Mobile, featuring smartphone-optimized controls, quicker matches, and exciting multiplayer battles!\n\n🔥 GAME FEATURES:\n\n🔹 24-Player Online Battle Royale\n🔹 ",
+          "summary": "🛰️ A mysterious SATELLITE is falling from the sky in Grand Theft Auto VI!\n\nDiscover a hidden SATELLITE EASTER EGG in GTA 6! Watch as a mysterious satellite streaks across the sky before crashing into the ground in a massive explosion.\n\nIs this a random event or a hidden secret in the world of Leonida? Watch this incredible GTA 6 discovery!\n\n🛰️ HIDDEN SATELLITE EASTER EGG:\n\n🔹 Discover the Hidden Satellite Event\n🔹 Watch the Satellite Falling from the Sky\n🔹 Follow Its Fiery Trail Across Leonida\n🔹 Witness the Massive Satellite Crash\n🔹 See the Explosion and Impact\n🔹 Discover This Interesting GTA 6 ",
           "signal_hits": [
-            "launch",
-            "global",
-            "now available",
             "gameplay"
           ]
         },
         {
-          "title": "Dawnbringer Mobile - Gameplay Walkthrough 🔥 | Open-World Fantasy RPG",
-          "link": "https://www.youtube.com/watch?v=2EgQRQRN3zI",
-          "video_id": "2EgQRQRN3zI",
-          "thumbnail": "https://i3.ytimg.com/vi/2EgQRQRN3zI/hqdefault.jpg",
-          "pub_date_raw": "2026-12-02T04:14:24+00:00",
-          "pub_iso": "2026-12-02T04:14:24+00:00",
-          "pub_ts": 1796184864.0,
+          "title": "Rayman Legends Retold - Nintendo Switch 2 Gameplay 🔥",
+          "link": "https://www.youtube.com/watch?v=S0yonNEHoB8",
+          "video_id": "S0yonNEHoB8",
+          "thumbnail": "https://i4.ytimg.com/vi/S0yonNEHoB8/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T08:45:05+00:00",
+          "pub_iso": "2026-12-05T08:45:05+00:00",
+          "pub_ts": 1796460305.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Enter the demon-infested world of **DAWNBRINGER!** ⚔️🔥\n\nDawnbringer is BACK! Return to the dark fantasy world of Mourngard and fight your way through hordes of demons, beasts, and powerful warlords!\n\nPlay as a young Celestial awakened in the ruined Sanctum Tower. Follow Aros, Keeper of the Tower, on a mission to recover the lost Relics of the Earthlord.\n\nMaster swipe-based sword combat, strike at the right moment, parry enemy attacks, unleash powerful Wrath attacks, and forge stronger equipment as you progress!\n\n⚔️ GAME FEATURES:\n\n🔹 Explore the Dark Fantasy World of Mourngard\n🔹 Fast-Paced Swip",
+          "summary": "Rayman is BACK in **RAYMAN LEGENDS RETOLD!** 🎮🔥\n\nExperience the legendary platforming adventure reimagined for Nintendo Switch 2, featuring stunning new 3D visuals, a brand-new storyline, fully voiced cinematics, and exciting new gameplay content!\n\nJoin Rayman, Globox, Barbara, Grand Minimus, and Murphy as they embark on an epic adventure to save the Glade of Dreams from a mysterious shadowy villain spreading corruption across the realms.\n\nLeap, glide, punch, fight powerful bosses, rescue hidden Teensies, and explore a mysterious sixth realm filled with new adventures!\n\n🌟 GAME FEATURES:\n\n🔹 Stu",
           "signal_hits": [
             "release",
             "gameplay",
-            "rpg"
-          ]
-        },
-        {
-          "title": "Cozy Repair Mobile - Gameplay Walkthrough (Android / iOS)  | Electronics Repair Simulator",
-          "link": "https://www.youtube.com/watch?v=WtaZZVbUMQs",
-          "video_id": "WtaZZVbUMQs",
-          "thumbnail": "https://i4.ytimg.com/vi/WtaZZVbUMQs/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T11:11:24+00:00",
-          "pub_iso": "2026-12-01T11:11:24+00:00",
-          "pub_ts": 1796123484.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "Welcome to **COZY REPAIR!** 🔧✨\n\nTurn a small repair workshop into a place where broken gadgets get a second life!\n\nTake customer orders, open up damaged electronics, remove screws, clean dust and grime, identify faulty components, and repair everything from old phones to retro TVs and gaming consoles.\n\nEnjoy satisfying repair animations, relaxing ASMR sounds, and rewarding before-and-after transformations as you restore devices and upgrade your workshop!\n\n🔧 GAME FEATURES:\n\n🔹 Repair Broken Phones & Electronic Gadgets\n🔹 Open Devices and Remove Screws\n🔹 Clean Dust, Dirt & Grime\n🔹 Find and Replace",
-          "signal_hits": [
-            "gameplay",
-            "simulation"
-          ]
-        },
-        {
-          "title": "Tokyo Revengers UNLIMITED Mobile - Gameplay Walkthrough Part 1 (Android / iOS)",
-          "link": "https://www.youtube.com/watch?v=XGrojcaRnTc",
-          "video_id": "XGrojcaRnTc",
-          "thumbnail": "https://i1.ytimg.com/vi/XGrojcaRnTc/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T05:52:48+00:00",
-          "pub_iso": "2026-12-01T05:52:48+00:00",
-          "pub_ts": 1796104368.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "Enter the world of Tokyo Manji Gang in **TOKYO REVENGERS UNLIMITED!** 🔥\n\nExperience the official Tokyo Revengers mobile game, featuring the original anime storyline, intense gang battles, iconic characters, and brand-new fully voiced stories!\n\nRelive Takemichi Hanagaki's journey through the major Tokyo Revengers story arcs. Build your own team featuring characters from Toman, Valhalla, Black Dragons, and Tenjiku. Strengthen your fighters, unleash powerful Ultimate Skills, and fight your way to the top of the delinquent world!\n\n🔥 GAME FEATURES:\n\n🔹 Official Tokyo Revengers Anime Action RPG\n🔹 Exp",
-          "signal_hits": [
-            "gameplay",
-            "top",
-            "rpg"
-          ]
-        },
-        {
-          "title": "THIS CAR WILL SCAM YOU in GTA 6! 😂🚗 | Don't Fall for This!",
-          "link": "https://www.youtube.com/watch?v=EZ1AkOk5Sr0",
-          "video_id": "EZ1AkOk5Sr0",
-          "thumbnail": "https://i2.ytimg.com/vi/EZ1AkOk5Sr0/hqdefault.jpg",
-          "pub_date_raw": "2026-11-30T08:29:32+00:00",
-          "pub_iso": "2026-11-30T08:29:32+00:00",
-          "pub_ts": 1796027372.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "🚗 Think you found a great deal in Grand Theft Auto VI? Think again! 😂\n\nThis car looks like a tempting offer, but there's a catch! GTA 6 has plenty of unexpected situations, and this hilarious car-related moment is one you don't want to miss.\n\nWould you fall for this car scam? Watch and find out!\n\n🎮 GAME INFORMATION\n\nGame: Grand Theft Auto VI (GTA 6)\nCategory: Funny Moments / Unexpected Encounters\nPlatform: PlayStation 5 (PS5)\nGameplay: No Commentary\n\nEnjoy the video? Don't forget to LIKE 👍, COMMENT 💬, and SUBSCRIBE 🔔 to Techzamazing for more GTA 6 funny moments, random events, secrets, glitche",
-          "signal_hits": [
-            "gameplay"
-          ]
-        },
-        {
-          "title": "GTA 6 - Hidden Easter Egg Location 🔎 | How to Find Secret Easter Eggs in Leonida",
-          "link": "https://www.youtube.com/watch?v=eJ_7LkvxBj8",
-          "video_id": "eJ_7LkvxBj8",
-          "thumbnail": "https://i2.ytimg.com/vi/eJ_7LkvxBj8/hqdefault.jpg",
-          "pub_date_raw": "2026-11-30T02:47:32+00:00",
-          "pub_iso": "2026-11-30T02:47:32+00:00",
-          "pub_ts": 1796006852.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "Discover a hidden secret in Grand Theft Auto VI! 🔎🔥\n\nThe world of GTA 6 is filled with mysterious locations, hidden references, strange encounters, and unexpected discoveries.\n\nIn this video, we'll explore a hidden Easter egg location in Leonida and show you how to find this secret in GTA VI.\n\nIf you're exploring Vice City and the surrounding areas, keep an eye out for unusual locations and hidden details. You never know what secrets Rockstar Games has left behind!\n\n🔎 VIDEO FEATURES:\n\n🔹 Hidden Easter Egg Location\n🔹 How to Find the Secret\n🔹 Exploring the GTA 6 Open World\n🔹 Hidden Details & Refe",
-          "signal_hits": [
-            "gameplay",
-            "open world"
-          ]
-        },
-        {
-          "title": "GTA 6 - Random Delivery Event Goes COMPLETELY WRONG! 😂",
-          "link": "https://www.youtube.com/watch?v=kG7Aq0scUtY",
-          "video_id": "kG7Aq0scUtY",
-          "thumbnail": "https://i4.ytimg.com/vi/kG7Aq0scUtY/hqdefault.jpg",
-          "pub_date_raw": "2026-11-29T13:56:10+00:00",
-          "pub_iso": "2026-11-29T13:56:10+00:00",
-          "pub_ts": 1795960570.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "A simple delivery job turns into complete chaos in Grand Theft Auto VI! 😂🚗💥\n\nWhat starts as a normal random delivery event quickly goes completely wrong! Things take an unexpected turn in Vice City, leading to a chaotic and entertaining GTA 6 moment.\n\nYou never know what can happen when exploring the open world of Leonida!\n\n🎮 GAME INFORMATION\n\nGame: Grand Theft Auto VI (GTA 6)\nEvent: Random Delivery Event\nPlatform: PlayStation 5 (PS5)\nGameplay: No Commentary\n\nEnjoy this unexpected GTA 6 moment? Don't forget to LIKE 👍, COMMENT 💬, and SUBSCRIBE 🔔 to Techzamazing for more GTA 6 gameplay, random e",
-          "signal_hits": [
-            "gameplay",
-            "open world"
-          ]
-        },
-        {
-          "title": "Hunting Souls: Horror Shooter Android - Gameplay Walkthrough Part 1",
-          "link": "https://www.youtube.com/watch?v=8l1M1O6cAHg",
-          "video_id": "8l1M1O6cAHg",
-          "thumbnail": "https://i1.ytimg.com/vi/8l1M1O6cAHg/hqdefault.jpg",
-          "pub_date_raw": "2026-11-29T10:44:26+00:00",
-          "pub_iso": "2026-11-29T10:44:26+00:00",
-          "pub_ts": 1795949066.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "Enter a terrifying world of ancient horrors in **HUNTING SOULS: HORROR SHOOTER!** 👁️🔥\n\nAn unknown force has dragged a cruise ship into the depths. When Hank, a virologist, wakes up on a mysterious island, his assistant Saoirse is missing. The villagers have gone mad, strange creatures roam the island, and an ancient ritual is underway.\n\nExplore the island, fight terrifying monsters, uncover hidden secrets, and find Saoirse before it's too late!\n\n🔥 GAME FEATURES:\n\n🔹 First-Person Survival Action & Horror\n🔹 Explore a Mysterious Island\n🔹 Discover Villages, Caves & Research Facilities\n🔹 Fight Mutat",
-          "signal_hits": [
-            "beta",
-            "open beta",
-            "gameplay",
-            "survival"
-          ]
-        },
-        {
-          "title": "GTA 6 FINAL MISSION & ENDING 🔥 | The End of the Road - Grand Theft Auto VI (PS5)",
-          "link": "https://www.youtube.com/watch?v=9JmQnGqfONk",
-          "video_id": "9JmQnGqfONk",
-          "thumbnail": "https://i2.ytimg.com/vi/9JmQnGqfONk/hqdefault.jpg",
-          "pub_date_raw": "2026-11-29T04:59:34+00:00",
-          "pub_iso": "2026-11-29T04:59:34+00:00",
-          "pub_ts": 1795928374.0,
-          "categories": [],
-          "author": "Techzamazing",
-          "summary": "The journey comes to an end! 🔥 Experience the FINAL MISSION and ENDING of Grand Theft Auto VI!\n\nJoin Jason and Lucia for their final mission as they launch an assault on Giorgio's penthouse to retrieve the hard drive. Fight through the building, escape the chaos, and make one final run towards freedom.\n\nEverything leads to a dramatic confrontation on the bridge, where the final decision determines how Jason and Lucia's story ends!\n\n🏁 FINAL MISSION: THE END OF THE ROAD\n\n🔹 Prepare for the Final Mission at the Marina\n🔹 Assault Giorgio's Penthouse\n🔹 Fight Through the High-Rise\n🔹 Retrieve the Hard ",
-          "signal_hits": [
-            "launch",
-            "gameplay",
+            "new game",
             "top"
           ]
         },
         {
-          "title": "GTA 6 - Randy's FULL Side Mission Storyline 🚗 | All 22 Cars, Missions & Final Reward",
-          "link": "https://www.youtube.com/watch?v=VxaRCrGNe5E",
-          "video_id": "VxaRCrGNe5E",
-          "thumbnail": "https://i3.ytimg.com/vi/VxaRCrGNe5E/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T02:23:29+00:00",
-          "pub_iso": "2026-11-28T02:23:29+00:00",
-          "pub_ts": 1795832609.0,
+          "title": "NIKO BELLIC RETURNS in GTA 6! 🔥 | ALL Niko Bellic Scenes & GTA IV Cameo",
+          "link": "https://www.youtube.com/watch?v=IrZH-0Q4QZ4",
+          "video_id": "IrZH-0Q4QZ4",
+          "thumbnail": "https://i2.ytimg.com/vi/IrZH-0Q4QZ4/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T06:27:11+00:00",
+          "pub_iso": "2026-12-05T06:27:11+00:00",
+          "pub_ts": 1796452031.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Complete Randy's FULL Side Mission Storyline in Grand Theft Auto VI! 🚗🔥\n\nHelp Randy collect all 22 cars, complete his special vehicle missions, steal some of the rarest cars in Leonida, and finish the entire questline to claim the final reward!\n\nThis complete walkthrough covers all 5 entries in Randy's storyline, including the 22-car collection, additional missions, Delivery Day, and the final Pegassi Tempesta pickup.\n\n🚗 ALL 22 CARS IN RANDY'S STORYLINE:\n\n1. Übermacht Cypher\n2. Bravado Gauntlet Hellfire\n3. Grotti Zorrusso\n4. Pegassi Furia\n5. Pfister Growler\n6. Buckingham Windsor Drop\n7. Grotti",
+          "summary": "NIKO BELLIC IS BACK! 🔥 The legendary protagonist of Grand Theft Auto IV makes a surprise return in Grand Theft Auto VI!\n\nAfter years of waiting, Niko Bellic returns as an older man in GTA 6! Witness BOTH of his appearances alongside Jason and Lucia in two major Chapter 5 story missions.\n\nFrom his unexpected meeting with Giorgio Gallo to his second appearance after Operation Savage Glory, these scenes bring back one of the most iconic characters in GTA history!\n\n🔥 ALL NIKO BELLIC SCENES IN GTA 6:\n\n1. TAKING LIBERTIES - FIRST APPEARANCE\n\n🔹 Jason and Lucia meet Giorgio's mysterious visitor.\n🔹 Nik",
           "signal_hits": [
             "gameplay"
           ]
         },
         {
-          "title": "BGMI AIR -Android Gameplay 🔥 | Lightweight BGMI Battle Royale",
-          "link": "https://www.youtube.com/watch?v=-xkAqzlbbGo",
-          "video_id": "-xkAqzlbbGo",
-          "thumbnail": "https://i2.ytimg.com/vi/-xkAqzlbbGo/hqdefault.jpg",
-          "pub_date_raw": "2026-11-27T05:01:31+00:00",
-          "pub_iso": "2026-11-27T05:01:31+00:00",
-          "pub_ts": 1795755691.0,
+          "title": "Lost Lands 12: Oblivion - Chapter 2 (Korko) All Puzzles Walkthrough",
+          "link": "https://www.youtube.com/watch?v=AEk6i6qqBRI",
+          "video_id": "AEk6i6qqBRI",
+          "thumbnail": "https://i2.ytimg.com/vi/AEk6i6qqBRI/hqdefault.jpg",
+          "pub_date_raw": "2026-12-04T19:05:51+00:00",
+          "pub_iso": "2026-12-04T19:05:51+00:00",
+          "pub_ts": 1796411151.0,
           "categories": [],
           "author": "Techzamazing",
-          "summary": "Experience **BGMI AIR - The Lighter Way to Play Battlegrounds Mobile India!** 🔥\n\nKRAFTON brings a new, lightweight version of BGMI, designed to deliver the familiar Battle Royale experience while using less storage and offering smoother gameplay on a wider range of devices.\n\nJump straight into the battlegrounds, land on the iconic Erangel map, collect weapons and supplies, fight against 99 other players, and survive until the final zone to claim your Chicken Dinner!\n\n🔥 BGMI AIR FEATURES:\n\n🔹 Lightweight BGMI Experience\n🔹 Smaller Download & Reduced Storage Usage\n🔹 Smoother Gameplay on Entry-Leve",
+          "summary": "Lost Lands 12: Oblivion — Chapter 2 (Korko) All Puzzles & Mini-Games Solutions with No Commentary! 🧩\n\nStuck on a puzzle or mini-game in Chapter 2 of Lost Lands 12: Oblivion? Watch every puzzle solution in order on Android and iOS, from Garnold's Gear Puzzle and the Picture Machine to the Pirate Ship Skeleton Puzzle and Korko's Memory Ritual.\n\n▶️ Watch the Full Chapter 2 Story Walkthrough (with All Collectibles):\nhttps://youtu.be/cPwkRrxbSbg\n\n⏱️ CHAPTERS:\n\n00:00:00 Gear Puzzle (Garnold's Workshop)\n00:00:57 Shape Pieces Puzzle\n00:01:33 Moon Remedy Puzzle\n00:03:47 Picture Machine Puzzle\n00:04:39 ",
           "signal_hits": [
-            "gameplay",
-            "survival"
+            "gameplay"
+          ]
+        },
+        {
+          "title": "Lost Lands 12: Oblivion - Chapter 1 All Puzzles Walkthrough",
+          "link": "https://www.youtube.com/watch?v=etgX-bqaph4",
+          "video_id": "etgX-bqaph4",
+          "thumbnail": "https://i2.ytimg.com/vi/etgX-bqaph4/hqdefault.jpg",
+          "pub_date_raw": "2026-12-04T19:05:32+00:00",
+          "pub_iso": "2026-12-04T19:05:32+00:00",
+          "pub_ts": 1796411132.0,
+          "categories": [],
+          "author": "Techzamazing",
+          "summary": "Lost Lands 12: Oblivion — Chapter 1 (Maaron) All Puzzles & Mini-Games Solutions with No Commentary! 🧩\n\nStuck on a puzzle or mini-game in Chapter 1 of Lost Lands 12: Oblivion? Watch every puzzle solution in order on Android and iOS, from Kourko's Figurine Board Game and the Magic Cabinet to the Shaman's Mirror Ritual and Maaron's Memory Ritual.\n\n▶️ Watch the Full Chapter 1 Story Walkthrough (with All Collectibles):\nhttps://youtu.be/Cx4U4Cr_QUU\n\n⏱️ CHAPTERS:\n\n00:00:00 Lion Head Chest Puzzle\n00:00:52 Kourko's Figurine Puzzle\n00:05:18 Scissor Lift Puzzle\n00:07:24 Arrange Chips Puzzle (Magic Cabine",
+          "signal_hits": [
+            "gameplay"
           ]
         }
       ]
@@ -1326,14 +1404,196 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW7htl9_IlxgjrXkn4Vu33w",
       "channel_url": "https://www.youtube.com/channel/UCW7htl9_IlxgjrXkn4Vu33w",
       "focus": "日本Vtuber，国产开放世界手游海外首测试玩，日系视角评测",
-      "fetched_at": "2026-12-04T09:33:31.872624+00:00",
+      "fetched_at": "2026-12-11T09:01:46.760996+00:00",
       "status": "ok",
       "error": "",
       "total_in_feed": 15,
       "kept": 15,
-      "latest_pub": "2026-12-04T07:49:35+00:00",
+      "latest_pub": "2026-12-11T06:19:49+00:00",
       "stale": false,
       "items": [
+        {
+          "title": "【#鳴潮】 Ver.4.0予告特別通信 同時視聴👀！ いよいよネオユニオンへ！🔫🤠 / 2K1440p  【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=kyOFZHbJBYY",
+          "video_id": "kyOFZHbJBYY",
+          "thumbnail": "https://i4.ytimg.com/vi/kyOFZHbJBYY/hqdefault.jpg",
+          "pub_date_raw": "2026-12-11T06:19:49+00:00",
+          "pub_iso": "2026-12-11T06:19:49+00:00",
+          "pub_ts": 1796969989.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#NTE】 Ver2.0以降の新キャラ立ち絵きたああああ！！！！！えっぐ！！！満店御礼も🔥 #PR 【Neverness to Everness】",
+          "link": "https://www.youtube.com/watch?v=48gQFT_FdUQ",
+          "video_id": "48gQFT_FdUQ",
+          "thumbnail": "https://i1.ytimg.com/vi/48gQFT_FdUQ/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T19:54:34+00:00",
+          "pub_iso": "2026-12-10T19:54:34+00:00",
+          "pub_ts": 1796932474.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  TGAからの最新情報見たり、今夜の予告番組予想💭/ 2K1440p #890 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=QnrhVYmBDMY",
+          "video_id": "QnrhVYmBDMY",
+          "thumbnail": "https://i2.ytimg.com/vi/QnrhVYmBDMY/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T15:27:05+00:00",
+          "pub_iso": "2026-12-10T15:27:05+00:00",
+          "pub_ts": 1796916425.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  Ver4.0考察会・夢見の巡り続き！※試遊会記事見てますのでネタバレ注意/ 2K1440p #889 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=9GsVlsK1Q64",
+          "video_id": "9GsVlsK1Q64",
+          "thumbnail": "https://i2.ytimg.com/vi/9GsVlsK1Q64/hqdefault.jpg",
+          "pub_date_raw": "2026-12-10T06:44:20+00:00",
+          "pub_iso": "2026-12-10T06:44:20+00:00",
+          "pub_ts": 1796885060.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#NTE】 大注目のVer1.6 緋き願いの終曲 予告番組きたああ！同時視聴する✨ #PR 【Neverness to Everness】",
+          "link": "https://www.youtube.com/watch?v=GlRr3d_XwBM",
+          "video_id": "GlRr3d_XwBM",
+          "thumbnail": "https://i4.ytimg.com/vi/GlRr3d_XwBM/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T18:37:06+00:00",
+          "pub_iso": "2026-12-09T18:37:06+00:00",
+          "pub_ts": 1796841426.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  Ver4.0最新情報がきたら最速チェック✅ 第二ｿﾗﾘｽｩｳｳ！！！！！ 2K1440p #888 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=FE1mnJMOlOk",
+          "video_id": "FE1mnJMOlOk",
+          "thumbnail": "https://i3.ytimg.com/vi/FE1mnJMOlOk/hqdefault.jpg",
+          "pub_date_raw": "2026-12-09T07:46:32+00:00",
+          "pub_iso": "2026-12-09T07:46:32+00:00",
+          "pub_ts": 1796802392.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  よみみん楽曲大賞・玄方編🍀 夢見カルロッタもやれるか！？ / 2K1440p #887 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=BAUkMG5hAe0",
+          "video_id": "BAUkMG5hAe0",
+          "thumbnail": "https://i3.ytimg.com/vi/BAUkMG5hAe0/hqdefault.jpg",
+          "pub_date_raw": "2026-12-08T07:17:37+00:00",
+          "pub_iso": "2026-12-08T07:17:37+00:00",
+          "pub_ts": 1796714257.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#NTE】 ニーシャ先行動画きてる！！初見で見るよ👀！ 満店御礼エンドレス続きも🧩 #PR 【Neverness to Everness】",
+          "link": "https://www.youtube.com/watch?v=BHPvdNZ23Hw",
+          "video_id": "BHPvdNZ23Hw",
+          "thumbnail": "https://i3.ytimg.com/vi/BHPvdNZ23Hw/hqdefault.jpg",
+          "pub_date_raw": "2026-12-07T16:13:08+00:00",
+          "pub_iso": "2026-12-07T16:13:08+00:00",
+          "pub_ts": 1796659988.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  今期の塔更新きたああ！！⚡ 第二ソラリス今日こそまったり2周目！ / 2K1440p #886 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=nzr3Qw_SvdY",
+          "video_id": "nzr3Qw_SvdY",
+          "thumbnail": "https://i3.ytimg.com/vi/nzr3Qw_SvdY/hqdefault.jpg",
+          "pub_date_raw": "2026-12-07T09:16:44+00:00",
+          "pub_iso": "2026-12-07T09:16:44+00:00",
+          "pub_ts": 1796635004.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#NTE】 満店御礼まっっっじでおもしろいんですけど！！！エンドレス攻略🔥 #PR 【Neverness to Everness】",
+          "link": "https://www.youtube.com/watch?v=ZDjCOvVAfPg",
+          "video_id": "ZDjCOvVAfPg",
+          "thumbnail": "https://i3.ytimg.com/vi/ZDjCOvVAfPg/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T17:16:09+00:00",
+          "pub_iso": "2026-12-06T17:16:09+00:00",
+          "pub_ts": 1796577369.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  夢見の巡り最強カルロッタへ💜 最新情報のチェックや第二ソラリスをだな…！ / 2K1440p #885 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=V2rP4NEDDBg",
+          "video_id": "V2rP4NEDDBg",
+          "thumbnail": "https://i3.ytimg.com/vi/V2rP4NEDDBg/hqdefault.jpg",
+          "pub_date_raw": "2026-12-06T07:50:29+00:00",
+          "pub_iso": "2026-12-06T07:50:29+00:00",
+          "pub_ts": 1796543429.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#パニグレ】 おめでとう7周年！✨予告番組同時視聴＆ER08 追憶のピリオドも✅  Part119 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=ZXPzl721Uic",
+          "video_id": "ZXPzl721Uic",
+          "thumbnail": "https://i3.ytimg.com/vi/ZXPzl721Uic/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T18:17:44+00:00",
+          "pub_iso": "2026-12-05T18:17:44+00:00",
+          "pub_ts": 1796494664.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "この配信は、パニグレ公式配信をミラーしております！！\n\n▼公式URLはこちら\nhttps://www.youtube.com/live/8GyTSP2s7bQ?si=FaHuq1sZNlDPe9XI\n\n必ず概要欄をお読みくださいね。\n\n①過度な指示コメントはやめてね。（あれやってこれやって等）\n②匂わせ(ここは泣ける～とか)・ネタバレ等(誰誰が犯人だよ、最後はこうなるよ)はやめてね。\n③一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n④よくないコメントだと判断した場合はタイムアウトやBANをする可能性があります。\n⑤初見ストーリーは人生で一度だけ！みんなで楽しもう！\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最",
+          "signal_hits": []
+        },
+        {
+          "title": "【#鳴潮】  夢見イベ、おもろすぎる…今汐・カルロッタ引き続き🔥 鳴潮FAコンも見る👀 / 2K1440p #884 【#Vtuber Yomi】",
+          "link": "https://www.youtube.com/watch?v=jdsPq6ZUUNU",
+          "video_id": "jdsPq6ZUUNU",
+          "thumbnail": "https://i3.ytimg.com/vi/jdsPq6ZUUNU/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T09:22:57+00:00",
+          "pub_iso": "2026-12-05T09:22:57+00:00",
+          "pub_ts": 1796462577.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
+          "signal_hits": []
+        },
+        {
+          "title": "【#雑談】 寒暖差に負けそうな堕天使と乾杯乾杯～～🍻 / BAR夜魅🍷初見さん大歓迎  #231 【#Vtuber】",
+          "link": "https://www.youtube.com/watch?v=X60zeO5R_KU",
+          "video_id": "X60zeO5R_KU",
+          "thumbnail": "https://i1.ytimg.com/vi/X60zeO5R_KU/hqdefault.jpg",
+          "pub_date_raw": "2026-12-05T01:46:30+00:00",
+          "pub_iso": "2026-12-05T01:46:30+00:00",
+          "pub_ts": 1796435190.0,
+          "categories": [],
+          "author": "夜魅ちゃんねる",
+          "summary": "✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n＞ 鳴潮再生リストはこちら ＜\n\nhttps://youtube.com/playlist?list=PLFA30A3iVCJGPg2tafPNH0dFyY_3UpHgQ&si=Ef8DXUD7IWtoVyQi\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷",
+          "signal_hits": []
+        },
         {
           "title": "【#鳴潮】  夢見の巡り、今汐・カルロッタ詰めるぞ🔥 最新情報も！何かPVくるか…！？ / 2K1440p #883 【#Vtuber Yomi】",
           "link": "https://www.youtube.com/watch?v=DF7YCvEVmJI",
@@ -1345,188 +1605,6 @@
           "categories": [],
           "author": "夜魅ちゃんねる",
           "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#NTE】 満店御礼イベ初見プレイ！！✨ Exe遭遇タイムや占いワゴンも🔮 #PR 【Neverness to Everness】",
-          "link": "https://www.youtube.com/watch?v=v4IcCVNRX8k",
-          "video_id": "v4IcCVNRX8k",
-          "thumbnail": "https://i3.ytimg.com/vi/v4IcCVNRX8k/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T18:14:25+00:00",
-          "pub_iso": "2026-12-03T18:14:25+00:00",
-          "pub_ts": 1796321665.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  新イベ夢見の巡りイベ今日から！✨ 最強相里先生で遊べる…！？ / 2K1440p #882 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=dSw5FbV-N18",
-          "video_id": "dSw5FbV-N18",
-          "thumbnail": "https://i1.ytimg.com/vi/dSw5FbV-N18/hqdefault.jpg",
-          "pub_date_raw": "2026-12-03T06:21:49+00:00",
-          "pub_iso": "2026-12-03T06:21:49+00:00",
-          "pub_ts": 1796278909.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#NTE】 待ってました！！遂にExe実装！！💻💜 神引きしたいぞ…！ #PR 【Neverness to Everness】",
-          "link": "https://www.youtube.com/watch?v=HvsXQMrCo0I",
-          "video_id": "HvsXQMrCo0I",
-          "thumbnail": "https://i1.ytimg.com/vi/HvsXQMrCo0I/hqdefault.jpg",
-          "pub_date_raw": "2026-12-02T19:15:28+00:00",
-          "pub_iso": "2026-12-02T19:15:28+00:00",
-          "pub_ts": 1796238928.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  穂穂姉さん💛💜初アーカイブおめでとう✨ 最新情報や第二2周目！！ / 2K1440p #881 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=riKFZ8TDdxA",
-          "video_id": "riKFZ8TDdxA",
-          "thumbnail": "https://i3.ytimg.com/vi/riKFZ8TDdxA/hqdefault.jpg",
-          "pub_date_raw": "2026-12-02T11:09:50+00:00",
-          "pub_iso": "2026-12-02T11:09:50+00:00",
-          "pub_ts": 1796209790.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  セーラちゃんと鳴潮ピザ食べながら1年振り返るコラボ💭 / 2K1440p #880 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=BR6wD78xM3Q",
-          "video_id": "BR6wD78xM3Q",
-          "thumbnail": "https://i3.ytimg.com/vi/BR6wD78xM3Q/hqdefault.jpg",
-          "pub_date_raw": "2026-12-01T06:08:54+00:00",
-          "pub_iso": "2026-12-01T06:08:54+00:00",
-          "pub_ts": 1796105334.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "どうもお清楚ーズです！！\n\n▼羅々華セーラちゃんのYoutubeチャンネルはこちら！\nhttps://www.youtube.com/@seraalara\n\n✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  実績全部確認できてなかっただと…！？みんなで再確認＆FAコンテスト見よう👀！ / 2K1440p #879 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=kaDrQnt9uKg",
-          "video_id": "kaDrQnt9uKg",
-          "thumbnail": "https://i4.ytimg.com/vi/kaDrQnt9uKg/hqdefault.jpg",
-          "pub_date_raw": "2026-11-30T06:50:52+00:00",
-          "pub_iso": "2026-11-30T06:50:52+00:00",
-          "pub_ts": 1796021452.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#パニグレ】 ER07 雲郷に潜む影完走へ…！天航都市の明日はどっちだ…！？  Part118 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=IxHuLNU5mvc",
-          "video_id": "IxHuLNU5mvc",
-          "thumbnail": "https://i2.ytimg.com/vi/IxHuLNU5mvc/hqdefault.jpg",
-          "pub_date_raw": "2026-11-29T17:52:20+00:00",
-          "pub_iso": "2026-11-29T17:52:20+00:00",
-          "pub_ts": 1795974740.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "必ず概要欄をお読みくださいね。\n\n①過度な指示コメントはやめてね。（あれやってこれやって等）\n②匂わせ(ここは泣ける～とか)・ネタバレ等(誰誰が犯人だよ、最後はこうなるよ)はやめてね。\n③一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n④よくないコメントだと判断した場合はタイムアウトやBANをする可能性があります。\n⑤初見ストーリーは人生で一度だけ！みんなで楽しもう！\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/U4RCZlnAxiw\n\n＞ 鳴潮再生リストはこちら ＜\n\nhttps://youtube.com/playlist?list=PLFA30A3i",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  第二ソラリス2周目いくかぁ！ED回収もするのでネタバレ注意⚠ 最新情報も👀！ / 2K1440p #878 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=aOds0Syo3Wk",
-          "video_id": "aOds0Syo3Wk",
-          "thumbnail": "https://i2.ytimg.com/vi/aOds0Syo3Wk/hqdefault.jpg",
-          "pub_date_raw": "2026-11-29T13:28:08+00:00",
-          "pub_iso": "2026-11-29T13:28:08+00:00",
-          "pub_ts": 1795958888.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#NTE】 Exe隊長の情報きてる～～～～💻！！編成考えたりExe準備、週末の消化チェック✅ #PR 【Neverness to Everness】",
-          "link": "https://www.youtube.com/watch?v=Bi3g307xSgo",
-          "video_id": "Bi3g307xSgo",
-          "thumbnail": "https://i3.ytimg.com/vi/Bi3g307xSgo/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T15:55:13+00:00",
-          "pub_iso": "2026-11-28T15:55:13+00:00",
-          "pub_ts": 1795881313.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "▼Neverness to Everness のDLはこちらから！\nhttps://pwgam.es/4y3JvXr\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→https://yomivtuber.booth.pm/\n🍷X→ https://x.com/Yomi_Vtuber\n🍷質問箱【Mond】→https:/",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  第四回🌼鳴潮ラジオ有音区を同時視聴👀！！ / 2K1440p 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=ak82Fu969RM",
-          "video_id": "ak82Fu969RM",
-          "thumbnail": "https://i2.ytimg.com/vi/ak82Fu969RM/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T11:42:19+00:00",
-          "pub_iso": "2026-11-28T11:42:19+00:00",
-          "pub_ts": 1795866139.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  今日こそリリーガチ厳選(回光)に、Ver3.8実績チェックしよう✨ / 2K1440p #877 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=DrK63gZi0sQ",
-          "video_id": "DrK63gZi0sQ",
-          "thumbnail": "https://i1.ytimg.com/vi/DrK63gZi0sQ/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T07:25:17+00:00",
-          "pub_iso": "2026-11-28T07:25:17+00:00",
-          "pub_ts": 1795850717.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#雑談】 お酒だお酒だああああ！のむぞのむぞおおお！！！かんぱーい！！🍻 / BAR夜魅🍷初見さん大歓迎  #230 【#Vtuber】Part2",
-          "link": "https://www.youtube.com/watch?v=GtM7t70cYkE",
-          "video_id": "GtM7t70cYkE",
-          "thumbnail": "https://i4.ytimg.com/vi/GtM7t70cYkE/hqdefault.jpg",
-          "pub_date_raw": "2026-11-28T01:51:18+00:00",
-          "pub_iso": "2026-11-28T01:51:18+00:00",
-          "pub_ts": 1795830678.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "ぐるぐるがやばかった場合、Twitchになるかもです\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒コピー）\n②Safariで開いてURL欄に先ほどコピーしたURLを張り付けて検索し、ページへ飛ぶ\n③ページにとんだら「デスクトップ用webサイト」を押す！\n　（左上or下にあるURLの【ぁあ】【AA】をタップ）\n④チャンネルトップに メンバーになる がでるよ！\n\n＞ よみたろ。最新動画はこちら ＜\n\nhttps://youtu.be/gndhg3w3cAI?si=zRsThw69KEmSkRYA\n\n＞ 鳴潮再生リストはこちら ＜\n\nhttps://youtube.com/playlist?list=PLFA30A3iVCJGPg2tafPNH0dFyY_3UpHgQ&si=Ef8DXUD7IWtoVyQi\n\n✦────────────✦\n            ⛓LINK\n✦────────────✦\n\n🍷Twitch→https://www.twitch.tv/yomi_streamer\n🍷BOOTH→ht",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】  ピザハット最新情報はいかに🍕 2026年よみみん大賞ラハイロイ編も！ / 2K1440p #876 【#Vtuber Yomi】",
-          "link": "https://www.youtube.com/watch?v=lTmOShMno64",
-          "video_id": "lTmOShMno64",
-          "thumbnail": "https://i1.ytimg.com/vi/lTmOShMno64/hqdefault.jpg",
-          "pub_date_raw": "2026-11-27T06:47:45+00:00",
-          "pub_iso": "2026-11-27T06:47:45+00:00",
-          "pub_ts": 1795762065.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/join\n\n【iPhoneからのメンバー加入方法】\n①チャンネルのURLをコピー（チャンネルホーム⇒共有⇒",
-          "signal_hits": []
-        },
-        {
-          "title": "【#鳴潮】なんだこれは！！ネオユニオンまで待てないです！！！！【#切り抜き】",
-          "link": "https://www.youtube.com/shorts/6V_2d1mSVl8",
-          "video_id": "6V_2d1mSVl8",
-          "thumbnail": "https://i3.ytimg.com/vi/6V_2d1mSVl8/hqdefault.jpg",
-          "pub_date_raw": "2026-11-26T10:00:29+00:00",
-          "pub_iso": "2026-11-26T10:00:29+00:00",
-          "pub_ts": 1795687229.0,
-          "categories": [],
-          "author": "夜魅ちゃんねる",
-          "summary": "ルシェルちゃんぶっささり堕天使、つらいです。\n\nよろしければ高評価ボタンを押してくれると嬉しいです！！\n\n✦────────────✦\n          🌊 WUWA\n✦────────────✦\n\n＞ ⭐夜魅のキャラ凸状況⭐　＜\n\n忌炎⇒3凸(S3 R1) \nインリン⇒完凸＋餅武器1凸(S6 R2)\nリンネー⇒両完凸(S6 R5)\n景燃⇒完凸＋餅武器1凸(S6 R2)\n上記以外の限定/恒常キャラ⇒完凸（S6 R1）\n\n＞　鳴潮をご覧いただくときのルール　＜\n\n①過度な指示コメントはやめてね。\n②ゲームへのマイナスコメント（他のゲームと比較、キャラ下げ）NGだよ。\n③不確定情報をコメントに書き込みすることは絶対禁止です。（リーク等）\n④一緒に楽しんでくれるみんなの気分を害するようなコメントもNGです。\n\n上記を守れない場合、\n夜魅が個人的に判断してタイムアウトやBANする可能性があります。\nまた、リーク情報の流布は一発でタイムアウト、BANしてしまうのでよろしくお願いします。\nあまりルールを縛りたくないのですが夜魅とみんなが楽しむ為なので、\nご了承くださいませ。\n\n✦────────────✦\n           📢INFO\n✦────────────✦\n\n＞ Youtubeメンバーシップ ＜\n\n→   https://www.youtube.com/@Yomi_Vtuber/",
           "signal_hits": []
         }
       ]
